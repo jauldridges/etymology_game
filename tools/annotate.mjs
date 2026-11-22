@@ -28,7 +28,9 @@ const byKey = new Map(puzzle.entries.map((e) => [label(e), e]));
 
 const rows = readFileSync(sheetPath, 'utf8').split('\n')
   .map((l) => l.trim()).filter((l) => l && !l.startsWith('#'))
-  .map((l) => l.split('|').map((c) => c.trim()));
+  .map((l) => l.split('|').map((c) => c.trim()))
+  // A sheet that also lists each word's tier (lang | word | tier | …) is read the same way.
+  .map((cells) => (cells.length === 6 ? [cells[0], cells[1], ...cells.slice(3)] : cells));
 
 const problems = [];
 const done = new Set();

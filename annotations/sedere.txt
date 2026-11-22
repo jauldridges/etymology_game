@@ -1,0 +1,121 @@
+# sedēre, "sit". Drafted for review: every word, definition and breakdown.
+# This sheet also lists each word's tier, because the sedere key was drafted here
+# rather than in docs/draft-keys.md. Build it with:
+#   node tools/new-key-from-sheet.mjs annotations/sedere.txt
+# lang | word | tier | definition | source | parts
+
+en | session | core | a period spent on one activity; a sitting of a court or parliament | Latin sessio, “a sitting” | *sess=sit + -ion=the act of
+en | sediment | core | matter that settles to the bottom of a liquid | Latin sedimentum, “a settling” | *sedi=sit, settle + -ment=the result of
+en | sedentary | core | spending a lot of time sitting | Latin sedentarius | *sed=sit + -ent=doing + -ary=relating to
+en | preside | core | to be in charge of a meeting or event | Latin praesidere, “to sit in front” | pre-=before, in front + *side=sit
+en | president | core | the leader of a country, company or group | Latin praesidens | pre-=before, in front + *sid=sit + -ent=one who
+en | presidency | core | the office or term of a president | | pre-=before, in front + *sid=sit + -ency=the office of
+en | reside | core | to live in a place | Latin residere, “to sit back, remain” | re-=back + *side=sit
+en | residence | core | a home, especially a grand one | | re-=back + *sid=sit + -ence=the state of
+en | resident | core | a person who lives in a place | | re-=back + *sid=sit + -ent=one who
+en | residue | core | what is left over | Latin residuum, “what remains” | re-=back + *sid=sit + -ue=makes a noun
+en | residual | core | remaining; left over | | re-=back + *sid=sit + -ual=relating to
+en | subside | core | to sink, settle or die down | Latin subsidere, “to settle down” | sub-=under, down + *side=sit
+en | subsidence | core | the gradual sinking of land | | sub-=under, down + *sid=sit + -ence=the state of
+en | subsidy | core | money given to help pay for something | Latin subsidium, “reserve troops; help” | sub-=under, behind + *sid=sit + -y=makes a noun
+en | subsidiary | core | a company owned by a larger one; secondary | | sub-=under, behind + *sid=sit + -iary=relating to
+en | insidious | core | harmful in a slow, hidden way | Latin insidiae, “an ambush” | in-=in, on + *sid=sit + -ious=full of
+en | dissident | core | a person who openly opposes those in power | Latin dissidere, “to sit apart, disagree” | dis-=apart + *sid=sit + -ent=one who
+en | possess | core | to own or have | Latin possidere, “to sit as master” | pos-=able, in power + *sess=sit
+en | possession | core | something you own; owning | | pos-=able, in power + *sess=sit + -ion=the act of
+en | obsess | core | to fill someone’s mind constantly | Latin obsidere, “to sit in front of, besiege” | ob-=against, in front of + *sess=sit
+en | obsession | core | an idea or interest that fills someone’s mind | | ob-=against, in front of + *sess=sit + -ion=the act of
+en | assess | core | to judge the value or quality of | Latin assidere, “to sit beside” (a judge) | as-=to, beside + *sess=sit
+en | assessment | core | a judgment of value or quality | | as-=to, beside + *sess=sit + -ment=the result of
+en | assessor | core | a person who assesses value or damage | | as-=to, beside + *sess=sit + -or=a person who
+en | assiduous | core | careful and hardworking | Latin assiduus, “sitting at it, constant” | as-=to, at + *sid=sit + -uous=full of
+en | supersede | core | to take the place of something older | Latin supersedere, “to sit above; to set aside” | super-=above + *sede=sit
+en | siege | core | surrounding a place to force it to give up | Old French sege, “a seat” | *siege=seat (from sit)
+en | besiege | core | to surround with an army; to crowd around | | be-=all around + *siege=seat (from sit)
+en | séance | core | a meeting held to contact the dead | French séance, “a sitting” | *sé=sit + -ance=the act of
+en | assize | core | a former court session held in English counties | Old French assise, “a sitting” | as-=to + *size=sit
+en | size | bonus | how big something is | English assize, “a fixed amount” | *size=sit (via assize, a fixed amount)
+en | see (of a bishop) | bonus | the district a bishop rules | Latin sedes, “a seat” | *see=seat
+en | sedate | bonus | calm and unhurried; to calm with a drug | Latin sedare, “to settle”, a form of sedere | *sed=sit, settle + -ate=makes a verb or adjective
+en | sedative | bonus | a drug that calms | Latin sedare, “to settle” | *sed=sit, settle + -ative=tending to
+
+es | sentar | core | to seat; to suit | Vulgar Latin sedentare | *sent=sit (from sedent-) + -ar=makes a verb
+es | asiento | core | a seat | | a-=to + *sient=sit + -o=makes a noun
+es | sede | core | a headquarters; a seat of power | Latin sedes, “a seat” | *sede=seat
+es | sesión | core | a session | Latin sessio | *ses=sit + -ión=the act of
+es | sedimento | core | sediment | Latin sedimentum | *sedi=sit, settle + -mento=the result of
+es | sedentario | core | sedentary | | *sed=sit + -ent=doing + -ario=relating to
+es | presidir | core | to preside over | Latin praesidere | pre-=before, in front + *sid=sit + -ir=makes a verb
+es | presidente | core | a president | | pre-=before, in front + *sid=sit + -ente=one who
+es | presidencia | core | a presidency | | pre-=before, in front + *sid=sit + -encia=the office of
+es | presidio | core | a prison; once, a fort | Latin praesidium, “a garrison” | pre-=before, in front + *sid=sit + -io=makes a noun
+es | residir | core | to live in a place | Latin residere | re-=back + *sid=sit + -ir=makes a verb
+es | residencia | core | a residence | | re-=back + *sid=sit + -encia=the state of
+es | residente | core | a resident | | re-=back + *sid=sit + -ente=one who
+es | residuo | core | a residue; waste | Latin residuum | re-=back + *sid=sit + -uo=makes a noun
+es | subsidio | core | a subsidy; a benefit payment | Latin subsidium | sub-=under, behind + *sid=sit + -io=makes a noun
+es | subsidiario | core | subsidiary | | sub-=under, behind + *sid=sit + -iario=relating to
+es | insidioso | core | insidious | Latin insidiae, “an ambush” | in-=in, on + *sid=sit + -ioso=full of
+es | disidente | core | a dissident | Latin dissidere | dis-=apart + *sid=sit + -ente=one who
+es | poseer | core | to possess | Latin possidere | po-=able, in power + *seer=sit
+es | posesión | core | a possession | | po-=able, in power + *ses=sit + -ión=the act of
+es | obsesión | core | an obsession | | ob-=against, in front of + *ses=sit + -ión=the act of
+es | asedio | core | a siege | | a-=to + *sed=sit + -io=makes a noun
+es | asiduo | core | assiduous; regular | Latin assiduus | a-=to, at + *sid=sit + -uo=having
+es | ser | bonus | to be | Latin esse, “to be”, with some forms from sedere | *ser=be (partly from “sit”)
+es | sedante | bonus | a sedative | Latin sedare, “to settle” | *sed=sit, settle + -ante=doing
+
+pt | sentar | core | to sit down; to seat | Vulgar Latin sedentare | *sent=sit (from sedent-) + -ar=makes a verb
+pt | assento | core | a seat | | as-=to + *sent=sit + -o=makes a noun
+pt | sede | core | a headquarters; a seat of power | Latin sedes, “a seat” | *sede=seat
+pt | sessão | core | a session; a showing of a film | Latin sessio | *sess=sit + -ão=the act of
+pt | sedimento | core | sediment | Latin sedimentum | *sedi=sit, settle + -mento=the result of
+pt | sedentário | core | sedentary | | *sed=sit + -ent=doing + -ário=relating to
+pt | presidir | core | to preside over | Latin praesidere | pre-=before, in front + *sid=sit + -ir=makes a verb
+pt | presidente | core | a president | | pre-=before, in front + *sid=sit + -ente=one who
+pt | presidência | core | a presidency | | pre-=before, in front + *sid=sit + -ência=the office of
+pt | presídio | core | a prison | Latin praesidium, “a garrison” | pre-=before, in front + *sid=sit + -io=makes a noun
+pt | residir | core | to live in a place | Latin residere | re-=back + *sid=sit + -ir=makes a verb
+pt | residência | core | a residence | | re-=back + *sid=sit + -ência=the state of
+pt | residente | core | a resident | | re-=back + *sid=sit + -ente=one who
+pt | resíduo | core | a residue; waste | Latin residuum | re-=back + *sid=sit + -uo=makes a noun
+pt | subsídio | core | a subsidy | Latin subsidium | sub-=under, behind + *sid=sit + -io=makes a noun
+pt | subsidiário | core | subsidiary | | sub-=under, behind + *sid=sit + -iário=relating to
+pt | insidioso | core | insidious | Latin insidiae, “an ambush” | in-=in, on + *sid=sit + -ioso=full of
+pt | dissidente | core | a dissident | Latin dissidere | dis-=apart + *sid=sit + -ente=one who
+pt | possuir | core | to possess | Latin possidere | pos-=able, in power + *suir=sit
+pt | possessão | core | a possession (often by a spirit) | | pos-=able, in power + *sess=sit + -ão=the act of
+pt | obsessão | core | an obsession | | ob-=against, in front of + *sess=sit + -ão=the act of
+pt | assédio | core | a siege; harassment | | as-=to + *sed=sit + -io=makes a noun
+pt | assíduo | core | assiduous; regular | Latin assiduus | as-=to, at + *sid=sit + -uo=having
+pt | ser | bonus | to be | Latin esse, “to be”, with some forms from sedere | *ser=be (partly from “sit”)
+pt | sedativo | bonus | a sedative | Latin sedare, “to settle” | *sed=sit, settle + -ativo=tending to
+
+fr | seoir | core | to suit, to be fitting (old-fashioned) | | *seoir=sit
+fr | séance | core | a session or meeting; a showing of a film | | *sé=sit + -ance=the act of
+fr | siège | core | a seat; a headquarters; a siege | Vulgar Latin sedicum | *siège=seat (from sit)
+fr | assiéger | core | to besiege | | as-=to + *siég=seat (from sit) + -er=makes a verb
+fr | asseoir | core | to sit someone down; to establish | Latin assidere | as-=to + *seoir=sit
+fr | assise | core | a foundation; in the plural, a criminal court | | as-=to + *sise=sit
+fr | surseoir | core | to postpone (in law) | Latin supersedere | sur-=above + *seoir=sit
+fr | sursis | core | a postponement; a suspended sentence | | sur-=above + *sis=sit
+fr | session | core | a session | Latin sessio | *sess=sit + -ion=the act of
+fr | sédiment | core | sediment | Latin sedimentum | *sédi=sit, settle + -ment=the result of
+fr | sédentaire | core | sedentary | | *séd=sit + -ent=doing + -aire=relating to
+fr | présider | core | to preside over | Latin praesidere | pré-=before, in front + *sid=sit + -er=makes a verb
+fr | président | core | a president | | pré-=before, in front + *sid=sit + -ent=one who
+fr | présidence | core | a presidency | | pré-=before, in front + *sid=sit + -ence=the office of
+fr | résider | core | to live in a place | Latin residere | ré-=back + *sid=sit + -er=makes a verb
+fr | résidence | core | a residence | | ré-=back + *sid=sit + -ence=the state of
+fr | résident | core | a resident, especially a foreign one | | ré-=back + *sid=sit + -ent=one who
+fr | résidu | core | a residue | Latin residuum | ré-=back + *sid=sit + -u=makes a noun
+fr | subside | core | a subsidy (usually plural) | Latin subsidium | sub-=under, behind + *side=sit
+fr | subsidiaire | core | subsidiary | | sub-=under, behind + *sid=sit + -iaire=relating to
+fr | insidieux | core | insidious | Latin insidiae, “an ambush” | in-=in, on + *sid=sit + -ieux=full of
+fr | dissident | core | a dissident | Latin dissidere | dis-=apart + *sid=sit + -ent=one who
+fr | posséder | core | to possess | Latin possidere | pos-=able, in power + *séd=sit + -er=makes a verb
+fr | possession | core | a possession | | pos-=able, in power + *sess=sit + -ion=the act of
+fr | obséder | core | to obsess | Latin obsidere | ob-=against, in front of + *séd=sit + -er=makes a verb
+fr | obsession | core | an obsession | | ob-=against, in front of + *sess=sit + -ion=the act of
+fr | assidu | core | assiduous; regular | Latin assiduus | as-=to, at + *sid=sit + -u=having
+fr | sédatif | bonus | a sedative | Latin sedare, “to settle” | *séd=sit, settle + -atif=tending to

@@ -1,0 +1,43 @@
+{
+  "id": "sedere",
+  "status": "draft",
+  "root": {
+    "form": "sedēre",
+    "transliteration": "sedēre",
+    "family": "latin",
+    "meaning": "sit",
+    "principalParts": ["sedeō", "sedēre", "sēdī", "sessum"],
+    "stems": ["sed-", "sid-", "sess-"],
+    "displayStems": ["sed", "sid", "ses", "sie", "sent"]
+  },
+  "languages": ["en", "es", "pt", "fr"],
+  "difficulty": "medium",
+  "tiers": { "core": { "label": "Core", "scoring": "always" }, "bonus": { "label": "Bonus", "scoring": "bonus" } },
+  "pathOverrides": {
+    "es|ser": "Latin esse, “to be”, which took some of its forms from sedēre → Spanish",
+    "pt|ser": "Latin esse, “to be”, which took some of its forms from sedēre → Portuguese",
+    "en|size": "Latin sedēre → Old French assise → English assize → shortened to size"
+  },
+  "notRelated": [
+    { "word": "sit", "lang": "en", "why": "a native English cousin of sedēre, not a descendant" },
+    { "word": "seat", "lang": "en", "why": "from Old Norse, a cousin of sedēre, not a descendant" },
+    { "word": "settle", "lang": "en", "why": "a native English cousin of sedēre, not a descendant" },
+    { "word": "saddle", "lang": "en", "why": "a native English cousin of sedēre, not a descendant" },
+    { "word": "chair", "lang": "en", "why": "from Greek kathedra, built on a Greek cousin of sedēre" },
+    { "word": "cathedral", "lang": "en", "why": "from Greek kathedra, built on a Greek cousin of sedēre" },
+    { "word": "secede", "lang": "en", "why": "from Latin cedere, “go”" },
+    { "word": "seduce", "lang": "en", "why": "from Latin ducere, “lead”" },
+    { "word": "sedition", "lang": "en", "why": "from Latin sed-, “apart”, + ire, “go”" },
+    { "word": "sedan", "lang": "en", "why": "origin unknown; not shown to come from sedēre" },
+    { "word": "see", "lang": "en", "sense": "look", "why": "a native English word, not from Latin" },
+    { "word": "silla", "lang": "es", "why": "from Latin sella, a cousin of sedēre rather than a descendant" }
+  ],
+  "notes": [
+    "Draft: written in this session, not from the original Draft Keys tab. Every entry needs checking against an etymological dictionary.",
+    "Draft: to verify: siege/siège via Vulgar Latin *sedicum; Spanish asedio and Portuguese assédio; Spanish poseer and Portuguese possuir from possidere; English size from assize; French surseoir and sursis from supersedere.",
+    "Draft: Spanish and Portuguese ser come from Latin esse, but took some forms from sedēre (Spanish sea, Portuguese seja), so they are bonus-tier.",
+    "Draft: sedate and sedative come from sedare, “to settle”, a verb formed from the same root; bonus-tier because they do not come from sedēre itself.",
+    "Draft: Spanish silla and Latin sella are cousins of sedēre, left out; sit, seat, settle, saddle and chair are cousins, listed as not related.",
+    "Draft: see (look) is not related; see (a bishop's seat) is bonus-tier, so typing see earns the bonus word."
+  ]
+}

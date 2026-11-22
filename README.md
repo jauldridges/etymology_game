@@ -34,6 +34,7 @@ For testing, the URL accepts `?date=2026-11-19` to pretend it is that day, and `
 | `index.html` | A standalone page that mounts the game |
 | `tools/check-keys.mjs` | The key checker |
 | `annotations/<id>.txt`, `tools/annotate.mjs` | Definitions and word-part breakdowns, written as plain text and merged into a key file |
+| `tools/new-key-from-sheet.mjs` | Builds a brand-new key from `annotations/<id>.txt` (with a tier column) and `annotations/<id>.meta.json`; used for *sedere* |
 | `tools/import-drafts.mjs` | The one-time converter from `docs/draft-keys.md` (will not overwrite existing keys) |
 
 ## Key files

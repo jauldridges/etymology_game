@@ -1,0 +1,2683 @@
+{
+  "id": "sedere",
+  "status": "draft",
+  "root": {
+    "form": "sedēre",
+    "transliteration": "sedēre",
+    "family": "latin",
+    "meaning": "sit",
+    "principalParts": [
+      "sedeō",
+      "sedēre",
+      "sēdī",
+      "sessum"
+    ],
+    "stems": [
+      "sed-",
+      "sid-",
+      "sess-"
+    ],
+    "displayStems": [
+      "sed",
+      "sid",
+      "ses",
+      "sie",
+      "sent"
+    ]
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr"
+  ],
+  "difficulty": "medium",
+  "tiers": {
+    "core": {
+      "label": "Core",
+      "scoring": "always"
+    },
+    "bonus": {
+      "label": "Bonus",
+      "scoring": "bonus"
+    }
+  },
+  "notRelated": [
+    {
+      "word": "sit",
+      "lang": "en",
+      "why": "a native English cousin of sedēre, not a descendant",
+      "reviewed": false
+    },
+    {
+      "word": "seat",
+      "lang": "en",
+      "why": "from Old Norse, a cousin of sedēre, not a descendant",
+      "reviewed": false
+    },
+    {
+      "word": "settle",
+      "lang": "en",
+      "why": "a native English cousin of sedēre, not a descendant",
+      "reviewed": false
+    },
+    {
+      "word": "saddle",
+      "lang": "en",
+      "why": "a native English cousin of sedēre, not a descendant",
+      "reviewed": false
+    },
+    {
+      "word": "chair",
+      "lang": "en",
+      "why": "from Greek kathedra, built on a Greek cousin of sedēre",
+      "reviewed": false
+    },
+    {
+      "word": "cathedral",
+      "lang": "en",
+      "why": "from Greek kathedra, built on a Greek cousin of sedēre",
+      "reviewed": false
+    },
+    {
+      "word": "secede",
+      "lang": "en",
+      "why": "from Latin cedere, “go”",
+      "reviewed": false
+    },
+    {
+      "word": "seduce",
+      "lang": "en",
+      "why": "from Latin ducere, “lead”",
+      "reviewed": false
+    },
+    {
+      "word": "sedition",
+      "lang": "en",
+      "why": "from Latin sed-, “apart”, + ire, “go”",
+      "reviewed": false
+    },
+    {
+      "word": "sedan",
+      "lang": "en",
+      "why": "origin unknown; not shown to come from sedēre",
+      "reviewed": false
+    },
+    {
+      "word": "see",
+      "lang": "en",
+      "sense": "look",
+      "why": "a native English word, not from Latin",
+      "reviewed": false
+    },
+    {
+      "word": "silla",
+      "lang": "es",
+      "why": "from Latin sella, a cousin of sedēre rather than a descendant",
+      "reviewed": false
+    }
+  ],
+  "notes": [
+    "Draft: written in this session, not from the original Draft Keys tab. Every entry needs checking against an etymological dictionary.",
+    "Draft: to verify: siege/siège via Vulgar Latin *sedicum; Spanish asedio and Portuguese assédio; Spanish poseer and Portuguese possuir from possidere; English size from assize; French surseoir and sursis from supersedere.",
+    "Draft: Spanish and Portuguese ser come from Latin esse, but took some forms from sedēre (Spanish sea, Portuguese seja), so they are bonus-tier.",
+    "Draft: sedate and sedative come from sedare, “to settle”, a verb formed from the same root; bonus-tier because they do not come from sedēre itself.",
+    "Draft: Spanish silla and Latin sella are cousins of sedēre, left out; sit, seat, settle, saddle and chair are cousins, listed as not related.",
+    "Draft: see (look) is not related; see (a bishop's seat) is bonus-tier, so typing see earns the bonus word."
+  ],
+  "entries": [
+    {
+      "word": "session",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a period spent on one activity; a sitting of a court or parliament",
+      "source": "Latin sessio, “a sitting”",
+      "morphemes": [
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sessio, “a sitting” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sediment",
+      "lang": "en",
+      "tier": "core",
+      "definition": "matter that settles to the bottom of a liquid",
+      "source": "Latin sedimentum, “a settling”",
+      "morphemes": [
+        {
+          "part": "sedi",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-ment",
+          "meaning": "the result of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedimentum, “a settling” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedentary",
+      "lang": "en",
+      "tier": "core",
+      "definition": "spending a lot of time sitting",
+      "source": "Latin sedentarius",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        },
+        {
+          "part": "-ary",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedentarius → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "preside",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to be in charge of a meeting or event",
+      "source": "Latin praesidere, “to sit in front”",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "side",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidere, “to sit in front” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "president",
+      "lang": "en",
+      "tier": "core",
+      "definition": "the leader of a country, company or group",
+      "source": "Latin praesidens",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidens → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidency",
+      "lang": "en",
+      "tier": "core",
+      "definition": "the office or term of a president",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ency",
+          "meaning": "the office of"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "reside",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to live in a place",
+      "source": "Latin residere, “to sit back, remain”",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "side",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin residere, “to sit back, remain” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residence",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a home, especially a grand one",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "resident",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a person who lives in a place",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residue",
+      "lang": "en",
+      "tier": "core",
+      "definition": "what is left over",
+      "source": "Latin residuum, “what remains”",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ue",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin residuum, “what remains” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residual",
+      "lang": "en",
+      "tier": "core",
+      "definition": "remaining; left over",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ual",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subside",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to sink, settle or die down",
+      "source": "Latin subsidere, “to settle down”",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, down"
+        },
+        {
+          "part": "side",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin subsidere, “to settle down” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidence",
+      "lang": "en",
+      "tier": "core",
+      "definition": "the gradual sinking of land",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, down"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidy",
+      "lang": "en",
+      "tier": "core",
+      "definition": "money given to help pay for something",
+      "source": "Latin subsidium, “reserve troops; help”",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-y",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin subsidium, “reserve troops; help” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidiary",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a company owned by a larger one; secondary",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-iary",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "insidious",
+      "lang": "en",
+      "tier": "core",
+      "definition": "harmful in a slow, hidden way",
+      "source": "Latin insidiae, “an ambush”",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in, on"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ious",
+          "meaning": "full of"
+        }
+      ],
+      "path": "Latin sedēre → Latin insidiae, “an ambush” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "dissident",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a person who openly opposes those in power",
+      "source": "Latin dissidere, “to sit apart, disagree”",
+      "morphemes": [
+        {
+          "part": "dis-",
+          "meaning": "apart"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Latin dissidere, “to sit apart, disagree” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "possess",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to own or have",
+      "source": "Latin possidere, “to sit as master”",
+      "morphemes": [
+        {
+          "part": "pos-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin possidere, “to sit as master” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "possession",
+      "lang": "en",
+      "tier": "core",
+      "definition": "something you own; owning",
+      "morphemes": [
+        {
+          "part": "pos-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "obsess",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to fill someone’s mind constantly",
+      "source": "Latin obsidere, “to sit in front of, besiege”",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "against, in front of"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin obsidere, “to sit in front of, besiege” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "obsession",
+      "lang": "en",
+      "tier": "core",
+      "definition": "an idea or interest that fills someone’s mind",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "against, in front of"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assess",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to judge the value or quality of",
+      "source": "Latin assidere, “to sit beside” (a judge)",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to, beside"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin assidere, “to sit beside” (a judge) → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assessment",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a judgment of value or quality",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to, beside"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ment",
+          "meaning": "the result of"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assessor",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a person who assesses value or damage",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to, beside"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-or",
+          "meaning": "a person who"
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assiduous",
+      "lang": "en",
+      "tier": "core",
+      "definition": "careful and hardworking",
+      "source": "Latin assiduus, “sitting at it, constant”",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to, at"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-uous",
+          "meaning": "full of"
+        }
+      ],
+      "path": "Latin sedēre → Latin assiduus, “sitting at it, constant” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "supersede",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to take the place of something older",
+      "source": "Latin supersedere, “to sit above; to set aside”",
+      "morphemes": [
+        {
+          "part": "super-",
+          "meaning": "above"
+        },
+        {
+          "part": "sede",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin supersedere, “to sit above; to set aside” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "siege",
+      "lang": "en",
+      "tier": "core",
+      "definition": "surrounding a place to force it to give up",
+      "source": "Old French sege, “a seat”",
+      "morphemes": [
+        {
+          "part": "siege",
+          "meaning": "seat (from sit)",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Old French sege, “a seat” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "besiege",
+      "lang": "en",
+      "tier": "core",
+      "definition": "to surround with an army; to crowd around",
+      "morphemes": [
+        {
+          "part": "be-",
+          "meaning": "all around"
+        },
+        {
+          "part": "siege",
+          "meaning": "seat (from sit)",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "séance",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a meeting held to contact the dead",
+      "source": "French séance, “a sitting”",
+      "morphemes": [
+        {
+          "part": "sé",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ance",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → French séance, “a sitting” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assize",
+      "lang": "en",
+      "tier": "core",
+      "definition": "a former court session held in English counties",
+      "source": "Old French assise, “a sitting”",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to"
+        },
+        {
+          "part": "size",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Old French assise, “a sitting” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "size",
+      "lang": "en",
+      "tier": "bonus",
+      "definition": "how big something is",
+      "source": "English assize, “a fixed amount”",
+      "morphemes": [
+        {
+          "part": "size",
+          "meaning": "sit (via assize, a fixed amount)",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Old French assise → English assize → shortened to size",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "see",
+      "lang": "en",
+      "tier": "bonus",
+      "gloss": "of a bishop",
+      "definition": "the district a bishop rules",
+      "source": "Latin sedes, “a seat”",
+      "morphemes": [
+        {
+          "part": "see",
+          "meaning": "seat",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin sedes, “a seat” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedate",
+      "lang": "en",
+      "tier": "bonus",
+      "definition": "calm and unhurried; to calm with a drug",
+      "source": "Latin sedare, “to settle”, a form of sedere",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-ate",
+          "meaning": "makes a verb or adjective"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedare, “to settle”, a form of sedere → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedative",
+      "lang": "en",
+      "tier": "bonus",
+      "definition": "a drug that calms",
+      "source": "Latin sedare, “to settle”",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-ative",
+          "meaning": "tending to"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedare, “to settle” → English",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sentar",
+      "lang": "es",
+      "tier": "core",
+      "definition": "to seat; to suit",
+      "source": "Vulgar Latin sedentare",
+      "morphemes": [
+        {
+          "part": "sent",
+          "meaning": "sit (from sedent-)",
+          "root": true
+        },
+        {
+          "part": "-ar",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Vulgar Latin sedentare → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "asiento",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a seat",
+      "morphemes": [
+        {
+          "part": "a-",
+          "meaning": "to"
+        },
+        {
+          "part": "sient",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sede",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a headquarters; a seat of power",
+      "source": "Latin sedes, “a seat”",
+      "morphemes": [
+        {
+          "part": "sede",
+          "meaning": "seat",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin sedes, “a seat” → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sesión",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a session",
+      "source": "Latin sessio",
+      "morphemes": [
+        {
+          "part": "ses",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sessio → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedimento",
+      "lang": "es",
+      "tier": "core",
+      "definition": "sediment",
+      "source": "Latin sedimentum",
+      "morphemes": [
+        {
+          "part": "sedi",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-mento",
+          "meaning": "the result of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedimentum → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedentario",
+      "lang": "es",
+      "tier": "core",
+      "definition": "sedentary",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        },
+        {
+          "part": "-ario",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidir",
+      "lang": "es",
+      "tier": "core",
+      "definition": "to preside over",
+      "source": "Latin praesidere",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidere → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidente",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a president",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidencia",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a presidency",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the office of"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidio",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a prison; once, a fort",
+      "source": "Latin praesidium, “a garrison”",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidium, “a garrison” → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residir",
+      "lang": "es",
+      "tier": "core",
+      "definition": "to live in a place",
+      "source": "Latin residere",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin residere → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residencia",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a residence",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the state of"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residente",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a resident",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residuo",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a residue; waste",
+      "source": "Latin residuum",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-uo",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin residuum → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidio",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a subsidy; a benefit payment",
+      "source": "Latin subsidium",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin subsidium → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidiario",
+      "lang": "es",
+      "tier": "core",
+      "definition": "subsidiary",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-iario",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "insidioso",
+      "lang": "es",
+      "tier": "core",
+      "definition": "insidious",
+      "source": "Latin insidiae, “an ambush”",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in, on"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ioso",
+          "meaning": "full of"
+        }
+      ],
+      "path": "Latin sedēre → Latin insidiae, “an ambush” → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "disidente",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a dissident",
+      "source": "Latin dissidere",
+      "morphemes": [
+        {
+          "part": "dis-",
+          "meaning": "apart"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Latin dissidere → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "poseer",
+      "lang": "es",
+      "tier": "core",
+      "definition": "to possess",
+      "source": "Latin possidere",
+      "morphemes": [
+        {
+          "part": "po-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "seer",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin possidere → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "posesión",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a possession",
+      "morphemes": [
+        {
+          "part": "po-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "ses",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "obsesión",
+      "lang": "es",
+      "tier": "core",
+      "definition": "an obsession",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "against, in front of"
+        },
+        {
+          "part": "ses",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "asedio",
+      "lang": "es",
+      "tier": "core",
+      "definition": "a siege",
+      "morphemes": [
+        {
+          "part": "a-",
+          "meaning": "to"
+        },
+        {
+          "part": "sed",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "asiduo",
+      "lang": "es",
+      "tier": "core",
+      "definition": "assiduous; regular",
+      "source": "Latin assiduus",
+      "morphemes": [
+        {
+          "part": "a-",
+          "meaning": "to, at"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-uo",
+          "meaning": "having"
+        }
+      ],
+      "path": "Latin sedēre → Latin assiduus → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "ser",
+      "lang": "es",
+      "tier": "bonus",
+      "definition": "to be",
+      "source": "Latin esse, “to be”, with some forms from sedere",
+      "morphemes": [
+        {
+          "part": "ser",
+          "meaning": "be (partly from “sit”)",
+          "root": true
+        }
+      ],
+      "path": "Latin esse, “to be”, which took some of its forms from sedēre → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedante",
+      "lang": "es",
+      "tier": "bonus",
+      "definition": "a sedative",
+      "source": "Latin sedare, “to settle”",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-ante",
+          "meaning": "doing"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedare, “to settle” → Spanish",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sentar",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "to sit down; to seat",
+      "source": "Vulgar Latin sedentare",
+      "morphemes": [
+        {
+          "part": "sent",
+          "meaning": "sit (from sedent-)",
+          "root": true
+        },
+        {
+          "part": "-ar",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Vulgar Latin sedentare → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assento",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a seat",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to"
+        },
+        {
+          "part": "sent",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sede",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a headquarters; a seat of power",
+      "source": "Latin sedes, “a seat”",
+      "morphemes": [
+        {
+          "part": "sede",
+          "meaning": "seat",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin sedes, “a seat” → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sessão",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a session; a showing of a film",
+      "source": "Latin sessio",
+      "morphemes": [
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sessio → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedimento",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "sediment",
+      "source": "Latin sedimentum",
+      "morphemes": [
+        {
+          "part": "sedi",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-mento",
+          "meaning": "the result of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedimentum → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedentário",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "sedentary",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        },
+        {
+          "part": "-ário",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidir",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "to preside over",
+      "source": "Latin praesidere",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidere → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidente",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a president",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presidência",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a presidency",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ência",
+          "meaning": "the office of"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "presídio",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a prison",
+      "source": "Latin praesidium, “a garrison”",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidium, “a garrison” → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residir",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "to live in a place",
+      "source": "Latin residere",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin residere → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residência",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a residence",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ência",
+          "meaning": "the state of"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "residente",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a resident",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "resíduo",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a residue; waste",
+      "source": "Latin residuum",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-uo",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin residuum → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsídio",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a subsidy",
+      "source": "Latin subsidium",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin subsidium → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidiário",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "subsidiary",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-iário",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "insidioso",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "insidious",
+      "source": "Latin insidiae, “an ambush”",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in, on"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ioso",
+          "meaning": "full of"
+        }
+      ],
+      "path": "Latin sedēre → Latin insidiae, “an ambush” → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "dissidente",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a dissident",
+      "source": "Latin dissidere",
+      "morphemes": [
+        {
+          "part": "dis-",
+          "meaning": "apart"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Latin dissidere → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "possuir",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "to possess",
+      "source": "Latin possidere",
+      "morphemes": [
+        {
+          "part": "pos-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "suir",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin possidere → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "possessão",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a possession (often by a spirit)",
+      "morphemes": [
+        {
+          "part": "pos-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "obsessão",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "an obsession",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "against, in front of"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assédio",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "a siege; harassment",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to"
+        },
+        {
+          "part": "sed",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assíduo",
+      "lang": "pt",
+      "tier": "core",
+      "definition": "assiduous; regular",
+      "source": "Latin assiduus",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to, at"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-uo",
+          "meaning": "having"
+        }
+      ],
+      "path": "Latin sedēre → Latin assiduus → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "ser",
+      "lang": "pt",
+      "tier": "bonus",
+      "definition": "to be",
+      "source": "Latin esse, “to be”, with some forms from sedere",
+      "morphemes": [
+        {
+          "part": "ser",
+          "meaning": "be (partly from “sit”)",
+          "root": true
+        }
+      ],
+      "path": "Latin esse, “to be”, which took some of its forms from sedēre → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sedativo",
+      "lang": "pt",
+      "tier": "bonus",
+      "definition": "a sedative",
+      "source": "Latin sedare, “to settle”",
+      "morphemes": [
+        {
+          "part": "sed",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-ativo",
+          "meaning": "tending to"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedare, “to settle” → Portuguese",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "seoir",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to suit, to be fitting (old-fashioned)",
+      "morphemes": [
+        {
+          "part": "seoir",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "séance",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a session or meeting; a showing of a film",
+      "morphemes": [
+        {
+          "part": "sé",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ance",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "siège",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a seat; a headquarters; a siege",
+      "source": "Vulgar Latin sedicum",
+      "morphemes": [
+        {
+          "part": "siège",
+          "meaning": "seat (from sit)",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Vulgar Latin sedicum → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assiéger",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to besiege",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to"
+        },
+        {
+          "part": "siég",
+          "meaning": "seat (from sit)",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "asseoir",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to sit someone down; to establish",
+      "source": "Latin assidere",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to"
+        },
+        {
+          "part": "seoir",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin assidere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assise",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a foundation; in the plural, a criminal court",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to"
+        },
+        {
+          "part": "sise",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "surseoir",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to postpone (in law)",
+      "source": "Latin supersedere",
+      "morphemes": [
+        {
+          "part": "sur-",
+          "meaning": "above"
+        },
+        {
+          "part": "seoir",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin supersedere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sursis",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a postponement; a suspended sentence",
+      "morphemes": [
+        {
+          "part": "sur-",
+          "meaning": "above"
+        },
+        {
+          "part": "sis",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "session",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a session",
+      "source": "Latin sessio",
+      "morphemes": [
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sessio → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sédiment",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "sediment",
+      "source": "Latin sedimentum",
+      "morphemes": [
+        {
+          "part": "sédi",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-ment",
+          "meaning": "the result of"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedimentum → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sédentaire",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "sedentary",
+      "morphemes": [
+        {
+          "part": "séd",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        },
+        {
+          "part": "-aire",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "présider",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to preside over",
+      "source": "Latin praesidere",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin praesidere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "président",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a president",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "présidence",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a presidency",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before, in front"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the office of"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "résider",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to live in a place",
+      "source": "Latin residere",
+      "morphemes": [
+        {
+          "part": "ré-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin residere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "résidence",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a residence",
+      "morphemes": [
+        {
+          "part": "ré-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "résident",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a resident, especially a foreign one",
+      "morphemes": [
+        {
+          "part": "ré-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "résidu",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a residue",
+      "source": "Latin residuum",
+      "morphemes": [
+        {
+          "part": "ré-",
+          "meaning": "back"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-u",
+          "meaning": "makes a noun"
+        }
+      ],
+      "path": "Latin sedēre → Latin residuum → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subside",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a subsidy (usually plural)",
+      "source": "Latin subsidium",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "side",
+          "meaning": "sit",
+          "root": true
+        }
+      ],
+      "path": "Latin sedēre → Latin subsidium → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "subsidiaire",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "subsidiary",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under, behind"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-iaire",
+          "meaning": "relating to"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "insidieux",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "insidious",
+      "source": "Latin insidiae, “an ambush”",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in, on"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ieux",
+          "meaning": "full of"
+        }
+      ],
+      "path": "Latin sedēre → Latin insidiae, “an ambush” → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "dissident",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a dissident",
+      "source": "Latin dissidere",
+      "morphemes": [
+        {
+          "part": "dis-",
+          "meaning": "apart"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "one who"
+        }
+      ],
+      "path": "Latin sedēre → Latin dissidere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "posséder",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to possess",
+      "source": "Latin possidere",
+      "morphemes": [
+        {
+          "part": "pos-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "séd",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin possidere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "possession",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "a possession",
+      "morphemes": [
+        {
+          "part": "pos-",
+          "meaning": "able, in power"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "obséder",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "to obsess",
+      "source": "Latin obsidere",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "against, in front of"
+        },
+        {
+          "part": "séd",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "makes a verb"
+        }
+      ],
+      "path": "Latin sedēre → Latin obsidere → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "obsession",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "an obsession",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "against, in front of"
+        },
+        {
+          "part": "sess",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
+      "path": "Latin sedēre → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "assidu",
+      "lang": "fr",
+      "tier": "core",
+      "definition": "assiduous; regular",
+      "source": "Latin assiduus",
+      "morphemes": [
+        {
+          "part": "as-",
+          "meaning": "to, at"
+        },
+        {
+          "part": "sid",
+          "meaning": "sit",
+          "root": true
+        },
+        {
+          "part": "-u",
+          "meaning": "having"
+        }
+      ],
+      "path": "Latin sedēre → Latin assiduus → French",
+      "variants": [],
+      "reviewed": false
+    },
+    {
+      "word": "sédatif",
+      "lang": "fr",
+      "tier": "bonus",
+      "definition": "a sedative",
+      "source": "Latin sedare, “to settle”",
+      "morphemes": [
+        {
+          "part": "séd",
+          "meaning": "sit, settle",
+          "root": true
+        },
+        {
+          "part": "-atif",
+          "meaning": "tending to"
+        }
+      ],
+      "path": "Latin sedēre → Latin sedare, “to settle” → French",
+      "variants": [],
+      "reviewed": false
+    }
+  ]
+}
