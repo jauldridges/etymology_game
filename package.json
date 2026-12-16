@@ -10,6 +10,7 @@
     "serve": "node tools/serve.mjs",
     "import-drafts": "node tools/import-drafts.mjs",
     "e2e": "node test/e2e.mjs",
-    "build": "node tools/build-standalone.mjs"
+    "build": "node tools/build-standalone.mjs",
+    "build:review": "node tools/build-review.mjs"
   }
 }

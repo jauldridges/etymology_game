@@ -51,3 +51,24 @@ test('display stems must appear in some key word', () => {
   p.root.displayStems = ['zzz'];
   assert.ok(errs(p).some((m) => m.includes('display stem "zzz"')));
 });
+
+test('a review marks, removes and lists fixes without touching the rest', async () => {
+  const { applyReview } = await import('../tools/apply-review.mjs');
+  const key = {
+    id: 'x',
+    entries: [
+      { word: 'a', lang: 'en', reviewed: false }, { word: 'b', lang: 'en', reviewed: false },
+      { word: 'c', lang: 'fr', reviewed: false }, { word: 'd', lang: 'fr', reviewed: false },
+    ],
+    notRelated: [{ word: 'z', lang: 'en', why: 'w', reviewed: false }],
+  };
+  const { puzzle, report } = applyReview(key, {
+    'e|en|a': { v: 'ok' }, 'e|en|b': { v: 'remove', note: 'not a word' }, 'e|fr|c': { v: 'fix', note: 'wrong path' },
+    'n|en|z': { v: 'ok' }, 'e|en|gone': { v: 'ok' },
+  });
+  assert.deepEqual(puzzle.entries.map((e) => [e.word, e.reviewed]), [['a', true], ['c', false], ['d', false]]);
+  assert.equal(puzzle.notRelated[0].reviewed, true);
+  assert.equal(report.left, 2);
+  assert.deepEqual(report.unknown, ['e|en|gone']);
+  assert.equal(key.entries.length, 4, 'the input is not changed');
+});

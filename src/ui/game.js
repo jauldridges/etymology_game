@@ -136,12 +136,77 @@ export async function mountGame(container, options = {}) {
   // headerStyle: what the play screen leads with. 'stems' = the stems as they
   // show up in modern words (-graph-, -gram-); 'root' = the dictionary form (γράφω).
   // languages: the ones this player wants to play; each puzzle uses those it offers.
-  const settings = { bonusMode: 'off', headerStyle: 'stems', languages: ['en'], seenHow: false, ...store.get('settings', {}) };
+  const settings = { bonusMode: 'off', headerStyle: 'stems', languages: ['en'], seenHow: false, tips: {}, ...store.get('settings', {}) };
   delete settings.header; // the older setting's name, from before stems-first was the default
   let timer = null;
   let game = null; // { day, puzzle, saveKey, progress }
 
-  const wrap = (inner, cls = '') => { container.innerHTML = `<div class="rg-wrap ${cls}">${inner}</div>`; };
+  let tipOff = null; // removes the open tip, if any
+  const wrap = (inner, cls = '') => { tipOff?.(); container.innerHTML = `<div class="rg-wrap ${cls}">${inner}</div>`; };
+
+  // ---------- Tips ----------
+  // First-time pop-ups that point at one feature each. `steps` are
+  // { sel, title, text }; steps whose target is not on screen are skipped.
+  function tour(name, steps) {
+    if (settings.tips?.[name]) return;
+    const live = steps.filter((st) => container.querySelector(st.sel));
+    const host = container.querySelector('.rg-wrap');
+    if (!live.length || !host) return;
+    let i = 0;
+    let target = null;
+    const box = document.createElement('div');
+    box.className = 'rg-tip';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-label', 'Tip');
+    host.appendChild(box);
+
+    const place = () => {
+      const t = target.getBoundingClientRect();
+      const w = host.getBoundingClientRect();
+      const below = t.bottom + box.offsetHeight + 16 <= window.innerHeight || t.top < box.offsetHeight + 16;
+      box.classList.toggle('rg-tip-above', !below);
+      box.style.top = `${(below ? t.bottom + 12 : t.top - box.offsetHeight - 12) - w.top}px`;
+      const mid = Math.min(Math.max(t.left + Math.min(t.width / 2, 60) - box.getBoundingClientRect().left, 20), box.offsetWidth - 20);
+      box.style.setProperty('--arrow', `${mid}px`);
+    };
+    const close = () => {
+      target?.classList.remove('rg-tip-target');
+      box.remove();
+      window.removeEventListener('resize', place);
+      tipOff = null;
+    };
+    const seen = (names) => {
+      settings.tips = { ...settings.tips, ...Object.fromEntries(names.map((n) => [n, true])) };
+      store.set('settings', settings);
+      close();
+    };
+    const show = () => {
+      target?.classList.remove('rg-tip-target');
+      const st = live[i];
+      target = container.querySelector(st.sel);
+      target.classList.add('rg-tip-target');
+      const last = i === live.length - 1;
+      box.innerHTML = `
+        <p class="rg-tip-title">${h(st.title)}</p>
+        <p class="rg-tip-text">${h(st.text)}</p>
+        <div class="rg-tip-row">
+          ${last ? '<span></span>' : '<button type="button" class="rg-link" data-tip="skip">Skip tips</button>'}
+          <span class="rg-tip-right">${live.length > 1 ? `<span class="rg-tip-count">${i + 1} of ${live.length}</span>` : ''}
+          <button type="button" class="rg-btn" data-tip="next">${last ? 'Got it' : 'Next'}</button></span>
+        </div>`;
+      box.querySelector('[data-tip="skip"]')?.addEventListener('click', () => seen(['today', 'play']));
+      box.querySelector('[data-tip="next"]').addEventListener('click', () => {
+        if (last) return seen([name]);
+        i++;
+        show();
+      });
+      place();
+      box.scrollIntoView({ block: 'nearest' });
+    };
+    window.addEventListener('resize', place);
+    tipOff = close;
+    show();
+  }
   const header = (right = '') => `
     <header class="rg-top"><span class="rg-brand">${h(GAME_NAME)}</span><span class="rg-top-links">${right}</span></header>`;
   const HOW_LINK = '<button class="rg-link" data-act="how">How to play</button>';
@@ -313,6 +378,13 @@ export async function mountGame(container, options = {}) {
         renderPlay();
       },
     });
+    if (!progress.finished) {
+      tour('today', [{
+        sel: '.rg-langpick',
+        title: 'Choose your languages',
+        text: 'You start in English. Tap a language to add it, or tap it again to drop it. Only the ones you choose count toward your score.',
+      }]);
+    }
   }
 
   // ---------- How to play ----------
@@ -321,17 +393,15 @@ export async function mountGame(container, options = {}) {
     wrap(`${header()}
       <main class="rg-how">
         <h1>How to play</h1>
-        <ol>
-          <li><strong>Each day has one old root word.</strong> You see the pieces of it that survive in today's words, like <span class="rg-how-stem">-capit-</span> and <span class="rg-how-stem">-chef-</span> from the Latin word for “head”.</li>
-          <li><strong>Type every word you think grew from it.</strong> <i>Captain</i>, <i>chapter</i> and <i>decapitate</i> all count.</li>
-          <li><strong>Choose your languages.</strong> Play in English alone, or add others. Only the ones you choose count toward your score.</li>
-          <li><strong>Watch for lookalikes.</strong> Some words look related and are not. The game tells you why.</li>
-          <li><strong>Stuck? Ask for a hint.</strong> When you are done, finish to see the whole family and what each part of a word means.</li>
-        </ol>
-        <p class="rg-muted">Your progress is saved on this device, so you can come back through the day.</p>
+        <ul>
+          <li><strong>Each day brings one old root word</strong> and the pieces of it that survive in today’s words.</li>
+          <li><strong>Type every word you think grew from it.</strong> From the Latin for “head”, <span class="rg-how-stem">-capit-</span> and <span class="rg-how-stem">-chef-</span>, you get <i>captain</i>, <i>chapter</i> and <i>decapitate</i>.</li>
+        </ul>
+        ${settings.seenHow ? '<p><button type="button" class="rg-link" data-act="tips-again">Show me the tips again</button></p>' : ''}
         <div class="rg-btn-row"><button class="rg-btn" data-act="how-done">${settings.seenHow ? 'Back to the puzzle' : 'Got it'}</button></div>
       </main>`);
-    bind({ 'how-done': () => { settings.seenHow = true; store.set('settings', settings); renderToday(); } });
+    const back = () => { settings.seenHow = true; store.set('settings', settings); renderToday(); };
+    bind({ 'how-done': back, 'tips-again': () => { settings.tips = {}; back(); } });
     window.scrollTo?.(0, 0);
   }
 
@@ -395,7 +465,7 @@ export async function mountGame(container, options = {}) {
       'test-replay': replayPuzzle,
       'test-wipe': () => {
         store.clearAll();
-        Object.assign(settings, { bonusMode: 'off', headerStyle: 'stems', languages: ['en'], seenHow: true });
+        Object.assign(settings, { bonusMode: 'off', headerStyle: 'stems', languages: ['en'], seenHow: true, tips: { today: true, play: true } });
         store.set('settings', settings);
         openToday().then(() => toast('All saved progress erased'));
       },
@@ -708,6 +778,13 @@ export async function mountGame(container, options = {}) {
 
     drawScore();
     input.focus();
+    if (progress.mode !== 'blitz') {
+      tour('play', [
+        { sel: '.rg-stems', title: 'Look for these pieces', text: 'They are what is left of the old root inside today’s words. Type any word you think grew from it.' },
+        { sel: '[data-act="hint"]', title: 'Stuck? Ask for a hint', text: 'A hint describes one word you have not found yet: its length, how it starts, and what it means.' },
+        { sel: '[data-act="finish"]', title: 'Finish when you are ready', text: 'Your words are saved, so you can come back through the day. Finishing shows the whole family and what each part of a word means.' },
+      ]);
+    }
   }
 
   function finish() {

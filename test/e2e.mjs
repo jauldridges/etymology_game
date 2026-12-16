@@ -46,6 +46,17 @@ async function open(pg, url) {
     await pg.click('[data-act="how-done"]');
     await pg.waitForSelector('.rg-root');
   }
+  if (await pg.locator('[data-tip="next"]').count()) {
+    await pg.click('[data-tip="next"]'); // the language tip
+    await pg.evaluate(() => { // and no play-screen tips either
+      const k = Object.keys(localStorage).find((x) => x.endsWith(':settings'));
+      const v = JSON.parse(localStorage.getItem(k));
+      v.tips = { today: true, play: true };
+      localStorage.setItem(k, JSON.stringify(v));
+    });
+    await pg.reload();
+    await pg.waitForSelector('.rg-root');
+  }
 }
 
 async function pickAllLanguages() {
@@ -60,6 +71,13 @@ await page.waitForSelector('.rg-how');
 await noHorizontalScroll();
 await page.screenshot({ path: `${outDir}/how-to-play.png`, fullPage: true });
 await page.click('[data-act="how-done"]');
+// A pop-up points at the language picker.
+assert.ok((await page.textContent('.rg-tip')).includes('Choose your languages'));
+assert.ok(await page.locator('.rg-langpick.rg-tip-target').count(), 'the tip marks what it describes');
+await noHorizontalScroll();
+await page.screenshot({ path: `${outDir}/tip-languages.png` });
+await page.click('[data-tip="next"]');
+assert.equal(await page.locator('.rg-tip').count(), 0);
 assert.deepEqual(await page.$$eval('.rg-lang[aria-pressed="true"]', (b) => b.map((x) => x.dataset.lang)), ['en'], 'English alone is the default');
 const enTotal = Number(await page.textContent('.rg-section strong'));
 await page.click('.rg-lang[data-lang="en"]');
@@ -72,6 +90,21 @@ await page.screenshot({ path: `${outDir}/today-english.png`, fullPage: true });
 
 // Feedback cards: a find, a miss, a close lookalike, another language, a hint.
 await page.click('[data-act="start"]');
+// Three pop-ups on the first puzzle: the stems, hints, finishing.
+assert.ok((await page.textContent('.rg-tip')).includes('Look for these pieces'));
+await page.click('[data-tip="next"]');
+assert.ok((await page.textContent('.rg-tip')).includes('hint'));
+assert.ok(await page.locator('[data-act="hint"].rg-tip-target').count());
+await noHorizontalScroll();
+await page.waitForTimeout(300);
+await page.screenshot({ path: `${outDir}/tip-hint.png` });
+await page.click('[data-tip="next"]');
+assert.ok((await page.textContent('.rg-tip')).includes('Finish'));
+await page.click('[data-tip="next"]');
+assert.equal(await page.locator('.rg-tip').count(), 0);
+await page.reload();
+await page.click('[data-act="continue"]');
+assert.equal(await page.locator('.rg-tip').count(), 0, 'tips show once');
 assert.equal(await page.locator('.rg-tab').count(), 0, 'one language shows no tabs');
 assert.equal(await page.locator('.rg-accents').count(), 0, 'English needs no accent keys');
 await type('decapitate');

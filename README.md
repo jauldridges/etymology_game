@@ -93,6 +93,14 @@ has one) and is counted in the share block. A streak day counts once a word is
 found in the current daily puzzle. The road from here to a public site is in
 `docs/launch-plan.md`.
 
+## Reviewing the word lists
+
+`npm run build:review` writes `review.html`: one card per key entry with three
+verdicts (correct, fix it, remove) and a note. Decisions are kept in the
+browser; "Copy my review" exports them, and `node tools/apply-review.mjs
+<file>` marks, removes and lists fixes in the key files. `docs/puzzle-bank.md`
+estimates how many puzzles English can support and drafts the first eight weeks.
+
 ## Bonus scoring setting
 
 The setting is on the Today screen, because the design leaves it open. It has three modes:
