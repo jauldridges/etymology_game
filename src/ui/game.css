@@ -322,3 +322,29 @@
 .roots-game .rg-stems-4 .rg-stem { font-size: 34px; }
 .roots-game .rg-stems-many { gap: 2px 14px; }
 .roots-game .rg-stems-many .rg-stem { font-size: 29px; }
+
+/* Header links, language picker, how to play, hints */
+.roots-game .rg-top-links { display: flex; gap: 16px; align-items: baseline; }
+.roots-game .rg-langpick { margin-top: 18px; }
+.roots-game .rg-langpick-label { font-family: var(--sans); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
+.roots-game .rg-langpick-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.roots-game .rg-lang {
+  font-family: var(--sans); font-size: 16px; min-height: 44px; padding: 6px 14px; border-radius: 999px;
+  border: 1.5px solid var(--rule); background: none; color: var(--ink-soft);
+}
+.roots-game .rg-lang::before { content: "+ "; }
+.roots-game .rg-lang[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.roots-game .rg-lang[aria-pressed="true"]::before { content: "✓ "; }
+.roots-game .rg-how h1 { font-size: 30px; margin-bottom: 16px; }
+.roots-game .rg-how ol { padding-left: 22px; margin: 0 0 18px; display: grid; gap: 14px; }
+.roots-game .rg-how li { line-height: 1.45; }
+.roots-game .rg-how-stem { font-weight: 600; color: var(--accent); white-space: nowrap; }
+.roots-game .rg-how .rg-btn-row { margin-top: 20px; }
+.roots-game .rg-helprow { display: flex; justify-content: space-between; align-items: baseline; margin-top: 8px; }
+.roots-game .rg-fb-hint { border-style: dotted; border-color: var(--accent); animation: rg-in 0.2s ease-out; }
+.roots-game .rg-fb-hint .rg-fb-icon { background: none; color: var(--accent); border: 2px dotted var(--accent); }
+.roots-game .rg-fb-hint .rg-fb-title { font-size: 21px; color: var(--accent); }
+.roots-game .rg-tabs.rg-tabs-single { border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin-top: 14px; }
+.roots-game .rg-found-head { font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0.04em; color: var(--ink-soft); margin: 0; }
+.roots-game .rg-more-langs { margin-top: 16px; justify-content: center; }
+.roots-game .rg-cols.rg-cols-one { grid-auto-columns: 100%; max-width: 760px; margin-inline: auto; padding-inline: 0; }

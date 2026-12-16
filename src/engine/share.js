@@ -10,9 +10,10 @@ function bar(found, total) {
 }
 
 // The spoiler-free result: puzzle number, root, rank, score, one bar per language.
-export function buildShareText({ number, rootLabel, score, languages, blitz = false, url }) {
+export function buildShareText({ number, rootLabel, score, languages, blitz = false, hints = 0, url }) {
   const head = [`${GAME_NAME}${number ? ` #${number}` : ''} · ${rootLabel}`];
   if (blitz) head.push('60s blitz');
+  if (hints) head.push(`${hints} ${hints === 1 ? 'hint' : 'hints'}`);
   const extra = score.extra ? ` +${score.extra} bonus` : '';
   const lines = [
     head.join(' · '),

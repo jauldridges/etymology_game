@@ -17,7 +17,7 @@
 //   data        { schedule, puzzles: { <id>: <key file> } } to skip fetching (play.html uses this)
 //
 // The page's own URL may also set ?puzzle=<id> and ?date=YYYY-MM-DD for testing.
-import { preparePuzzle, LANGUAGE_NAMES } from '../engine/puzzle.js';
+import { preparePuzzle, activeLanguages, scopePuzzle, LANGUAGE_NAMES } from '../engine/puzzle.js';
 import { checkGuess } from '../engine/match.js';
 import { computeScore, RANKS, BONUS_MODES } from '../engine/score.js';
 import { buildShareText, GAME_NAME } from '../engine/share.js';
@@ -44,6 +44,9 @@ const BONUS_LABELS = {
 
 const h = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const langName = (l) => LANGUAGE_NAMES[l] ?? l;
+const listOf = (items, last = 'and') => (items.length <= 1 ? items.join('')
+  : `${items.slice(0, -1).join(', ')} ${last} ${items[items.length - 1]}`);
+const dayBefore = (key) => { const d = new Date(`${key}T12:00:00`); d.setDate(d.getDate() - 1); return dateKey(d); };
 
 function makeStore(custom) {
   let backing = custom;
@@ -132,14 +135,16 @@ export async function mountGame(container, options = {}) {
 
   // headerStyle: what the play screen leads with. 'stems' = the stems as they
   // show up in modern words (-graph-, -gram-); 'root' = the dictionary form (γράφω).
-  const settings = { bonusMode: 'off', headerStyle: 'stems', ...store.get('settings', {}) };
+  // languages: the ones this player wants to play; each puzzle uses those it offers.
+  const settings = { bonusMode: 'off', headerStyle: 'stems', languages: ['en'], seenHow: false, ...store.get('settings', {}) };
   delete settings.header; // the older setting's name, from before stems-first was the default
   let timer = null;
   let game = null; // { day, puzzle, saveKey, progress }
 
   const wrap = (inner, cls = '') => { container.innerHTML = `<div class="rg-wrap ${cls}">${inner}</div>`; };
   const header = (right = '') => `
-    <header class="rg-top"><span class="rg-brand">${h(GAME_NAME)}</span>${right}</header>`;
+    <header class="rg-top"><span class="rg-brand">${h(GAME_NAME)}</span><span class="rg-top-links">${right}</span></header>`;
+  const HOW_LINK = '<button class="rg-link" data-act="how">How to play</button>';
 
   function toast(msg) {
     container.querySelector('.rg-toast')?.remove();
@@ -159,21 +164,53 @@ export async function mountGame(container, options = {}) {
 
   function saveProgress() { store.set(game.saveKey, game.progress); }
 
-  function score() {
-    return computeScore(game.puzzle, new Set(game.progress.found), settings.bonusMode);
+  // The languages in play: the player's choice until the puzzle is finished,
+  // then whatever it was finished with (older saves have none: every language).
+  function playLangs() {
+    const { puzzle, progress } = game;
+    if (progress.finished) return progress.langs ?? puzzle.languages;
+    return activeLanguages(puzzle, settings.languages);
   }
 
-  async function openDay(day) {
+  function score() {
+    return computeScore(scopePuzzle(game.puzzle, playLangs()), new Set(game.progress.found), settings.bonusMode);
+  }
+
+  function markFinished() {
+    game.progress.langs = playLangs();
+    game.progress.finished = true;
+    saveProgress();
+  }
+
+  // ---------- Streak ----------
+  // A day counts once the player finds a word in the current daily puzzle.
+  function streakNow() {
+    const st = store.get('stats', null);
+    if (!st) return 0;
+    return st.last === today || st.last === dayBefore(today) ? st.streak : 0;
+  }
+
+  function touchStreak() {
+    if (!game.daily) return;
+    const st = store.get('stats', { streak: 0, best: 0, last: null });
+    if (st.last === today) return;
+    st.streak = st.last === dayBefore(today) ? st.streak + 1 : 1;
+    st.best = Math.max(st.best, st.streak);
+    st.last = today;
+    store.set('stats', st);
+  }
+
+  async function openDay(day, daily = false) {
     stopTimer();
     try {
       const puzzle = await loadPuzzle(day.puzzle);
       const saveKey = `progress:${day.date ?? 'free'}:${puzzle.id}`;
-      const progress = { found: [], mode: null, blitzEndsAt: null, finished: false, ...store.get(saveKey, {}) };
-      game = { day, puzzle, saveKey, progress };
+      const progress = { found: [], mode: null, blitzEndsAt: null, finished: false, hinted: [], ...store.get(saveKey, {}) };
+      game = { day, puzzle, saveKey, progress, daily };
       if (progress.mode === 'blitz' && !progress.finished && progress.blitzEndsAt && Date.now() >= progress.blitzEndsAt) {
-        progress.finished = true;
-        saveProgress();
+        markFinished();
       }
+      if (!settings.seenHow) return renderHow();
       renderToday();
     } catch (e) {
       wrap(`${header()}<p>${h(e.message)}</p>`);
@@ -200,6 +237,8 @@ export async function mountGame(container, options = {}) {
     const root = puzzle.roots[0];
     const started = progress.found.length > 0 || progress.mode;
     const total = s.total;
+    const langs = playLangs();
+    const streak = streakNow();
     const dateLine = day.number
       ? `No. ${day.number} · ${new Date(`${day.date}T12:00:00`).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}`
       : 'Practice puzzle';
@@ -214,22 +253,28 @@ export async function mountGame(container, options = {}) {
         <button class="rg-btn rg-ghost" data-act="blitz">60-second blitz</button>`;
     }
 
-    wrap(`${header('<button class="rg-link" data-act="archive">Past puzzles</button>')}
+    const langPick = progress.finished
+      ? `<ul class="rg-tags" aria-label="Languages played">${langs.map((l) => `<li class="rg-tag">${h(langName(l))}</li>`).join('')}</ul>`
+      : `<div class="rg-langpick" role="group" aria-labelledby="rg-langpick-label">
+          <p id="rg-langpick-label" class="rg-langpick-label">Play in</p>
+          <div class="rg-langpick-row">${puzzle.languages.map((l) => `<button type="button" class="rg-lang" data-lang="${l}" aria-pressed="${langs.includes(l)}">${h(langName(l))}</button>`).join('')}</div>
+          <p class="rg-muted rg-small">Choose one language or several. Only those count.</p>
+        </div>`;
+
+    wrap(`${header(`${HOW_LINK}<button class="rg-link" data-act="archive">Past puzzles</button>`)}
       <main>
         <section class="rg-card" aria-labelledby="rg-root">
-          <p class="rg-kicker">${h(dateLine)}</p>
+          <p class="rg-kicker">${h(dateLine)}${streak ? ` · Streak: ${streak} ${streak === 1 ? 'day' : 'days'}` : ''}</p>
           ${puzzle.roots.map((r) => `
             <h1 id="rg-root" class="rg-root" lang="${ROOT_LANG_ATTR[r.family] ?? ''}">${h(r.form)}</h1>
             ${r.transliteration !== r.form ? `<p class="rg-translit">${h(r.transliteration)}</p>` : ''}
             <p class="rg-meaning">“${h(r.meaning)}” <span class="rg-muted rg-small">· ${h(FAMILY_NAMES[r.family] ?? '')}</span></p>
             ${formsHtml(r)}`).join('')}
-          <ul class="rg-tags" aria-label="Languages in play">
-            ${puzzle.languages.map((l) => `<li class="rg-tag">${h(langName(l))}</li>`).join('')}
-          </ul>
+          ${langPick}
           ${puzzle.status !== 'ready' ? '<p class="rg-draft">Test puzzle: this word list has not been checked yet.</p>' : ''}
         </section>
         <section class="rg-section">
-          <p>Find as many words as you can that grow from <i>${h(root.transliteration)}</i>, in any of these languages. There are <strong>${total}</strong> to find${puzzle.difficulty ? ` · ${h(puzzle.difficulty[0].toUpperCase() + puzzle.difficulty.slice(1))}` : ''}.</p>
+          <p>Find as many words as you can that grow from <i>${h(root.transliteration)}</i>, in ${h(listOf(langs.map(langName)))}. There are <strong>${total}</strong> to find${puzzle.difficulty ? ` · ${h(puzzle.difficulty[0].toUpperCase() + puzzle.difficulty.slice(1))}` : ''}.</p>
           ${started && !progress.finished ? `<p class="rg-muted rg-small" style="margin-top:6px">So far: ${s.found} of ${total} words, ${h(s.rank.name)}.</p>` : ''}
           <div class="rg-btn-row" style="margin-top:16px">${actions}</div>
         </section>
@@ -246,7 +291,17 @@ export async function mountGame(container, options = {}) {
       store.set('settings', settings);
       renderToday();
     });
+    container.querySelectorAll('.rg-lang').forEach((b) => b.addEventListener('click', () => {
+      const l = b.dataset.lang;
+      const next = langs.includes(l) ? langs.filter((x) => x !== l) : [...langs, l];
+      if (!next.length) return toast('Keep at least one language');
+      // Languages this puzzle does not offer keep their setting.
+      settings.languages = [...settings.languages.filter((x) => !puzzle.languages.includes(x)), ...next];
+      store.set('settings', settings);
+      renderToday();
+    }));
     bind({
+      how: renderHow,
       archive: renderArchive,
       reveal: renderReveal,
       continue: renderPlay,
@@ -258,6 +313,26 @@ export async function mountGame(container, options = {}) {
         renderPlay();
       },
     });
+  }
+
+  // ---------- How to play ----------
+  function renderHow() {
+    stopTimer();
+    wrap(`${header()}
+      <main class="rg-how">
+        <h1>How to play</h1>
+        <ol>
+          <li><strong>Each day has one old root word.</strong> You see the pieces of it that survive in today's words, like <span class="rg-how-stem">-capit-</span> and <span class="rg-how-stem">-chef-</span> from the Latin word for “head”.</li>
+          <li><strong>Type every word you think grew from it.</strong> <i>Captain</i>, <i>chapter</i> and <i>decapitate</i> all count.</li>
+          <li><strong>Choose your languages.</strong> Play in English alone, or add others. Only the ones you choose count toward your score.</li>
+          <li><strong>Watch for lookalikes.</strong> Some words look related and are not. The game tells you why.</li>
+          <li><strong>Stuck? Ask for a hint.</strong> When you are done, finish to see the whole family and what each part of a word means.</li>
+        </ol>
+        <p class="rg-muted">Your progress is saved on this device, so you can come back through the day.</p>
+        <div class="rg-btn-row"><button class="rg-btn" data-act="how-done">${settings.seenHow ? 'Back to the puzzle' : 'Got it'}</button></div>
+      </main>`);
+    bind({ 'how-done': () => { settings.seenHow = true; store.set('settings', settings); renderToday(); } });
+    window.scrollTo?.(0, 0);
   }
 
   // ---------- Testing tools ----------
@@ -298,7 +373,7 @@ export async function mountGame(container, options = {}) {
   }
 
   function replayPuzzle() {
-    game.progress = { found: [], mode: null, blitzEndsAt: null, finished: false };
+    game.progress = { found: [], mode: null, blitzEndsAt: null, finished: false, hinted: [] };
     saveProgress();
     store.set(`result:${game.day.date ?? 'free'}:${game.puzzle.id}`, null);
     renderToday();
@@ -315,12 +390,13 @@ export async function mountGame(container, options = {}) {
       'test-go': () => {
         const date = container.querySelector('#rg-test-puzzle').value;
         const day = numberedDays(schedule).find((d) => d.date === date);
-        if (day) openDay(day);
+        if (day) openDay(day, day.date === puzzleForDate(schedule, today)?.date);
       },
       'test-replay': replayPuzzle,
       'test-wipe': () => {
         store.clearAll();
-        Object.assign(settings, { bonusMode: 'off', headerStyle: 'stems' });
+        Object.assign(settings, { bonusMode: 'off', headerStyle: 'stems', languages: ['en'], seenHow: true });
+        store.set('settings', settings);
         openToday().then(() => toast('All saved progress erased'));
       },
     });
@@ -390,8 +466,10 @@ export async function mountGame(container, options = {}) {
   function renderPlay() {
     const { puzzle, progress } = game;
     if (progress.finished) return renderReveal();
-    const accents = [...new Set(puzzle.languages.flatMap((l) => ACCENTS[l] ?? []))];
-    let tab = puzzle.languages[0];
+    stopTimer();
+    const langs = playLangs();
+    const accents = [...new Set(langs.flatMap((l) => ACCENTS[l] ?? []))];
+    let tab = langs[0];
     const freshIds = new Set();
 
     wrap(`
@@ -408,6 +486,7 @@ export async function mountGame(container, options = {}) {
         <button class="rg-btn" type="submit">Enter</button>
       </form>
       ${accents.length ? `<div class="rg-accents" aria-label="Accented letters (optional: words match without them)"><span class="rg-accents-note">Accents optional</span>${accents.map((a) => `<button type="button" class="rg-key" data-char="${h(a)}">${h(a)}</button>`).join('')}</div>` : ''}
+      ${progress.mode === 'blitz' ? '' : '<div class="rg-helprow"><button type="button" class="rg-link" data-act="hint">Give me a hint</button><span class="rg-muted rg-small rg-hint-count"></span></div>'}
       <div class="rg-feedback" aria-live="polite" aria-atomic="true"></div>
       <div class="rg-tabs" role="tablist" aria-label="Found words by language"></div>
       <div class="rg-panel" role="tabpanel"></div>
@@ -422,10 +501,16 @@ export async function mountGame(container, options = {}) {
     function drawScore() {
       const s = score();
       rankEl.innerHTML = rankBarHtml(s);
-      tabsEl.innerHTML = puzzle.languages.map((l) => {
-        const pl = s.perLang[l];
-        return `<button class="rg-tab" role="tab" data-lang="${l}" aria-selected="${l === tab}">${h(langName(l))}<span class="rg-tab-count">${pl.found} / ${pl.total}</span></button>`;
-      }).join('');
+      // One language needs no tabs: a plain heading does.
+      tabsEl.classList.toggle('rg-tabs-single', langs.length === 1);
+      tabsEl.innerHTML = langs.length === 1
+        ? `<h2 class="rg-found-head">Your ${h(langName(tab))} words</h2>`
+        : langs.map((l) => {
+          const pl = s.perLang[l];
+          return `<button class="rg-tab" role="tab" data-lang="${l}" aria-selected="${l === tab}">${h(langName(l))}<span class="rg-tab-count">${pl.found} / ${pl.total}</span></button>`;
+        }).join('');
+      const hintCount = container.querySelector('.rg-hint-count');
+      if (hintCount) hintCount.textContent = progress.hinted.length ? `${progress.hinted.length} used` : '';
       tabsEl.querySelectorAll('.rg-tab').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.lang; drawScore(); }));
       const found = new Set(progress.found);
       const words = puzzle.entries.filter((e) => e.lang === tab && found.has(e.id));
@@ -486,9 +571,36 @@ export async function mountGame(container, options = {}) {
       form.classList.add('rg-shake');
     }
 
+    // A hint describes one word the player has not found, in the language
+    // they are looking at, without giving it away.
+    function hint() {
+      const found = new Set(progress.found);
+      const open = puzzle.entries.filter((e) => e.lang === tab && !found.has(e.id) && puzzle.tiers[e.tier]?.scoring !== 'bonus');
+      if (!open.length) {
+        card('repeat', { icon: '✓', title: 'Nothing left to hint', sub: `You have every ${h(langName(tab))} word.` });
+        return input.focus();
+      }
+      const unseen = open.filter((e) => !progress.hinted.includes(e.id));
+      const pool = unseen.length ? unseen : open;
+      const withDef = pool.filter((e) => e.definition);
+      const pick = (withDef.length ? withDef : pool)[Math.floor(Math.random() * (withDef.length ? withDef : pool).length)];
+      if (!progress.hinted.includes(pick.id)) { progress.hinted.push(pick.id); saveProgress(); }
+      const words = pick.word.split(/\s+/).length;
+      const size = words > 1 ? `${words} words` : `${[...pick.word].length} letters`;
+      const lead = [...pick.word].slice(0, pick.definition ? 2 : 3).join('');
+      card('hint', {
+        icon: '?',
+        title: 'Hint',
+        sub: `${h(langName(pick.lang))} · ${size} · starts with <strong>${h(lead)}</strong>`,
+        detail: pick.definition ? h(pick.definition) : '',
+      });
+      drawScore();
+      input.focus();
+    }
+
     function submit() {
       const typed = input.value;
-      const result = checkGuess(puzzle, typed, new Set(progress.found));
+      const result = checkGuess(puzzle, typed, new Set(progress.found), langs);
       input.value = '';
       if (result.kind === 'empty') return;
       if (result.kind === 'new') {
@@ -496,6 +608,7 @@ export async function mountGame(container, options = {}) {
         freshIds.clear();
         for (const e of result.entries) { progress.found.push(e.id); freshIds.add(e.id); }
         saveProgress();
+        touchStreak();
         const after = score();
         const langs = [...new Set(result.entries.map((e) => e.lang))];
         if (!langs.includes(tab)) tab = langs[0];
@@ -518,6 +631,25 @@ export async function mountGame(container, options = {}) {
         setTimeout(() => rankEl.classList.remove('rg-rank-up'), 1200);
       } else if (result.kind === 'repeat') {
         card('repeat', { icon: '↺', title: 'Already found', sub: `<strong>${h(result.entries[0].word)}</strong> is on your list` });
+        shake();
+        drawScore();
+      } else if (result.kind === 'otherLanguage') {
+        const others = [...new Set(result.entries.map((e) => e.lang))];
+        card('close', {
+          icon: '≈',
+          title: `Right family, but ${h(listOf(others.map(langName), 'or'))}`,
+          sub: `<strong>${h(result.entries[0].word)}</strong> grows from this root. You are playing ${h(listOf(langs.map(langName)))}.`,
+          extra: `<button type="button" class="rg-fb-flag" data-addlang>Add ${h(listOf(others.map(langName)))}</button>`,
+        });
+        feedback.querySelector('[data-addlang]').addEventListener('click', () => {
+          settings.languages = [...new Set([...settings.languages, ...others])];
+          store.set('settings', settings);
+          for (const e of result.entries) if (!progress.found.includes(e.id)) progress.found.push(e.id);
+          saveProgress();
+          touchStreak();
+          renderPlay();
+          toast(`${listOf(others.map(langName))} added`);
+        });
         shake();
         drawScore();
       } else if (result.kind === 'notRelated') {
@@ -559,7 +691,7 @@ export async function mountGame(container, options = {}) {
         input.setSelectionRange(pos, pos);
       });
     });
-    bind({ home: renderToday, finish: finish });
+    bind({ home: renderToday, finish: finish, hint: hint });
 
     if (progress.mode === 'blitz') {
       const timerEl = container.querySelector('.rg-timer');
@@ -580,8 +712,7 @@ export async function mountGame(container, options = {}) {
 
   function finish() {
     stopTimer();
-    game.progress.finished = true;
-    saveProgress();
+    markFinished();
     const s = score();
     store.set(`result:${game.day.date ?? 'free'}:${game.puzzle.id}`, { rank: s.rank.name, percent: s.percentShown });
     renderReveal();
@@ -645,20 +776,23 @@ export async function mountGame(container, options = {}) {
     container.addEventListener('keydown', (e) => { if (e.key === 'Escape' && current) zoom(null); });
   }
 
-  function renderReveal() {
+  function renderReveal(showAll = false) {
     stopTimer();
     const { day, puzzle, progress } = game;
     const s = score();
     const found = new Set(progress.found);
     const share = buildShareText({
-      number: day.number, rootLabel: rootLabel(puzzle), score: s, languages: puzzle.languages,
-      blitz: progress.mode === 'blitz', url: options.shareUrl,
+      number: day.number, rootLabel: rootLabel(puzzle), score: s, languages: playLangs(),
+      blitz: progress.mode === 'blitz', hints: progress.hinted.length, url: options.shareUrl,
     });
     const tierOrder = Object.keys(puzzle.tiers);
     const myFlags = store.get('flags', []).filter((f) => f.puzzle === puzzle.id);
 
     // English first, then the puzzle's other languages in their usual order.
-    const columnLangs = [...puzzle.languages].sort((a, b) => (b === 'en') - (a === 'en'));
+    // The languages the player chose come first; the rest are one tap away.
+    const played = playLangs();
+    const unplayed = puzzle.languages.filter((l) => !played.includes(l));
+    const columnLangs = [...played, ...(showAll === true ? unplayed : [])].sort((a, b) => (b === 'en') - (a === 'en'));
     const entryIndex = new Map(puzzle.entries.map((e, i) => [e.id, i]));
 
     const partsInline = (e) => (e.morphemes ?? []).map((m) =>
@@ -700,7 +834,7 @@ export async function mountGame(container, options = {}) {
         <article class="rg-col" data-lang="${l}" aria-label="${h(langName(l))}">
           <button type="button" class="rg-col-head" data-zoom="${l}">
             <span class="rg-col-name">${h(langName(l))}</span>
-            <span class="rg-col-count">${pl.found} of ${pl.total} found</span>
+            <span class="rg-col-count">${pl ? `${pl.found} of ${pl.total} found` : `${groups.reduce((n, g) => n + g.list.length, 0)} words · not played`}</span>
             <span class="rg-col-zoom" aria-hidden="true">Zoom in ⤢</span>
           </button>
           ${groups.map((g) => `
@@ -722,10 +856,11 @@ export async function mountGame(container, options = {}) {
             <button type="button" class="rg-key rg-zoom-step" data-step="1" aria-label="Next language">›</button>
           </span>
         </div>
-        <div class="rg-cols">${columns}</div>
+        <div class="rg-cols${columnLangs.length === 1 ? ' rg-cols-one' : ''}">${columns}</div>
+        ${unplayed.length && showAll !== true ? `<div class="rg-btn-row rg-more-langs"><button type="button" class="rg-btn rg-ghost" data-act="more-langs">Show the ${h(listOf(unplayed.map(langName)))} words too</button></div>` : ''}
       </section>`;
 
-    wrap(`${header('<button class="rg-link" data-act="archive">Past puzzles</button>')}
+    wrap(`${header(`${HOW_LINK}<button class="rg-link" data-act="archive">Past puzzles</button>`)}
       <main>
         <section class="rg-card rg-result rg-narrow">
           <p class="rg-kicker">${day.number ? `No. ${day.number} · ` : ''}${h(rootLabel(puzzle))} · “${h(puzzle.roots[0].meaning)}”${progress.mode === 'blitz' ? ' · blitz' : ''}</p>
@@ -772,10 +907,15 @@ export async function mountGame(container, options = {}) {
       const w = container.querySelector('#rg-suggest-word').value;
       if (!w.trim()) return;
       flagWord(w, container.querySelector('#rg-suggest-lang').value);
-      renderReveal();
+      renderReveal(showAll);
       toast('Thanks. Sent for review.');
     });
     bind({
+      how: renderHow,
+      'more-langs': () => {
+        renderReveal(true);
+        container.querySelector('.rg-family')?.scrollIntoView({ block: 'start' });
+      },
       archive: renderArchive,
       'test-replay': replayPuzzle,
       copy: async () => toast((await copyText(share)) ? 'Result copied' : 'Could not copy; select the text instead'),
@@ -784,7 +924,7 @@ export async function mountGame(container, options = {}) {
         toast((await copyText(text)) ? 'Suggestions copied' : 'Could not copy');
       },
     });
-    window.scrollTo?.(0, 0);
+    if (showAll !== true) window.scrollTo?.(0, 0);
   }
 
   // ---------- Archive ----------
@@ -808,7 +948,8 @@ export async function mountGame(container, options = {}) {
         </ul>
       </main>`);
     container.querySelectorAll('[data-date]').forEach((b) => b.addEventListener('click', () => {
-      openDay(days.find((d) => d.date === b.dataset.date));
+      const d = days.find((x) => x.date === b.dataset.date);
+      openDay(d, d.date === puzzleForDate(schedule, today)?.date);
     }));
     bind({ back: openToday });
   }
@@ -817,7 +958,7 @@ export async function mountGame(container, options = {}) {
     if (freePuzzle) return openDay({ puzzle: freePuzzle, date: null, number: null });
     const day = puzzleForDate(schedule, today);
     if (!day) return wrap(`${header()}<p>No puzzle is scheduled.</p>`);
-    return openDay(day);
+    return openDay(day, true);
   }
 
   await openToday();

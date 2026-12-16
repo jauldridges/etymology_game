@@ -6,14 +6,19 @@ import { normalize } from './normalize.js';
 //   { kind: 'empty' }
 //   { kind: 'new', entries, alreadyFound }   at least one entry newly credited
 //   { kind: 'repeat', entries }              every matching entry already found
+//   { kind: 'otherLanguage', entries }       in the key, but only in languages
+//                                            the player is not playing
 //   { kind: 'notRelated', items }            a listed lookalike
 //   { kind: 'unknown', text }                not in this puzzle
-export function checkGuess(puzzle, typed, found) {
+// `languages`, if given, limits credit to those languages.
+export function checkGuess(puzzle, typed, found, languages) {
   const form = normalize(typed);
   if (!form) return { kind: 'empty' };
 
-  const matches = puzzle.index.get(form);
-  if (matches) {
+  const all = puzzle.index.get(form);
+  if (all) {
+    const matches = languages ? all.filter((e) => languages.includes(e.lang)) : all;
+    if (!matches.length) return { kind: 'otherLanguage', entries: all };
     const fresh = matches.filter((e) => !found.has(e.id));
     const alreadyFound = matches.filter((e) => found.has(e.id));
     if (fresh.length) return { kind: 'new', entries: fresh, alreadyFound };

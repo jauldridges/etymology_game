@@ -1,11 +1,13 @@
+// Percent of the words in the languages being played. Tuned so that a decent
+// session lands mid-ladder; a first guess, to be adjusted from real play.
 export const RANKS = [
   { name: 'Seed', min: 0 },
-  { name: 'Sprout', min: 10 },
-  { name: 'Shoot', min: 25 },
-  { name: 'Branch', min: 40 },
-  { name: 'Trunk', min: 55 },
-  { name: 'Canopy', min: 70 },
-  { name: 'Taproot', min: 90 },
+  { name: 'Sprout', min: 5 },
+  { name: 'Shoot', min: 12 },
+  { name: 'Branch', min: 22 },
+  { name: 'Trunk', min: 35 },
+  { name: 'Canopy', min: 50 },
+  { name: 'Taproot', min: 70 },
 ];
 
 // How bonus-tier words score. The design leaves this open, so it is a setting.

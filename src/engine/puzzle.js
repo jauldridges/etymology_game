@@ -54,3 +54,19 @@ export function preparePuzzle(raw) {
     notRelatedIndex,
   };
 }
+
+// The languages a player plays this puzzle in: the puzzle's languages that are
+// among their preferred ones. If none overlap, English (or the puzzle's first).
+export function activeLanguages(puzzle, preferred) {
+  const chosen = puzzle.languages.filter((l) => preferred?.includes(l));
+  if (chosen.length) return chosen;
+  return [puzzle.languages.includes('en') ? 'en' : puzzle.languages[0]];
+}
+
+// A view of the puzzle limited to some of its languages, for scoring and
+// display. Lookups by typed text still cover every language.
+export function scopePuzzle(puzzle, langs) {
+  const keep = puzzle.languages.filter((l) => langs.includes(l));
+  if (keep.length === puzzle.languages.length) return puzzle;
+  return { ...puzzle, languages: keep, entries: puzzle.entries.filter((e) => keep.includes(e.lang)) };
+}

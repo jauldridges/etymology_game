@@ -83,6 +83,16 @@ mountGame(el, {
 
 All styles are scoped under `.roots-game`. Without `onFlag`, suggestions are kept in local storage and can be copied from the reveal screen.
 
+## Languages, hints and streaks
+
+Players choose the languages they play (English alone by default). Score,
+totals, tabs, accent keys, the share block and the reveal count only those;
+a word from another language is recognised and offered as "Add Spanish".
+A hint describes one unfound word (length, first letters, definition if the key
+has one) and is counted in the share block. A streak day counts once a word is
+found in the current daily puzzle. The road from here to a public site is in
+`docs/launch-plan.md`.
+
 ## Bonus scoring setting
 
 The setting is on the Today screen, because the design leaves it open. It has three modes:

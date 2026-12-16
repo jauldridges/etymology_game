@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { normalize } from '../src/engine/normalize.js';
-import { preparePuzzle } from '../src/engine/puzzle.js';
+import { preparePuzzle, activeLanguages, scopePuzzle } from '../src/engine/puzzle.js';
 import { checkGuess } from '../src/engine/match.js';
 import { computeScore, rankFor } from '../src/engine/score.js';
 import { buildShareText } from '../src/engine/share.js';
@@ -132,11 +132,11 @@ test('scoring: one point per word, bonus modes, per-language totals', () => {
 
 test('ranks follow the proposed thresholds', () => {
   assert.equal(rankFor(0).name, 'Seed');
-  assert.equal(rankFor(9.9).name, 'Seed');
-  assert.equal(rankFor(10).name, 'Sprout');
-  assert.equal(rankFor(54.9).name, 'Branch');
-  assert.equal(rankFor(70).name, 'Canopy');
-  assert.equal(rankFor(90).name, 'Taproot');
+  assert.equal(rankFor(4.9).name, 'Seed');
+  assert.equal(rankFor(5).name, 'Sprout');
+  assert.equal(rankFor(34.9).name, 'Branch');
+  assert.equal(rankFor(50).name, 'Canopy');
+  assert.equal(rankFor(70).name, 'Taproot');
   assert.equal(rankFor(130).name, 'Taproot');
 });
 
@@ -146,11 +146,40 @@ test('share block has no spoilers and one bar per language', () => {
   const text = buildShareText({ number: 14, rootLabel: 'nātiō', score: computeScore(p, found, 'off'), languages: p.languages });
   const lines = text.split('\n');
   assert.equal(lines[0], 'Roots #14 · nātiō');
-  assert.equal(lines[1], 'Sprout · 1 of 5 words (20%)');
+  assert.equal(lines[1], 'Shoot · 1 of 5 words (20%)');
   assert.equal(lines[2], 'EN ■■■■■■■■');
   assert.equal(lines[3], 'ES □□□□□□□□');
   assert.equal(lines.length, 6);
   for (const e of p.entries) assert.ok(!text.includes(e.word), `share text leaks ${e.word}`);
+});
+
+test('players score only the languages they chose', () => {
+  const p = fixture();
+  assert.deepEqual(activeLanguages(p, ['fr', 'en', 'de']), ['en', 'fr']);
+  assert.deepEqual(activeLanguages(p, ['de']), ['en'], 'no overlap falls back to English');
+  assert.deepEqual(activeLanguages(p, undefined), ['en']);
+
+  const en = scopePuzzle(p, ['en']);
+  const found = new Set(p.entries.filter((e) => e.word === 'nation').map((e) => e.id));
+  const s = computeScore(en, found, 'off');
+  assert.equal(s.total, 1);
+  assert.equal(s.found, 1, 'the French "nation" does not count for an English-only player');
+  assert.deepEqual(Object.keys(s.perLang), ['en']);
+  assert.equal(scopePuzzle(p, p.languages), p);
+
+  // A shared spelling credits only the chosen language.
+  assert.deepEqual(langsOf(checkGuess(p, 'nation', new Set(), ['en'])), ['en']);
+  // A word that exists only in another language is recognised, not credited.
+  const other = checkGuess(p, 'nacion', new Set(), ['en']);
+  assert.equal(other.kind, 'otherLanguage');
+  assert.equal(other.entries[0].lang, 'es');
+  assert.equal(checkGuess(p, 'notion', new Set(), ['en']).kind, 'notRelated');
+});
+
+test('share block mentions hints', () => {
+  const p = fixture();
+  const text = buildShareText({ number: 2, rootLabel: 'nātiō', score: computeScore(scopePuzzle(p, ['en']), new Set(), 'off'), languages: ['en'], hints: 2 });
+  assert.deepEqual(text.split('\n'), ['Roots #2 · nātiō · 2 hints', 'Seed · 0 of 1 words (0%)', 'EN □□□□□□□□']);
 });
 
 test('schedule picks the latest day on or before today and hides future days', () => {

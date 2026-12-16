@@ -38,10 +38,57 @@ async function type(word) {
   return (await page.textContent('.rg-feedback')).trim();
 }
 
-// Feedback cards: a find, a miss, and a close lookalike.
+// Opens a page; a first visit shows "How to play", which is dismissed.
+async function open(pg, url) {
+  await pg.goto(url);
+  await pg.waitForSelector('.rg-root, [data-act="how-done"]');
+  if (await pg.locator('[data-act="how-done"]').count()) {
+    await pg.click('[data-act="how-done"]');
+    await pg.waitForSelector('.rg-root');
+  }
+}
+
+async function pickAllLanguages() {
+  while (await page.locator('.rg-lang[aria-pressed="false"]').count()) {
+    await page.locator('.rg-lang[aria-pressed="false"]').first().click();
+  }
+}
+
+// A first visit explains the game, then plays in English only.
 await page.goto(`${base}?puzzle=caput`);
+await page.waitForSelector('.rg-how');
+await noHorizontalScroll();
+await page.screenshot({ path: `${outDir}/how-to-play.png`, fullPage: true });
+await page.click('[data-act="how-done"]');
+assert.deepEqual(await page.$$eval('.rg-lang[aria-pressed="true"]', (b) => b.map((x) => x.dataset.lang)), ['en'], 'English alone is the default');
+const enTotal = Number(await page.textContent('.rg-section strong'));
+await page.click('.rg-lang[data-lang="en"]');
+assert.equal(await page.locator('.rg-lang[aria-pressed="true"]').count(), 1, 'the last language cannot be turned off');
+await page.click('.rg-lang[data-lang="es"]');
+assert.ok(Number(await page.textContent('.rg-section strong')) > enTotal, 'adding a language adds its words');
+await page.click('.rg-lang[data-lang="es"]');
+await noHorizontalScroll();
+await page.screenshot({ path: `${outDir}/today-english.png`, fullPage: true });
+
+// Feedback cards: a find, a miss, a close lookalike, another language, a hint.
 await page.click('[data-act="start"]');
+assert.equal(await page.locator('.rg-tab').count(), 0, 'one language shows no tabs');
+assert.equal(await page.locator('.rg-accents').count(), 0, 'English needs no accent keys');
 await type('decapitate');
+assert.ok(await page.locator('.rg-fb-good').isVisible());
+assert.ok((await page.textContent('.rg-rank')).includes(`of ${enTotal}`), 'the total counts English words only');
+await type('cabeza');
+assert.ok((await page.textContent('.rg-fb-close')).includes('Spanish'), 'a word in another language is recognised, not scored');
+assert.ok((await page.textContent('.rg-rank')).includes('1 of'), 'and it adds nothing');
+await page.waitForTimeout(500);
+await page.screenshot({ path: `${outDir}/feedback-other-language.png` });
+await page.click('[data-act="hint"]');
+assert.ok(await page.locator('.rg-fb-hint').isVisible());
+assert.ok((await page.textContent('.rg-fb-hint')).includes('English'));
+await page.waitForTimeout(500);
+await page.screenshot({ path: `${outDir}/feedback-hint.png` });
+await type('decapitate');
+await type('captain');
 assert.ok(await page.locator('.rg-fb-good').isVisible());
 await page.screenshot({ path: `${outDir}/feedback-found.png` });
 await type('banana');
@@ -50,6 +97,28 @@ await page.screenshot({ path: `${outDir}/feedback-miss.png` });
 await type('capture');
 assert.ok(await page.locator('.rg-fb-close').isVisible());
 await page.screenshot({ path: `${outDir}/feedback-close.png` });
+await page.click('[data-act="finish"]');
+await page.waitForSelector('.rg-result');
+const enShare = await page.textContent('.rg-share pre');
+assert.ok(enShare.includes('1 hint') && /\nEN [■□]{8}$/.test(enShare.trim()), 'share shows hints and ends with the English bar');
+assert.equal(enShare.trim().split('\n').length, 3, 'one bar: English only');
+assert.deepEqual(await page.$$eval('.rg-col', (c) => c.map((x) => x.dataset.lang)), ['en'], 'the key shows the language played');
+await noHorizontalScroll();
+await page.locator('.rg-family').scrollIntoViewIfNeeded();
+await page.screenshot({ path: `${outDir}/reveal-english.png` });
+await page.click('[data-act="more-langs"]');
+assert.equal(await page.locator('.rg-col').count(), 4, 'the other languages are one tap away');
+assert.ok((await page.textContent('.rg-col[data-lang="es"] .rg-col-count')).includes('not played'));
+await page.evaluate(() => localStorage.clear());
+
+// "Add Spanish" on the other-language card adds the language and credits the word.
+await open(page, `${base}?puzzle=caput`);
+await page.click('[data-act="start"]');
+await type('cabeza');
+await page.click('[data-addlang]');
+assert.equal(await page.locator('.rg-tab').count(), 2, 'English and Spanish tabs');
+assert.ok((await page.textContent('.rg-tab[data-lang="es"]')).includes('1 /'), 'the Spanish word is credited');
+await noHorizontalScroll();
 await page.evaluate(() => localStorage.clear());
 
 const STARTERS = [
@@ -59,8 +128,8 @@ const STARTERS = [
 ];
 
 for (const s of STARTERS) {
-  await page.goto(`${base}?date=${s.date}`);
-  await page.waitForSelector('.rg-root');
+  await open(page, `${base}?date=${s.date}`);
+  await pickAllLanguages();
   await noHorizontalScroll();
   await page.screenshot({ path: `${outDir}/${s.id}-1-today.png`, fullPage: true });
   await page.click('[data-act="start"]');
@@ -103,8 +172,10 @@ const caputLog = (await (async () => {
 assert.ok(caputLog.includes('See your result'), 'a finished puzzle offers its result, not a replay');
 
 // Blitz with a short clock: start, find a word, let it run out.
-await page.goto(`${base}?puzzle=bonus`);
+await open(page, `${base}?puzzle=bonus`);
+await pickAllLanguages();
 await page.click('[data-act="blitz"]');
+assert.equal(await page.locator('[data-act="hint"]').count(), 0, 'no hints in a blitz');
 await page.evaluate(() => {
   const key = Object.keys(localStorage).find((k) => k.includes('progress:free:bonus'));
   const p = JSON.parse(localStorage.getItem(key));
@@ -118,6 +189,9 @@ await page.waitForSelector('.rg-result', { timeout: 6000 });
 assert.ok((await page.textContent('.rg-share pre')).includes('60s blitz'));
 await page.screenshot({ path: `${outDir}/blitz-reveal.png` });
 
+// Streak: words found on two days running.
+assert.ok((await (async () => { await page.goto(`${base}?date=2026-11-20`); await page.waitForSelector('.rg-kicker'); return page.textContent('.rg-kicker'); })()).includes('Streak: 3 days'), 'three days in a row');
+
 // Archive
 await page.goto(`${base}?date=2026-11-20`);
 await page.click('[data-act="archive"]');
@@ -130,8 +204,7 @@ assert.ok(archiveText.includes('No. 3') && !archiveText.includes('No. 4'), 'arch
 // Dark mode
 const dark = await browser.newContext({ viewport: { width: 390, height: 844 }, colorScheme: 'dark' });
 const dp = await dark.newPage();
-await dp.goto(`${base}?date=2026-11-19`);
-await dp.waitForSelector('.rg-root');
+await open(dp, `${base}?date=2026-11-19`);
 await dp.screenshot({ path: `${outDir}/graphein-dark.png` });
 
 assert.deepEqual(errors, [], `page errors: ${errors.join('; ')}`);
