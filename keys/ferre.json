@@ -816,14 +816,6 @@
       "reviewed": false
     },
     {
-      "word": "dilate",
-      "lang": "en",
-      "tier": "core",
-      "path": "Latin ferre → English",
-      "variants": [],
-      "reviewed": false
-    },
-    {
       "word": "prelate",
       "lang": "en",
       "tier": "core",
@@ -1562,14 +1554,6 @@
           "meaning": "tending to"
         }
       ],
-      "path": "Latin ferre → Spanish",
-      "variants": [],
-      "reviewed": false
-    },
-    {
-      "word": "dilatar",
-      "lang": "es",
-      "tier": "core",
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -2328,14 +2312,6 @@
       "reviewed": false
     },
     {
-      "word": "dilatar",
-      "lang": "pt",
-      "tier": "core",
-      "path": "Latin ferre → Portuguese",
-      "variants": [],
-      "reviewed": false
-    },
-    {
       "word": "prelado",
       "lang": "pt",
       "tier": "core",
@@ -3033,14 +3009,6 @@
       "reviewed": false
     },
     {
-      "word": "dilater",
-      "lang": "fr",
-      "tier": "core",
-      "path": "Latin ferre → French",
-      "variants": [],
-      "reviewed": false
-    },
-    {
       "word": "prélat",
       "lang": "fr",
       "tier": "core",
@@ -3119,6 +3087,30 @@
       "lang": "en",
       "why": "from a separate verb, tollere",
       "reviewed": false
+    },
+    {
+      "word": "dilate",
+      "lang": "en",
+      "why": "from Latin dilatare, “to spread out”, built on latus, “wide”, a different word from latum, “carried”",
+      "reviewed": false
+    },
+    {
+      "word": "dilatar",
+      "lang": "es",
+      "why": "from Latin dilatare, “to spread out”, built on latus, “wide”, a different word from latum, “carried”",
+      "reviewed": false
+    },
+    {
+      "word": "dilatar",
+      "lang": "pt",
+      "why": "from Latin dilatare, “to spread out”, built on latus, “wide”, a different word from latum, “carried”",
+      "reviewed": false
+    },
+    {
+      "word": "dilater",
+      "lang": "fr",
+      "why": "from Latin dilatare, “to spread out”, built on latus, “wide”, a different word from latum, “carried”",
+      "reviewed": false
     }
   ],
   "notes": [
@@ -3127,6 +3119,6 @@
     "Draft: *Tolerate* shares a root with *tulī* but does not descend from *ferre*; *extol* comes from the separate verb *tollere*. Both are left out.",
     "Draft: *Legislate* comes from *lex* plus *lātor* (\"proposer\"), so it is bonus-tier.",
     "Draft: Spanish *oblea* and French *oublie* (\"wafer\") come from *oblāta* (\"offering\").",
-    "Flag for review: *dilate* (and Spanish/Portuguese *dilatar*, French *dilater*) probably does not belong. Latin *dīlātāre*, \"to spread out\", is built on *lātus*, \"wide\", a different word from *lātum*, \"carried\". These four are left without a definition or breakdown until a person decides; if confirmed, move them to the not-related list."
+    "Moved to not-related on 2026-12-17: *dilate*, *dilatar* (Spanish and Portuguese), *dilater*. Latin *dīlātāre* is built on *lātus*, \"wide\", not on *lātum*, \"carried\". Still to be confirmed by a person."
   ]
 }

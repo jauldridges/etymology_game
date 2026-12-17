@@ -1,6 +1,6 @@
 # ferre, "carry, bear". Drafted for review: every definition and breakdown.
 # The lat- words come from lātum, the "carried" form of the same verb.
-# dilate / dilatar / dilater are left out on purpose: see the key's notes.
+# dilate, dilatar and dilater are on the not-related list: see the key's notes.
 # lang | word | definition | source | parts
 
 en | transfer | to move from one place to another | Latin transferre, “to carry across” | trans-=across + *fer=carry
