@@ -46,6 +46,19 @@
       "word": "transfer",
       "lang": "en",
       "tier": "core",
+      "definition": "to move from one place to another",
+      "source": "Latin transferre, “to carry across”",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -54,6 +67,19 @@
       "word": "refer",
       "lang": "en",
       "tier": "core",
+      "definition": "to mention; to send someone to a source",
+      "source": "Latin referre, “to carry back”",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -62,6 +88,22 @@
       "word": "reference",
       "lang": "en",
       "tier": "core",
+      "definition": "a mention; a source of information",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -70,6 +112,22 @@
       "word": "referee",
       "lang": "en",
       "tier": "core",
+      "definition": "a person who judges a game or dispute",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ee",
+          "meaning": "one to whom"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -78,6 +136,19 @@
       "word": "confer",
       "lang": "en",
       "tier": "core",
+      "definition": "to discuss together; to grant",
+      "source": "Latin conferre, “to bring together”",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -86,6 +157,22 @@
       "word": "conference",
       "lang": "en",
       "tier": "core",
+      "definition": "a large formal meeting",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -94,6 +181,19 @@
       "word": "defer",
       "lang": "en",
       "tier": "core",
+      "definition": "to put off; to yield to someone",
+      "source": "Latin differre and deferre",
+      "morphemes": [
+        {
+          "part": "de-",
+          "meaning": "away, down"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -102,6 +202,22 @@
       "word": "deference",
       "lang": "en",
       "tier": "core",
+      "definition": "polite respect",
+      "morphemes": [
+        {
+          "part": "de-",
+          "meaning": "down"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -110,6 +226,19 @@
       "word": "differ",
       "lang": "en",
       "tier": "core",
+      "definition": "to be unlike; to disagree",
+      "source": "Latin differre, “to carry apart”",
+      "morphemes": [
+        {
+          "part": "dif-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -118,6 +247,22 @@
       "word": "difference",
       "lang": "en",
       "tier": "core",
+      "definition": "the way things are unlike",
+      "morphemes": [
+        {
+          "part": "dif-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -126,6 +271,19 @@
       "word": "infer",
       "lang": "en",
       "tier": "core",
+      "definition": "to work out from evidence",
+      "source": "Latin inferre, “to bring in”",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -134,6 +292,22 @@
       "word": "inference",
       "lang": "en",
       "tier": "core",
+      "definition": "a conclusion worked out from evidence",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -142,6 +316,19 @@
       "word": "offer",
       "lang": "en",
       "tier": "core",
+      "definition": "to hold out for someone to take",
+      "source": "Latin offerre, “to bring before”",
+      "morphemes": [
+        {
+          "part": "of-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -150,6 +337,19 @@
       "word": "prefer",
       "lang": "en",
       "tier": "core",
+      "definition": "to like better",
+      "source": "Latin praeferre, “to carry in front”",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -158,6 +358,22 @@
       "word": "preference",
       "lang": "en",
       "tier": "core",
+      "definition": "a greater liking for one thing",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -166,6 +382,19 @@
       "word": "suffer",
       "lang": "en",
       "tier": "core",
+      "definition": "to feel pain or loss",
+      "source": "Latin sufferre, “to bear from below”",
+      "morphemes": [
+        {
+          "part": "suf-",
+          "meaning": "under"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -174,6 +403,22 @@
       "word": "suffering",
       "lang": "en",
       "tier": "core",
+      "definition": "pain or distress",
+      "morphemes": [
+        {
+          "part": "suf-",
+          "meaning": "under"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-ing",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -182,6 +427,23 @@
       "word": "proffer",
       "lang": "en",
       "tier": "core",
+      "definition": "to hold out for acceptance",
+      "source": "Old French poroffrir",
+      "morphemes": [
+        {
+          "part": "pr-",
+          "meaning": "forward"
+        },
+        {
+          "part": "of-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -190,6 +452,19 @@
       "word": "fertile",
       "lang": "en",
       "tier": "core",
+      "definition": "able to produce crops or young",
+      "source": "Latin fertilis, “bearing”",
+      "morphemes": [
+        {
+          "part": "fert",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-ile",
+          "meaning": "able to"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -198,6 +473,22 @@
       "word": "fertility",
       "lang": "en",
       "tier": "core",
+      "definition": "the ability to produce crops or young",
+      "morphemes": [
+        {
+          "part": "fert",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to"
+        },
+        {
+          "part": "-ity",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -206,6 +497,23 @@
       "word": "circumference",
       "lang": "en",
       "tier": "core",
+      "definition": "the distance around a circle",
+      "source": "Latin circumferre, “to carry around”",
+      "morphemes": [
+        {
+          "part": "circum-",
+          "meaning": "around"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -214,6 +522,19 @@
       "word": "conifer",
       "lang": "en",
       "tier": "core",
+      "definition": "a tree that bears cones",
+      "source": "Latin conifer",
+      "morphemes": [
+        {
+          "part": "coni",
+          "meaning": "cone"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -222,6 +543,19 @@
       "word": "Lucifer",
       "lang": "en",
       "tier": "core",
+      "definition": "the morning star; a name for the Devil",
+      "source": "Latin lucifer, “light-bearing”",
+      "morphemes": [
+        {
+          "part": "luci",
+          "meaning": "light"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -230,6 +564,23 @@
       "word": "vociferous",
       "lang": "en",
       "tier": "core",
+      "definition": "loud and forceful in speech",
+      "source": "Latin vociferari, “to shout”",
+      "morphemes": [
+        {
+          "part": "voci",
+          "meaning": "voice"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ous",
+          "meaning": "full of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -238,6 +589,19 @@
       "word": "translate",
       "lang": "en",
       "tier": "core",
+      "definition": "to put into another language",
+      "source": "Latin translatus, “carried across”",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -246,6 +610,22 @@
       "word": "translation",
       "lang": "en",
       "tier": "core",
+      "definition": "words put into another language",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -254,6 +634,19 @@
       "word": "relate",
       "lang": "en",
       "tier": "core",
+      "definition": "to tell; to connect",
+      "source": "Latin relatus, “carried back”",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -262,6 +655,22 @@
       "word": "relation",
       "lang": "en",
       "tier": "core",
+      "definition": "a connection; a family member",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -270,6 +679,22 @@
       "word": "relative",
       "lang": "en",
       "tier": "core",
+      "definition": "a family member; compared with something else",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ive",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -278,6 +703,19 @@
       "word": "collate",
       "lang": "en",
       "tier": "core",
+      "definition": "to gather and put in order",
+      "source": "Latin collatus, “brought together”",
+      "morphemes": [
+        {
+          "part": "col-",
+          "meaning": "together"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -286,6 +724,22 @@
       "word": "collation",
       "lang": "en",
       "tier": "core",
+      "definition": "gathering and ordering; a light meal",
+      "morphemes": [
+        {
+          "part": "col-",
+          "meaning": "together"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -294,6 +748,19 @@
       "word": "elate",
       "lang": "en",
       "tier": "core",
+      "definition": "to make very happy",
+      "source": "Latin elatus, “carried up”",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out, up"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -302,6 +769,23 @@
       "word": "ablative",
       "lang": "en",
       "tier": "core",
+      "definition": "a grammar form showing “from” or “by”",
+      "source": "Latin ablatus, “carried away”",
+      "morphemes": [
+        {
+          "part": "ab-",
+          "meaning": "away"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ive",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -310,6 +794,23 @@
       "word": "superlative",
       "lang": "en",
       "tier": "core",
+      "definition": "of the highest degree",
+      "source": "Latin superlatus, “carried beyond”",
+      "morphemes": [
+        {
+          "part": "super-",
+          "meaning": "above, beyond"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ive",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -326,6 +827,19 @@
       "word": "prelate",
       "lang": "en",
       "tier": "core",
+      "definition": "a high-ranking church official",
+      "source": "Latin praelatus, “carried in front”",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -334,6 +848,19 @@
       "word": "oblate",
       "lang": "en",
       "tier": "core",
+      "definition": "flattened at the poles; a person given to religious life",
+      "source": "Latin oblatus, “brought forward, offered”",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "toward"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → English",
       "variants": [],
       "reviewed": false
@@ -342,6 +869,19 @@
       "word": "legislate",
       "lang": "en",
       "tier": "bonus",
+      "definition": "to make laws",
+      "source": "Latin legis lator, “proposer of a law”",
+      "morphemes": [
+        {
+          "part": "legis",
+          "meaning": "of a law"
+        },
+        {
+          "part": "late",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin lex, “law”, + lātor, “proposer” (from ferre) → English",
       "variants": [],
       "reviewed": false
@@ -350,6 +890,23 @@
       "word": "transferir",
       "lang": "es",
       "tier": "core",
+      "definition": "to transfer",
+      "source": "Latin transferre",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -358,6 +915,23 @@
       "word": "referir",
       "lang": "es",
       "tier": "core",
+      "definition": "to tell; to refer",
+      "source": "Latin referre",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -366,6 +940,22 @@
       "word": "referencia",
       "lang": "es",
       "tier": "core",
+      "definition": "a mention; a source of information",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -374,6 +964,23 @@
       "word": "conferir",
       "lang": "es",
       "tier": "core",
+      "definition": "to grant",
+      "source": "Latin conferre",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -382,6 +989,22 @@
       "word": "conferencia",
       "lang": "es",
       "tier": "core",
+      "definition": "a lecture; a conference",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -390,6 +1013,23 @@
       "word": "diferir",
       "lang": "es",
       "tier": "core",
+      "definition": "to differ; to put off",
+      "source": "Latin differre",
+      "morphemes": [
+        {
+          "part": "di-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -398,6 +1038,22 @@
       "word": "diferencia",
       "lang": "es",
       "tier": "core",
+      "definition": "the way things are unlike",
+      "morphemes": [
+        {
+          "part": "di-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -406,6 +1062,23 @@
       "word": "inferir",
       "lang": "es",
       "tier": "core",
+      "definition": "to infer",
+      "source": "Latin inferre",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -414,6 +1087,23 @@
       "word": "ofrecer",
       "lang": "es",
       "tier": "core",
+      "definition": "to offer",
+      "source": "Latin offerre",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ecer",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -422,6 +1112,23 @@
       "word": "ofrenda",
       "lang": "es",
       "tier": "core",
+      "definition": "an offering",
+      "source": "Latin offerenda, “things to be offered”",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-enda",
+          "meaning": "things to be"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -430,6 +1137,23 @@
       "word": "preferir",
       "lang": "es",
       "tier": "core",
+      "definition": "to prefer",
+      "source": "Latin praeferre",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -438,6 +1162,22 @@
       "word": "preferencia",
       "lang": "es",
       "tier": "core",
+      "definition": "a greater liking for one thing",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -446,6 +1186,23 @@
       "word": "sufrir",
       "lang": "es",
       "tier": "core",
+      "definition": "to suffer",
+      "source": "Latin sufferre",
+      "morphemes": [
+        {
+          "part": "su-",
+          "meaning": "under"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -454,6 +1211,22 @@
       "word": "sufrimiento",
       "lang": "es",
       "tier": "core",
+      "definition": "pain or distress",
+      "morphemes": [
+        {
+          "part": "su-",
+          "meaning": "under"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-imiento",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -462,6 +1235,23 @@
       "word": "proferir",
       "lang": "es",
       "tier": "core",
+      "definition": "to utter",
+      "source": "Latin proferre, “to bring forth”",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -470,6 +1260,19 @@
       "word": "fértil",
       "lang": "es",
       "tier": "core",
+      "definition": "able to produce crops or young",
+      "source": "Latin fertilis",
+      "morphemes": [
+        {
+          "part": "fért",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -478,6 +1281,22 @@
       "word": "fertilidad",
       "lang": "es",
       "tier": "core",
+      "definition": "the ability to produce crops or young",
+      "morphemes": [
+        {
+          "part": "fert",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to"
+        },
+        {
+          "part": "-idad",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -486,6 +1305,22 @@
       "word": "circunferencia",
       "lang": "es",
       "tier": "core",
+      "definition": "the distance around a circle",
+      "morphemes": [
+        {
+          "part": "circun-",
+          "meaning": "around"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-encia",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -494,6 +1329,22 @@
       "word": "conífero",
       "lang": "es",
       "tier": "core",
+      "definition": "cone-bearing",
+      "morphemes": [
+        {
+          "part": "coní",
+          "meaning": "cone"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "masculine ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -502,6 +1353,19 @@
       "word": "Lucifer",
       "lang": "es",
       "tier": "core",
+      "definition": "the morning star; a name for the Devil",
+      "source": "Latin lucifer",
+      "morphemes": [
+        {
+          "part": "luci",
+          "meaning": "light"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -510,6 +1374,23 @@
       "word": "trasladar",
       "lang": "es",
       "tier": "core",
+      "definition": "to move; to transfer",
+      "source": "Latin translatus, “carried across”",
+      "morphemes": [
+        {
+          "part": "tras-",
+          "meaning": "across"
+        },
+        {
+          "part": "lad",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ar",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -518,6 +1399,22 @@
       "word": "traslación",
       "lang": "es",
       "tier": "core",
+      "definition": "a movement from place to place",
+      "morphemes": [
+        {
+          "part": "tras-",
+          "meaning": "across"
+        },
+        {
+          "part": "lac",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -526,6 +1423,23 @@
       "word": "relación",
       "lang": "es",
       "tier": "core",
+      "definition": "a connection; a relationship",
+      "source": "Latin relatio",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lac",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -534,6 +1448,23 @@
       "word": "relatar",
       "lang": "es",
       "tier": "core",
+      "definition": "to tell, recount",
+      "source": "Latin relatus",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ar",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -542,6 +1473,22 @@
       "word": "relativo",
       "lang": "es",
       "tier": "core",
+      "definition": "relative; relating to",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ivo",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -550,6 +1497,23 @@
       "word": "colación",
       "lang": "es",
       "tier": "core",
+      "definition": "a light meal; a comparing of texts",
+      "source": "Latin collatio",
+      "morphemes": [
+        {
+          "part": "co-",
+          "meaning": "together"
+        },
+        {
+          "part": "lac",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -558,6 +1522,22 @@
       "word": "ablativo",
       "lang": "es",
       "tier": "core",
+      "definition": "a grammar form showing “from” or “by”",
+      "morphemes": [
+        {
+          "part": "ab-",
+          "meaning": "away"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ivo",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -566,6 +1546,22 @@
       "word": "superlativo",
       "lang": "es",
       "tier": "core",
+      "definition": "of the highest degree",
+      "morphemes": [
+        {
+          "part": "super-",
+          "meaning": "above, beyond"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ivo",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -582,6 +1578,23 @@
       "word": "prelado",
       "lang": "es",
       "tier": "core",
+      "definition": "a high-ranking church official",
+      "source": "Latin praelatus",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "lad",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin ferre → Spanish",
       "variants": [],
       "reviewed": false
@@ -590,6 +1603,19 @@
       "word": "oblea",
       "lang": "es",
       "tier": "core",
+      "definition": "a wafer",
+      "source": "Latin oblata, “offered”",
+      "morphemes": [
+        {
+          "part": "ob-",
+          "meaning": "toward"
+        },
+        {
+          "part": "lea",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin oblāta, “offering” (from ferre) → Spanish",
       "variants": [],
       "reviewed": false
@@ -598,6 +1624,22 @@
       "word": "legislación",
       "lang": "es",
       "tier": "bonus",
+      "definition": "the making of laws; a body of laws",
+      "morphemes": [
+        {
+          "part": "legis",
+          "meaning": "of a law"
+        },
+        {
+          "part": "lac",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin lex, “law”, + lātor, “proposer” (from ferre) → Spanish",
       "variants": [],
       "reviewed": false
@@ -606,6 +1648,23 @@
       "word": "transferir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to transfer",
+      "source": "Latin transferre",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -614,6 +1673,23 @@
       "word": "referir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to tell; to refer",
+      "source": "Latin referre",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -622,6 +1698,22 @@
       "word": "referência",
       "lang": "pt",
       "tier": "core",
+      "definition": "a mention; a source of information",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ência",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -630,6 +1722,23 @@
       "word": "conferir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to check; to grant",
+      "source": "Latin conferre",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -638,6 +1747,22 @@
       "word": "conferência",
       "lang": "pt",
       "tier": "core",
+      "definition": "a lecture; a conference",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ência",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -646,6 +1771,23 @@
       "word": "diferir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to differ; to put off",
+      "source": "Latin differre",
+      "morphemes": [
+        {
+          "part": "di-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -654,6 +1796,22 @@
       "word": "diferença",
       "lang": "pt",
       "tier": "core",
+      "definition": "the way things are unlike",
+      "morphemes": [
+        {
+          "part": "di-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ença",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -662,6 +1820,23 @@
       "word": "inferir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to infer",
+      "source": "Latin inferre",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -670,6 +1845,23 @@
       "word": "oferecer",
       "lang": "pt",
       "tier": "core",
+      "definition": "to offer",
+      "source": "Latin offerre",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ecer",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -678,6 +1870,22 @@
       "word": "oferta",
       "lang": "pt",
       "tier": "core",
+      "definition": "an offer; a gift",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ta",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -686,6 +1894,23 @@
       "word": "oferenda",
       "lang": "pt",
       "tier": "core",
+      "definition": "an offering",
+      "source": "Latin offerenda, “things to be offered”",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-enda",
+          "meaning": "things to be"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -694,6 +1919,23 @@
       "word": "preferir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to prefer",
+      "source": "Latin praeferre",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -702,6 +1944,22 @@
       "word": "preferência",
       "lang": "pt",
       "tier": "core",
+      "definition": "a greater liking for one thing",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ência",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -710,6 +1968,23 @@
       "word": "sofrer",
       "lang": "pt",
       "tier": "core",
+      "definition": "to suffer",
+      "source": "Latin sufferre",
+      "morphemes": [
+        {
+          "part": "so-",
+          "meaning": "under"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -718,6 +1993,22 @@
       "word": "sofrimento",
       "lang": "pt",
       "tier": "core",
+      "definition": "pain or distress",
+      "morphemes": [
+        {
+          "part": "so-",
+          "meaning": "under"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-imento",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -726,6 +2017,23 @@
       "word": "proferir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to utter",
+      "source": "Latin proferre, “to bring forth”",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -734,6 +2042,19 @@
       "word": "fértil",
       "lang": "pt",
       "tier": "core",
+      "definition": "able to produce crops or young",
+      "source": "Latin fertilis",
+      "morphemes": [
+        {
+          "part": "fért",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -742,6 +2063,22 @@
       "word": "fertilidade",
       "lang": "pt",
       "tier": "core",
+      "definition": "the ability to produce crops or young",
+      "morphemes": [
+        {
+          "part": "fert",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to"
+        },
+        {
+          "part": "-idade",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -750,6 +2087,22 @@
       "word": "circunferência",
       "lang": "pt",
       "tier": "core",
+      "definition": "the distance around a circle",
+      "morphemes": [
+        {
+          "part": "circun-",
+          "meaning": "around"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ência",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -758,6 +2111,22 @@
       "word": "conífero",
       "lang": "pt",
       "tier": "core",
+      "definition": "cone-bearing",
+      "morphemes": [
+        {
+          "part": "coní",
+          "meaning": "cone"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "masculine ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -766,6 +2135,23 @@
       "word": "trasladar",
       "lang": "pt",
       "tier": "core",
+      "definition": "to move; to transfer",
+      "source": "Latin translatus, “carried across”",
+      "morphemes": [
+        {
+          "part": "tras-",
+          "meaning": "across"
+        },
+        {
+          "part": "lad",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ar",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -774,6 +2160,22 @@
       "word": "translação",
       "lang": "pt",
       "tier": "core",
+      "definition": "a movement from place to place",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "la",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ção",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -782,6 +2184,23 @@
       "word": "relação",
       "lang": "pt",
       "tier": "core",
+      "definition": "a connection; a relationship",
+      "source": "Latin relatio",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "la",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ção",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -790,6 +2209,23 @@
       "word": "relatar",
       "lang": "pt",
       "tier": "core",
+      "definition": "to tell, recount",
+      "source": "Latin relatus",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ar",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -798,6 +2234,22 @@
       "word": "relativo",
       "lang": "pt",
       "tier": "core",
+      "definition": "relative; relating to",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ivo",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -806,6 +2258,23 @@
       "word": "colação",
       "lang": "pt",
       "tier": "core",
+      "definition": "a light meal; a comparing of texts",
+      "source": "Latin collatio",
+      "morphemes": [
+        {
+          "part": "co-",
+          "meaning": "together"
+        },
+        {
+          "part": "la",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ção",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -814,6 +2283,22 @@
       "word": "ablativo",
       "lang": "pt",
       "tier": "core",
+      "definition": "a grammar form showing “from” or “by”",
+      "morphemes": [
+        {
+          "part": "ab-",
+          "meaning": "away"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ivo",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -822,6 +2307,22 @@
       "word": "superlativo",
       "lang": "pt",
       "tier": "core",
+      "definition": "of the highest degree",
+      "morphemes": [
+        {
+          "part": "super-",
+          "meaning": "above, beyond"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ivo",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -838,6 +2339,23 @@
       "word": "prelado",
       "lang": "pt",
       "tier": "core",
+      "definition": "a high-ranking church official",
+      "source": "Latin praelatus",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "lad",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin ferre → Portuguese",
       "variants": [],
       "reviewed": false
@@ -846,6 +2364,22 @@
       "word": "legislação",
       "lang": "pt",
       "tier": "bonus",
+      "definition": "the making of laws; a body of laws",
+      "morphemes": [
+        {
+          "part": "legis",
+          "meaning": "of a law"
+        },
+        {
+          "part": "la",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ção",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin lex, “law”, + lātor, “proposer” (from ferre) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -854,6 +2388,23 @@
       "word": "transférer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to transfer",
+      "source": "Latin transferre",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -862,6 +2413,23 @@
       "word": "référer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to refer",
+      "source": "Latin referre",
+      "morphemes": [
+        {
+          "part": "ré-",
+          "meaning": "back"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -870,6 +2438,22 @@
       "word": "référence",
       "lang": "fr",
       "tier": "core",
+      "definition": "a mention; a source of information",
+      "morphemes": [
+        {
+          "part": "ré-",
+          "meaning": "back"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -878,6 +2462,23 @@
       "word": "conférer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to grant; to confer",
+      "source": "Latin conferre",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -886,6 +2487,22 @@
       "word": "conférence",
       "lang": "fr",
       "tier": "core",
+      "definition": "a lecture; a conference",
+      "morphemes": [
+        {
+          "part": "con-",
+          "meaning": "together"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -894,6 +2511,23 @@
       "word": "différer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to differ; to put off",
+      "source": "Latin differre",
+      "morphemes": [
+        {
+          "part": "dif-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -902,6 +2536,22 @@
       "word": "différence",
       "lang": "fr",
       "tier": "core",
+      "definition": "the way things are unlike",
+      "morphemes": [
+        {
+          "part": "dif-",
+          "meaning": "apart"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -910,6 +2560,23 @@
       "word": "inférer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to infer",
+      "source": "Latin inferre",
+      "morphemes": [
+        {
+          "part": "in-",
+          "meaning": "in"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -918,6 +2585,23 @@
       "word": "offrir",
       "lang": "fr",
       "tier": "core",
+      "definition": "to offer; to give",
+      "source": "Latin offerre",
+      "morphemes": [
+        {
+          "part": "of-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -926,6 +2610,18 @@
       "word": "offre",
       "lang": "fr",
       "tier": "core",
+      "definition": "an offer",
+      "morphemes": [
+        {
+          "part": "of-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fre",
+          "meaning": "carry",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -934,6 +2630,23 @@
       "word": "offrande",
       "lang": "fr",
       "tier": "core",
+      "definition": "an offering",
+      "source": "Latin offerenda, “things to be offered”",
+      "morphemes": [
+        {
+          "part": "of-",
+          "meaning": "toward"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ande",
+          "meaning": "things to be"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -942,6 +2655,23 @@
       "word": "préférer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to prefer",
+      "source": "Latin praeferre",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -950,6 +2680,22 @@
       "word": "préférence",
       "lang": "fr",
       "tier": "core",
+      "definition": "a greater liking for one thing",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -958,6 +2704,23 @@
       "word": "souffrir",
       "lang": "fr",
       "tier": "core",
+      "definition": "to suffer",
+      "source": "Latin sufferre",
+      "morphemes": [
+        {
+          "part": "souf-",
+          "meaning": "under"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -966,6 +2729,22 @@
       "word": "souffrance",
       "lang": "fr",
       "tier": "core",
+      "definition": "pain or distress",
+      "morphemes": [
+        {
+          "part": "souf-",
+          "meaning": "under"
+        },
+        {
+          "part": "fr",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-ance",
+          "meaning": "the state of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -974,6 +2753,23 @@
       "word": "proférer",
       "lang": "fr",
       "tier": "core",
+      "definition": "to utter",
+      "source": "Latin proferre, “to bring forth”",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -982,6 +2778,19 @@
       "word": "fertile",
       "lang": "fr",
       "tier": "core",
+      "definition": "able to produce crops or young",
+      "source": "Latin fertilis",
+      "morphemes": [
+        {
+          "part": "fert",
+          "meaning": "carry, bear",
+          "root": true
+        },
+        {
+          "part": "-ile",
+          "meaning": "able to"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -990,6 +2799,22 @@
       "word": "circonférence",
       "lang": "fr",
       "tier": "core",
+      "definition": "the distance around a circle",
+      "morphemes": [
+        {
+          "part": "circon-",
+          "meaning": "around"
+        },
+        {
+          "part": "fér",
+          "meaning": "carry",
+          "root": true
+        },
+        {
+          "part": "-ence",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -998,6 +2823,18 @@
       "word": "conifère",
       "lang": "fr",
       "tier": "core",
+      "definition": "a tree that bears cones",
+      "morphemes": [
+        {
+          "part": "coni",
+          "meaning": "cone"
+        },
+        {
+          "part": "fère",
+          "meaning": "carry, bear",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1006,6 +2843,19 @@
       "word": "Lucifer",
       "lang": "fr",
       "tier": "core",
+      "definition": "the morning star; a name for the Devil",
+      "source": "Latin lucifer",
+      "morphemes": [
+        {
+          "part": "luci",
+          "meaning": "light"
+        },
+        {
+          "part": "fer",
+          "meaning": "carry, bear",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1014,6 +2864,23 @@
       "word": "translation",
       "lang": "fr",
       "tier": "core",
+      "definition": "a movement from place to place",
+      "source": "Latin translatio",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1022,6 +2889,23 @@
       "word": "relation",
       "lang": "fr",
       "tier": "core",
+      "definition": "a connection; a relationship",
+      "source": "Latin relatio",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1030,6 +2914,23 @@
       "word": "relater",
       "lang": "fr",
       "tier": "core",
+      "definition": "to tell, recount",
+      "source": "Latin relatus",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1038,6 +2939,22 @@
       "word": "relatif",
       "lang": "fr",
       "tier": "core",
+      "definition": "relative; relating to",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-if",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1046,6 +2963,23 @@
       "word": "collation",
       "lang": "fr",
       "tier": "core",
+      "definition": "a light meal; a comparing of texts",
+      "source": "Latin collatio",
+      "morphemes": [
+        {
+          "part": "col-",
+          "meaning": "together"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1054,6 +2988,22 @@
       "word": "ablatif",
       "lang": "fr",
       "tier": "core",
+      "definition": "a grammar form showing “from” or “by”",
+      "morphemes": [
+        {
+          "part": "ab-",
+          "meaning": "away"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-if",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1062,6 +3012,22 @@
       "word": "superlatif",
       "lang": "fr",
       "tier": "core",
+      "definition": "of the highest degree",
+      "morphemes": [
+        {
+          "part": "super-",
+          "meaning": "above, beyond"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-if",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1078,6 +3044,19 @@
       "word": "prélat",
       "lang": "fr",
       "tier": "core",
+      "definition": "a high-ranking church official",
+      "source": "Latin praelatus",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        }
+      ],
       "path": "Latin ferre → French",
       "variants": [],
       "reviewed": false
@@ -1086,6 +3065,19 @@
       "word": "oublie",
       "lang": "fr",
       "tier": "core",
+      "definition": "a thin rolled wafer",
+      "source": "Latin oblata, “offered”",
+      "morphemes": [
+        {
+          "part": "ou-",
+          "meaning": "toward"
+        },
+        {
+          "part": "blie",
+          "meaning": "what is left of lata, “carried”",
+          "root": true
+        }
+      ],
       "path": "Latin oblāta, “offering” (from ferre) → French",
       "variants": [],
       "reviewed": false
@@ -1094,6 +3086,22 @@
       "word": "législation",
       "lang": "fr",
       "tier": "bonus",
+      "definition": "the making of laws; a body of laws",
+      "morphemes": [
+        {
+          "part": "légis",
+          "meaning": "of a law"
+        },
+        {
+          "part": "lat",
+          "meaning": "carried",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin lex, “law”, + lātor, “proposer” (from ferre) → French",
       "variants": [],
       "reviewed": false
@@ -1118,6 +3126,7 @@
     "Draft: Many English words come from the *lat-* stem (*relate, translate, elate*), which players will not expect from *ferre*. This makes a good reveal.",
     "Draft: *Tolerate* shares a root with *tulī* but does not descend from *ferre*; *extol* comes from the separate verb *tollere*. Both are left out.",
     "Draft: *Legislate* comes from *lex* plus *lātor* (\"proposer\"), so it is bonus-tier.",
-    "Draft: Spanish *oblea* and French *oublie* (\"wafer\") come from *oblāta* (\"offering\")."
+    "Draft: Spanish *oblea* and French *oublie* (\"wafer\") come from *oblāta* (\"offering\").",
+    "Flag for review: *dilate* (and Spanish/Portuguese *dilatar*, French *dilater*) probably does not belong. Latin *dīlātāre*, \"to spread out\", is built on *lātus*, \"wide\", a different word from *lātum*, \"carried\". These four are left without a definition or breakdown until a person decides; if confirmed, move them to the not-related list."
   ]
 }

@@ -1,0 +1,136 @@
+# ferre, "carry, bear". Drafted for review: every definition and breakdown.
+# The lat- words come from lātum, the "carried" form of the same verb.
+# dilate / dilatar / dilater are left out on purpose: see the key's notes.
+# lang | word | definition | source | parts
+
+en | transfer | to move from one place to another | Latin transferre, “to carry across” | trans-=across + *fer=carry
+en | refer | to mention; to send someone to a source | Latin referre, “to carry back” | re-=back + *fer=carry
+en | reference | a mention; a source of information | | re-=back + *fer=carry + -ence=the act of
+en | referee | a person who judges a game or dispute | | re-=back + *fer=carry + -ee=one to whom
+en | confer | to discuss together; to grant | Latin conferre, “to bring together” | con-=together + *fer=carry
+en | conference | a large formal meeting | | con-=together + *fer=carry + -ence=the act of
+en | defer | to put off; to yield to someone | Latin differre and deferre | de-=away, down + *fer=carry
+en | deference | polite respect | | de-=down + *fer=carry + -ence=the quality of
+en | differ | to be unlike; to disagree | Latin differre, “to carry apart” | dif-=apart + *fer=carry
+en | difference | the way things are unlike | | dif-=apart + *fer=carry + -ence=the state of
+en | infer | to work out from evidence | Latin inferre, “to bring in” | in-=in + *fer=carry
+en | inference | a conclusion worked out from evidence | | in-=in + *fer=carry + -ence=the act of
+en | offer | to hold out for someone to take | Latin offerre, “to bring before” | of-=toward + *fer=carry
+en | prefer | to like better | Latin praeferre, “to carry in front” | pre-=before + *fer=carry
+en | preference | a greater liking for one thing | | pre-=before + *fer=carry + -ence=the state of
+en | suffer | to feel pain or loss | Latin sufferre, “to bear from below” | suf-=under + *fer=carry, bear
+en | suffering | pain or distress | | suf-=under + *fer=carry, bear + -ing=the act of
+en | proffer | to hold out for acceptance | Old French poroffrir | pr-=forward + of-=toward + *fer=carry
+en | fertile | able to produce crops or young | Latin fertilis, “bearing” | *fert=carry, bear + -ile=able to
+en | fertility | the ability to produce crops or young | | *fert=carry, bear + -il=able to + -ity=the quality of
+en | circumference | the distance around a circle | Latin circumferre, “to carry around” | circum-=around + *fer=carry + -ence=the result of
+en | conifer | a tree that bears cones | Latin conifer | coni=cone + *fer=carry, bear
+en | Lucifer | the morning star; a name for the Devil | Latin lucifer, “light-bearing” | luci=light + *fer=carry, bear
+en | vociferous | loud and forceful in speech | Latin vociferari, “to shout” | voci=voice + *fer=carry + -ous=full of
+en | translate | to put into another language | Latin translatus, “carried across” | trans-=across + *late=carried
+en | translation | words put into another language | | trans-=across + *lat=carried + -ion=the act of
+en | relate | to tell; to connect | Latin relatus, “carried back” | re-=back + *late=carried
+en | relation | a connection; a family member | | re-=back + *lat=carried + -ion=the act of
+en | relative | a family member; compared with something else | | re-=back + *lat=carried + -ive=tending to
+en | collate | to gather and put in order | Latin collatus, “brought together” | col-=together + *late=carried
+en | collation | gathering and ordering; a light meal | | col-=together + *lat=carried + -ion=the act of
+en | elate | to make very happy | Latin elatus, “carried up” | e-=out, up + *late=carried
+en | ablative | a grammar form showing “from” or “by” | Latin ablatus, “carried away” | ab-=away + *lat=carried + -ive=tending to
+en | superlative | of the highest degree | Latin superlatus, “carried beyond” | super-=above, beyond + *lat=carried + -ive=tending to
+en | prelate | a high-ranking church official | Latin praelatus, “carried in front” | pre-=before + *late=carried
+en | oblate | flattened at the poles; a person given to religious life | Latin oblatus, “brought forward, offered” | ob-=toward + *late=carried
+en | legislate | to make laws | Latin legis lator, “proposer of a law” | legis=of a law + *late=carried
+
+es | transferir | to transfer | Latin transferre | trans-=across + *fer=carry + -ir=verb ending
+es | referir | to tell; to refer | Latin referre | re-=back + *fer=carry + -ir=verb ending
+es | referencia | @reference | | re-=back + *fer=carry + -encia=the act of
+es | conferir | to grant | Latin conferre | con-=together + *fer=carry + -ir=verb ending
+es | conferencia | a lecture; a conference | | con-=together + *fer=carry + -encia=the act of
+es | diferir | to differ; to put off | Latin differre | di-=apart + *fer=carry + -ir=verb ending
+es | diferencia | @difference | | di-=apart + *fer=carry + -encia=the state of
+es | inferir | to infer | Latin inferre | in-=in + *fer=carry + -ir=verb ending
+es | ofrecer | to offer | Latin offerre | o-=toward + *fr=carry + -ecer=verb ending
+es | ofrenda | an offering | Latin offerenda, “things to be offered” | o-=toward + *fr=carry + -enda=things to be
+es | preferir | to prefer | Latin praeferre | pre-=before + *fer=carry + -ir=verb ending
+es | preferencia | @preference | | pre-=before + *fer=carry + -encia=the state of
+es | sufrir | to suffer | Latin sufferre | su-=under + *fr=carry, bear + -ir=verb ending
+es | sufrimiento | @suffering | | su-=under + *fr=carry, bear + -imiento=the act of
+es | proferir | to utter | Latin proferre, “to bring forth” | pro-=forward + *fer=carry + -ir=verb ending
+es | fértil | @fertile | Latin fertilis | *fért=carry, bear + -il=able to
+es | fertilidad | @fertility | | *fert=carry, bear + -il=able to + -idad=the quality of
+es | circunferencia | @circumference | | circun-=around + *fer=carry + -encia=the result of
+es | conífero | cone-bearing | | coní=cone + *fer=carry, bear + -o=masculine ending
+es | Lucifer | @Lucifer | Latin lucifer | luci=light + *fer=carry, bear
+es | trasladar | to move; to transfer | Latin translatus, “carried across” | tras-=across + *lad=carried + -ar=verb ending
+es | traslación | a movement from place to place | | tras-=across + *lac=carried + -ión=the act of
+es | relación | a connection; a relationship | Latin relatio | re-=back + *lac=carried + -ión=the act of
+es | relatar | to tell, recount | Latin relatus | re-=back + *lat=carried + -ar=verb ending
+es | relativo | relative; relating to | | re-=back + *lat=carried + -ivo=tending to
+es | colación | a light meal; a comparing of texts | Latin collatio | co-=together + *lac=carried + -ión=the act of
+es | ablativo | @ablative | | ab-=away + *lat=carried + -ivo=tending to
+es | superlativo | @superlative | | super-=above, beyond + *lat=carried + -ivo=tending to
+es | prelado | @prelate | Latin praelatus | pre-=before + *lad=carried + -o=makes a noun
+es | oblea | a wafer | Latin oblata, “offered” | ob-=toward + *lea=carried
+es | legislación | the making of laws; a body of laws | | legis=of a law + *lac=carried + -ión=the act of
+
+pt | transferir | to transfer | Latin transferre | trans-=across + *fer=carry + -ir=verb ending
+pt | referir | to tell; to refer | Latin referre | re-=back + *fer=carry + -ir=verb ending
+pt | referência | @reference | | re-=back + *fer=carry + -ência=the act of
+pt | conferir | to check; to grant | Latin conferre | con-=together + *fer=carry + -ir=verb ending
+pt | conferência | a lecture; a conference | | con-=together + *fer=carry + -ência=the act of
+pt | diferir | to differ; to put off | Latin differre | di-=apart + *fer=carry + -ir=verb ending
+pt | diferença | @difference | | di-=apart + *fer=carry + -ença=the state of
+pt | inferir | to infer | Latin inferre | in-=in + *fer=carry + -ir=verb ending
+pt | oferecer | to offer | Latin offerre | o-=toward + *fer=carry + -ecer=verb ending
+pt | oferta | an offer; a gift | | o-=toward + *fer=carry + -ta=makes a noun
+pt | oferenda | an offering | Latin offerenda, “things to be offered” | o-=toward + *fer=carry + -enda=things to be
+pt | preferir | to prefer | Latin praeferre | pre-=before + *fer=carry + -ir=verb ending
+pt | preferência | @preference | | pre-=before + *fer=carry + -ência=the state of
+pt | sofrer | to suffer | Latin sufferre | so-=under + *fr=carry, bear + -er=verb ending
+pt | sofrimento | @suffering | | so-=under + *fr=carry, bear + -imento=the act of
+pt | proferir | to utter | Latin proferre, “to bring forth” | pro-=forward + *fer=carry + -ir=verb ending
+pt | fértil | @fertile | Latin fertilis | *fért=carry, bear + -il=able to
+pt | fertilidade | @fertility | | *fert=carry, bear + -il=able to + -idade=the quality of
+pt | circunferência | @circumference | | circun-=around + *fer=carry + -ência=the result of
+pt | conífero | cone-bearing | | coní=cone + *fer=carry, bear + -o=masculine ending
+pt | trasladar | to move; to transfer | Latin translatus, “carried across” | tras-=across + *lad=carried + -ar=verb ending
+pt | translação | a movement from place to place | | trans-=across + *la=carried + -ção=the act of
+pt | relação | a connection; a relationship | Latin relatio | re-=back + *la=carried + -ção=the act of
+pt | relatar | to tell, recount | Latin relatus | re-=back + *lat=carried + -ar=verb ending
+pt | relativo | relative; relating to | | re-=back + *lat=carried + -ivo=tending to
+pt | colação | a light meal; a comparing of texts | Latin collatio | co-=together + *la=carried + -ção=the act of
+pt | ablativo | @ablative | | ab-=away + *lat=carried + -ivo=tending to
+pt | superlativo | @superlative | | super-=above, beyond + *lat=carried + -ivo=tending to
+pt | prelado | @prelate | Latin praelatus | pre-=before + *lad=carried + -o=makes a noun
+pt | legislação | the making of laws; a body of laws | | legis=of a law + *la=carried + -ção=the act of
+
+fr | transférer | to transfer | Latin transferre | trans-=across + *fér=carry + -er=verb ending
+fr | référer | to refer | Latin referre | ré-=back + *fér=carry + -er=verb ending
+fr | référence | @reference | | ré-=back + *fér=carry + -ence=the act of
+fr | conférer | to grant; to confer | Latin conferre | con-=together + *fér=carry + -er=verb ending
+fr | conférence | a lecture; a conference | | con-=together + *fér=carry + -ence=the act of
+fr | différer | to differ; to put off | Latin differre | dif-=apart + *fér=carry + -er=verb ending
+fr | différence | @difference | | dif-=apart + *fér=carry + -ence=the state of
+fr | inférer | to infer | Latin inferre | in-=in + *fér=carry + -er=verb ending
+fr | offrir | to offer; to give | Latin offerre | of-=toward + *fr=carry + -ir=verb ending
+fr | offre | an offer | | of-=toward + *fre=carry
+fr | offrande | an offering | Latin offerenda, “things to be offered” | of-=toward + *fr=carry + -ande=things to be
+fr | préférer | to prefer | Latin praeferre | pré-=before + *fér=carry + -er=verb ending
+fr | préférence | @preference | | pré-=before + *fér=carry + -ence=the state of
+fr | souffrir | to suffer | Latin sufferre | souf-=under + *fr=carry, bear + -ir=verb ending
+fr | souffrance | @suffering | | souf-=under + *fr=carry, bear + -ance=the state of
+fr | proférer | to utter | Latin proferre, “to bring forth” | pro-=forward + *fér=carry + -er=verb ending
+fr | fertile | @fertile | Latin fertilis | *fert=carry, bear + -ile=able to
+fr | circonférence | @circumference | | circon-=around + *fér=carry + -ence=the result of
+fr | conifère | a tree that bears cones | | coni=cone + *fère=carry, bear
+fr | Lucifer | @Lucifer | Latin lucifer | luci=light + *fer=carry, bear
+fr | translation | a movement from place to place | Latin translatio | trans-=across + *lat=carried + -ion=the act of
+fr | relation | a connection; a relationship | Latin relatio | re-=back + *lat=carried + -ion=the act of
+fr | relater | to tell, recount | Latin relatus | re-=back + *lat=carried + -er=verb ending
+fr | relatif | relative; relating to | | re-=back + *lat=carried + -if=tending to
+fr | collation | a light meal; a comparing of texts | Latin collatio | col-=together + *lat=carried + -ion=the act of
+fr | ablatif | @ablative | | ab-=away + *lat=carried + -if=tending to
+fr | superlatif | @superlative | | super-=above, beyond + *lat=carried + -if=tending to
+fr | prélat | @prelate | Latin praelatus | pré-=before + *lat=carried
+fr | oublie | a thin rolled wafer | Latin oblata, “offered” | ou-=toward + *blie=what is left of lata, “carried”
+fr | législation | the making of laws; a body of laws | | légis=of a law + *lat=carried + -ion=the act of

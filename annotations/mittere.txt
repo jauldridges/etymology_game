@@ -1,0 +1,133 @@
+# mittere, "send, let go". Drafted for review: every definition and breakdown.
+# lang | word | definition | source | parts
+
+en | admit | to let in; to confess | Latin admittere, “to send to, let in” | ad-=to + *mit=send
+en | commit | to do (a crime); to pledge | Latin committere, “to bring together, entrust” | com-=together + *mit=send
+en | committee | a group chosen to do a job | | com-=together + *mitt=send + -ee=one to whom
+en | commission | a task given to someone; a fee; a group with a duty | Latin commissio | com-=together + *miss=send + -ion=the act of
+en | permit | to allow | Latin permittere, “to let through” | per-=through + *mit=send, let go
+en | permission | being allowed to do something | | per-=through + *miss=send, let go + -ion=the act of
+en | submit | to hand in; to give in | Latin submittere, “to send under” | sub-=under + *mit=send
+en | submission | giving in; something handed in | | sub-=under + *miss=send + -ion=the act of
+en | transmit | to send across; to pass on | Latin transmittere | trans-=across + *mit=send
+en | transmission | sending or passing something on | | trans-=across + *miss=send + -ion=the act of
+en | remit | to send (money); to cancel (a debt) | Latin remittere, “to send back” | re-=back + *mit=send
+en | remittance | money sent as payment | | re-=back + *mitt=send + -ance=the act of
+en | emit | to give off | Latin emittere, “to send out” | e-=out + *mit=send
+en | emission | something given off | | e-=out + *miss=send + -ion=the act of
+en | omit | to leave out | Latin omittere, “to let go” | o-=away + *mit=send, let go
+en | omission | something left out | | o-=away + *miss=send, let go + -ion=the act of
+en | intermittent | stopping and starting | Latin intermittere, “to leave a gap” | inter-=between + *mitt=send, let go + -ent=doing
+en | intermission | a break in a play or concert | | inter-=between + *miss=send, let go + -ion=the act of
+en | promise | to say you will surely do something | Latin promittere, “to send forth” | pro-=forward + *mise=send
+en | compromise | an agreement where each side gives up something | Latin compromittere, “to promise together” | com-=together + pro-=forward + *mise=send
+en | dismiss | to send away; to remove from a job | Latin dimittere, “to send away” | dis-=away + *miss=send
+en | mission | an important task someone is sent to do | Latin missio, “a sending” | *miss=send + -ion=the act of
+en | missionary | a person sent to spread a religion | | *miss=send + -ion=the act of + -ary=one who
+en | missile | a weapon that is thrown or fired | Latin missilis, “that may be thrown” | *miss=send + -ile=able to be
+en | missive | a letter, especially a long or official one | Latin missivus | *miss=send + -ive=tending to
+en | message | words sent from one person to another | Old French message, from Latin missus, “sent” | *mess=send + -age=the result of
+en | messenger | a person who carries a message | | *mess=send + -enger=a person who
+en | premise | a statement an argument is built on | Latin praemissa, “sent ahead” | pre-=before + *mise=send
+en | surmise | to guess from what you know | Old French surmettre, “to put upon, accuse” | sur-=upon + *mise=send, put
+en | demise | death; the end of something | Old French demettre, “to send away” | de-=away + *mise=send
+en | emissary | a person sent on a special mission | Latin emissarius | e-=out + *miss=send + -ary=one who
+en | remiss | careless about a duty | Latin remissus, “slackened” | re-=back + *miss=send, let go
+en | manumit | to free from slavery | Latin manumittere, “to let go from the hand” | manu=hand + *mit=send, let go
+en | mess (a meal) | a meal, or the place soldiers eat it | Old French mes, “a dish sent to the table” | *mess=send
+en | Mass | the main church service of Catholics | Late Latin missa, from the closing words “ite, missa est” | *Mass=send
+
+es | meter | to put in | Latin mittere | *met=send, put + -er=verb ending
+es | prometer | to promise | Latin promittere | pro-=forward + *met=send + -er=verb ending
+es | promesa | a promise | Latin promissa | pro-=forward + *mesa=send
+es | cometer | to commit (a crime or mistake) | Latin committere | co-=together + *met=send + -er=verb ending
+es | someter | to subdue; to submit | Latin submittere | so-=under + *met=send + -er=verb ending
+es | sumisión | @submission | | su-=under + *mis=send + -ión=the act of
+es | permitir | to allow | Latin permittere | per-=through + *mit=send, let go + -ir=verb ending
+es | permiso | permission; a permit | Latin permissum | per-=through + *mis=send, let go + -o=makes a noun
+es | admitir | to admit | Latin admittere | ad-=to + *mit=send + -ir=verb ending
+es | admisión | letting in; acceptance | | ad-=to + *mis=send + -ión=the act of
+es | emitir | to give off; to broadcast | Latin emittere | e-=out + *mit=send + -ir=verb ending
+es | emisión | @emission | | e-=out + *mis=send + -ión=the act of
+es | omitir | to leave out | Latin omittere | o-=away + *mit=send, let go + -ir=verb ending
+es | omisión | @omission | | o-=away + *mis=send, let go + -ión=the act of
+es | transmitir | to send across; to pass on | Latin transmittere | trans-=across + *mit=send + -ir=verb ending
+es | transmisión | @transmission | | trans-=across + *mis=send + -ión=the act of
+es | remitir | to send; to refer | Latin remittere | re-=back + *mit=send + -ir=verb ending
+es | remesa | money or goods sent | Latin remissa | re-=back + *mesa=send
+es | misión | @mission | Latin missio | *mis=send + -ión=the act of
+es | misil | @missile | Latin missilis | *mis=send + -il=able to be
+es | misa | @Mass | Late Latin missa | *misa=send
+es | mensaje | @message | Old French message | *mens=send + -aje=the result of
+es | mensajero | @messenger | | *mens=send + -aj=the result of + -ero=a person who
+es | compromiso | a commitment; an engagement | Latin compromissum | com-=together + pro-=forward + *mis=send + -o=makes a noun
+es | comisión | @commission | | co-=together + *mis=send + -ión=the act of
+es | premisa | @premise | Latin praemissa | pre-=before + *misa=send
+es | intermitente | @intermittent | | inter-=between + *mit=send, let go + -ente=doing
+es | emisario | @emissary | | e-=out + *mis=send + -ario=one who
+es | dimitir | to resign | Latin dimittere, “to send away” | di-=away + *mit=send + -ir=verb ending
+es | dimisión | a resignation | | di-=away + *mis=send + -ión=the act of
+
+pt | meter | to put in | Latin mittere | *met=send, put + -er=verb ending
+pt | prometer | to promise | Latin promittere | pro-=forward + *met=send + -er=verb ending
+pt | promessa | a promise | Latin promissa | pro-=forward + *messa=send
+pt | cometer | to commit (a crime or mistake) | Latin committere | co-=together + *met=send + -er=verb ending
+pt | submeter | to subdue; to submit | Latin submittere | sub-=under + *met=send + -er=verb ending
+pt | submissão | @submission | | sub-=under + *miss=send + -ão=the act of
+pt | permitir | to allow | Latin permittere | per-=through + *mit=send, let go + -ir=verb ending
+pt | permissão | @permission | | per-=through + *miss=send, let go + -ão=the act of
+pt | admitir | to admit | Latin admittere | ad-=to + *mit=send + -ir=verb ending
+pt | admissão | letting in; acceptance | | ad-=to + *miss=send + -ão=the act of
+pt | emitir | to give off; to broadcast | Latin emittere | e-=out + *mit=send + -ir=verb ending
+pt | emissão | @emission | | e-=out + *miss=send + -ão=the act of
+pt | omitir | to leave out | Latin omittere | o-=away + *mit=send, let go + -ir=verb ending
+pt | omissão | @omission | | o-=away + *miss=send, let go + -ão=the act of
+pt | transmitir | to send across; to pass on | Latin transmittere | trans-=across + *mit=send + -ir=verb ending
+pt | transmissão | @transmission | | trans-=across + *miss=send + -ão=the act of
+pt | remeter | to send; to refer | Latin remittere | re-=back + *met=send + -er=verb ending
+pt | remessa | money or goods sent | Latin remissa | re-=back + *messa=send
+pt | missão | @mission | Latin missio | *miss=send + -ão=the act of
+pt | míssil | @missile | Latin missilis | *míss=send + -il=able to be
+pt | missa | @Mass | Late Latin missa | *missa=send
+pt | mensagem | @message | Old French message | *mens=send + -agem=the result of
+pt | mensageiro | @messenger | | *mens=send + -ag=the result of + -eiro=a person who
+pt | compromisso | a commitment; an engagement | Latin compromissum | com-=together + pro-=forward + *miss=send + -o=makes a noun
+pt | comissão | @commission | | co-=together + *miss=send + -ão=the act of
+pt | premissa | @premise | Latin praemissa | pre-=before + *missa=send
+pt | intermitente | @intermittent | | inter-=between + *mit=send, let go + -ente=doing
+pt | emissário | @emissary | | e-=out + *miss=send + -ário=one who
+pt | demitir | to dismiss; to resign | Latin dimittere, “to send away” | de-=away + *mit=send + -ir=verb ending
+pt | demissão | a dismissal; a resignation | | de-=away + *miss=send + -ão=the act of
+
+fr | mettre | to put | Latin mittere | *mett=send, put + -re=verb ending
+fr | promettre | to promise | Latin promittere | pro-=forward + *mett=send + -re=verb ending
+fr | promesse | a promise | Latin promissa | pro-=forward + *messe=send
+fr | commettre | to commit (a crime or mistake) | Latin committere | com-=together + *mett=send + -re=verb ending
+fr | soumettre | to subdue; to submit | Latin submittere | sou-=under + *mett=send + -re=verb ending
+fr | soumission | @submission | | sou-=under + *miss=send + -ion=the act of
+fr | permettre | to allow | Latin permittere | per-=through + *mett=send, let go + -re=verb ending
+fr | permission | @permission | | per-=through + *miss=send, let go + -ion=the act of
+fr | admettre | to admit | Latin admittere | ad-=to + *mett=send + -re=verb ending
+fr | admission | letting in; acceptance | | ad-=to + *miss=send + -ion=the act of
+fr | émettre | to give off; to broadcast | Latin emittere | é-=out + *mett=send + -re=verb ending
+fr | émission | an emission; a broadcast programme | | é-=out + *miss=send + -ion=the act of
+fr | omettre | to leave out | Latin omittere | o-=away + *mett=send, let go + -re=verb ending
+fr | omission | @omission | | o-=away + *miss=send, let go + -ion=the act of
+fr | transmettre | to send across; to pass on | Latin transmittere | trans-=across + *mett=send + -re=verb ending
+fr | transmission | @transmission | | trans-=across + *miss=send + -ion=the act of
+fr | remettre | to put back; to hand over; to postpone | Latin remittere | re-=back + *mett=send, put + -re=verb ending
+fr | remise | a handing over; a discount; a shed | | re-=back + *mise=send, put
+fr | mission | @mission | Latin missio | *miss=send + -ion=the act of
+fr | missile | @missile | Latin missilis | *miss=send + -ile=able to be
+fr | messe | @Mass | Late Latin missa | *messe=send
+fr | message | @message | Latin missus, “sent” | *mess=send + -age=the result of
+fr | messager | @messenger | | *mess=send + -ag=the result of + -er=a person who
+fr | compromis | a compromise | Latin compromissum | com-=together + pro-=forward + *mis=send
+fr | commission | @commission | | com-=together + *miss=send + -ion=the act of
+fr | prémisse | @premise | Latin praemissa | pré-=before + *misse=send
+fr | intermittent | @intermittent | | inter-=between + *mitt=send, let go + -ent=doing
+fr | émissaire | @emissary | | é-=out + *miss=send + -aire=one who
+fr | démettre | to dislocate; to remove from a post | Old French, “to send away” | dé-=away + *mett=send, put + -re=verb ending
+fr | démission | a resignation | | dé-=away + *miss=send + -ion=the act of
+fr | mets | a dish of food | Latin missus, “a course sent to the table” | *mets=send
+fr | mise | a putting; a stake or bet | | *mise=send, put

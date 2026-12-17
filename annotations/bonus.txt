@@ -1,0 +1,100 @@
+# bonus, "good". Drafted for review: every definition and breakdown.
+# lang | word | definition | source | parts
+
+en | bonus | something extra and welcome, especially extra pay | Latin bonus, “good” | *bonus=good
+en | bonanza | a sudden source of great wealth or luck | Spanish bonanza, “calm sea, prosperity” | *bon=good + -anza=a state of
+en | bounty | generous giving; a reward | Old French bonté, from Latin bonitas, “goodness” | *boun=good + -ty=the quality of
+en | bountiful | plentiful; generous | | *bounti=good + -ful=full of
+en | debonair | charming, confident and stylish | Old French de bon aire, “of good stock” | de=of + *bon=good + air=stock, nature
+en | bonhomie | cheerful friendliness | French bonhomme, “good fellow” | *bon=good + hom=man + -ie=the quality of
+en | bonbon | a small sweet | French bon, said twice | *bon=good + *bon=good
+en | bona fide | genuine; in good faith | Latin bona fide, “in good faith” | *bona=good + fide=faith
+en | bon voyage | said to wish someone a good journey | French | *bon=good + voyage=journey
+en | bon appétit | said to wish someone a good meal | French | *bon=good + appétit=appetite
+en | bon mot | a witty remark | French, “good word” | *bon=good + mot=word
+en | benefit | an advantage or good effect | Latin benefactum, “a good deed” | *bene=well + fit=done
+en | beneficial | having a good effect | | *bene=well + fic=do + -ial=relating to
+en | beneficiary | a person who receives money or an advantage | | *bene=well + fic=do + -iary=one who
+en | benefactor | a person who gives money or help | Latin benefactor | *bene=well + fact=do + -or=a person who
+en | benefice | a church post with an income | Latin beneficium, “a favour” | *bene=well + fice=doing
+en | beneficent | doing good; generous | | *bene=well + fic=do + -ent=doing
+en | benevolent | kind and well-meaning | Latin benevolens, “wishing well” | *bene=well + vol=wish + -ent=doing
+en | benevolence | kindness and goodwill | | *bene=well + vol=wish + -ence=the quality of
+en | benediction | a blessing | Latin benedictio | *bene=well + dict=say + -ion=the act of
+en | benedict | a newly married man, especially one long a bachelor | Latin benedictus, “blessed” | *bene=well + dict=spoken
+en | benign | gentle and kind; not harmful | Latin benignus, “well-born, kind” | *beni=well + gn=born
+en | nota bene | “note well”: pay attention to this | Latin | nota=note + *bene=well
+
+es | bueno | good | Latin bonus | *buen=good + -o=masculine ending
+es | buen | good (the short form used before a noun) | | *buen=good
+es | bondad | goodness, kindness | Latin bonitas | *bon=good + -dad=the quality of
+es | bondadoso | kind, good-natured | | *bon=good + -dad=the quality of + -oso=full of
+es | bonito | pretty, nice | | *bon=good + -ito=little
+es | bonanza | calm weather at sea; prosperity | | *bon=good + -anza=a state of
+es | bono | a voucher; a bond | Latin bonus | *bon=good + -o=makes a noun
+es | bonificar | to give a discount or bonus | | *bon=good + -ificar=to make
+es | bonificación | a discount or bonus | | *bon=good + -ific=make + -ación=the act of
+es | bombón | a chocolate or sweet | French bonbon | *bom=good + *bón=good
+es | bien | well; a good thing | Latin bene, “well” | *bien=well
+es | bienestar | well-being | | *bien=well + estar=to be
+es | bienvenido | welcome | | *bien=well + venido=come
+es | bienhechor | a person who gives help or money | | *bien=well + hechor=doer
+es | beneficio | a benefit; a profit | Latin beneficium | *bene=well + fic=do + -io=makes a noun
+es | beneficiar | to benefit | | *bene=well + fic=do + -iar=makes a verb
+es | beneficiario | @beneficiary | | *bene=well + fic=do + -iario=one who
+es | benéfico | charitable; doing good | Latin beneficus | *bené=well + fico=doing
+es | benevolencia | @benevolence | | *bene=well + vol=wish + -encia=the quality of
+es | bendecir | to bless | Latin benedicere, “to speak well of” | *ben=well + decir=to say
+es | bendición | a blessing | Latin benedictio | *ben=well + dic=say + -ión=the act of
+es | benigno | @benign | Latin benignus | *beni=well + gn=born + -o=masculine ending
+
+pt | bom | good | Latin bonus | *bom=good
+pt | boa | good (the feminine form) | Latin bona | *bo=good + -a=feminine ending
+pt | bondade | goodness, kindness | Latin bonitas | *bon=good + -dade=the quality of
+pt | bonito | pretty, nice | | *bon=good + -ito=little
+pt | bonança | calm weather at sea; prosperity | | *bon=good + -ança=a state of
+pt | bónus | a bonus | Latin bonus | *bónus=good
+pt | bonificar | to give a discount or bonus | | *bon=good + -ificar=to make
+pt | bonificação | a discount or bonus | | *bon=good + -ific=make + -ação=the act of
+pt | bombom | a chocolate or sweet | French bonbon | *bom=good + *bom=good
+pt | bonomia | @bonhomie | French bonhomie | *bon=good + om=man + -ia=the quality of
+pt | bem | well; a good thing | Latin bene, “well” | *bem=well
+pt | bem-estar | well-being | | *bem=well + estar=to be
+pt | bem-vindo | welcome | | *bem=well + vindo=come
+pt | benfeitor | a person who gives help or money | | *ben=well + feitor=doer
+pt | benefício | a benefit; a profit | Latin beneficium | *bene=well + fíc=do + -io=makes a noun
+pt | beneficiar | to benefit | | *bene=well + fic=do + -iar=makes a verb
+pt | beneficiário | @beneficiary | | *bene=well + fic=do + -iário=one who
+pt | benéfico | charitable; doing good | Latin beneficus | *bené=well + fico=doing
+pt | benevolência | @benevolence | | *bene=well + vol=wish + -ência=the quality of
+pt | bendizer | to bless; to speak well of | Latin benedicere | *ben=well + dizer=to say
+pt | bênção | a blessing | Latin benedictio, worn down over time | *bên=well + ção=what is left of dictio, “a saying”
+pt | benigno | @benign | Latin benignus | *beni=well + gn=born + -o=masculine ending
+
+fr | bon | good | Latin bonus | *bon=good
+fr | bonne | good (the feminine form) | Latin bona | *bonn=good + -e=feminine ending
+fr | bonté | goodness, kindness | Latin bonitas | *bon=good + -té=the quality of
+fr | bonheur | happiness | | *bon=good + heur=luck, fortune
+fr | bonbon | a sweet | | *bon=good + *bon=good
+fr | bonbonnière | a small box or dish for sweets | | *bonbon=sweet + -ière=a holder for
+fr | bonhomie | @bonhomie | | *bon=good + hom=man + -ie=the quality of
+fr | bonifier | to improve; to give a bonus | | *bon=good + -ifier=to make
+fr | bonification | an improvement; a bonus or discount | | *bon=good + -ific=make + -ation=the act of
+fr | bonus | a bonus | Latin bonus | *bonus=good
+fr | bonjour | hello; good day | | *bon=good + jour=day
+fr | bonsoir | good evening | | *bon=good + soir=evening
+fr | débonnaire | easy-going, good-natured | Old French de bon aire, “of good stock” | dé=of + *bonn=good + aire=stock, nature
+fr | embonpoint | plumpness | French en bon point, “in good condition” | em-=in + *bon=good + point=condition
+fr | bien | well; a good thing | Latin bene, “well” | *bien=well
+fr | bien-être | well-being | | *bien=well + être=to be
+fr | bienvenue | welcome | | *bien=well + venue=come
+fr | bienfaiteur | a person who gives help or money | | *bien=well + fait=do + -eur=a person who
+fr | bienfait | a kindness; a good effect | | *bien=well + fait=done
+fr | bienveillance | kindness, goodwill | Old French bien vueillant, “wishing well” | *bien=well + veill=wish + -ance=the quality of
+fr | bénéfice | a profit; a benefit | Latin beneficium | *béné=well + fice=doing
+fr | bénéficier | to benefit from | | *béné=well + fic=do + -ier=makes a verb
+fr | bénéficiaire | @beneficiary | | *béné=well + fic=do + -iaire=one who
+fr | bénéfique | beneficial | Latin beneficus | *béné=well + fique=doing
+fr | bénir | to bless | Latin benedicere, worn down over time | *bén=well + ir=what is left of dicere, “to say”
+fr | bénédiction | a blessing | Latin benedictio | *béné=well + dict=say + -ion=the act of
+fr | bénin | harmless; mild | Latin benignus | *béni=well + n=what is left of -gnus, “born”

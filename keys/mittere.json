@@ -45,6 +45,19 @@
       "word": "admit",
       "lang": "en",
       "tier": "core",
+      "definition": "to let in; to confess",
+      "source": "Latin admittere, “to send to, let in”",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -53,6 +66,19 @@
       "word": "commit",
       "lang": "en",
       "tier": "core",
+      "definition": "to do (a crime); to pledge",
+      "source": "Latin committere, “to bring together, entrust”",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -61,6 +87,22 @@
       "word": "committee",
       "lang": "en",
       "tier": "core",
+      "definition": "a group chosen to do a job",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "mitt",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ee",
+          "meaning": "one to whom"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -69,6 +111,23 @@
       "word": "commission",
       "lang": "en",
       "tier": "core",
+      "definition": "a task given to someone; a fee; a group with a duty",
+      "source": "Latin commissio",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -77,6 +136,19 @@
       "word": "permit",
       "lang": "en",
       "tier": "core",
+      "definition": "to allow",
+      "source": "Latin permittere, “to let through”",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -85,6 +157,22 @@
       "word": "permission",
       "lang": "en",
       "tier": "core",
+      "definition": "being allowed to do something",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -93,6 +181,19 @@
       "word": "submit",
       "lang": "en",
       "tier": "core",
+      "definition": "to hand in; to give in",
+      "source": "Latin submittere, “to send under”",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -101,6 +202,22 @@
       "word": "submission",
       "lang": "en",
       "tier": "core",
+      "definition": "giving in; something handed in",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -109,6 +226,19 @@
       "word": "transmit",
       "lang": "en",
       "tier": "core",
+      "definition": "to send across; to pass on",
+      "source": "Latin transmittere",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -117,6 +247,22 @@
       "word": "transmission",
       "lang": "en",
       "tier": "core",
+      "definition": "sending or passing something on",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -125,6 +271,19 @@
       "word": "remit",
       "lang": "en",
       "tier": "core",
+      "definition": "to send (money); to cancel (a debt)",
+      "source": "Latin remittere, “to send back”",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -133,6 +292,22 @@
       "word": "remittance",
       "lang": "en",
       "tier": "core",
+      "definition": "money sent as payment",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "mitt",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ance",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -141,6 +316,19 @@
       "word": "emit",
       "lang": "en",
       "tier": "core",
+      "definition": "to give off",
+      "source": "Latin emittere, “to send out”",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -149,6 +337,22 @@
       "word": "emission",
       "lang": "en",
       "tier": "core",
+      "definition": "something given off",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -157,6 +361,19 @@
       "word": "omit",
       "lang": "en",
       "tier": "core",
+      "definition": "to leave out",
+      "source": "Latin omittere, “to let go”",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -165,6 +382,22 @@
       "word": "omission",
       "lang": "en",
       "tier": "core",
+      "definition": "something left out",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -173,6 +406,23 @@
       "word": "intermittent",
       "lang": "en",
       "tier": "core",
+      "definition": "stopping and starting",
+      "source": "Latin intermittere, “to leave a gap”",
+      "morphemes": [
+        {
+          "part": "inter-",
+          "meaning": "between"
+        },
+        {
+          "part": "mitt",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -181,6 +431,22 @@
       "word": "intermission",
       "lang": "en",
       "tier": "core",
+      "definition": "a break in a play or concert",
+      "morphemes": [
+        {
+          "part": "inter-",
+          "meaning": "between"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -189,6 +455,19 @@
       "word": "promise",
       "lang": "en",
       "tier": "core",
+      "definition": "to say you will surely do something",
+      "source": "Latin promittere, “to send forth”",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "mise",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -197,6 +476,23 @@
       "word": "compromise",
       "lang": "en",
       "tier": "core",
+      "definition": "an agreement where each side gives up something",
+      "source": "Latin compromittere, “to promise together”",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "mise",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -205,6 +501,19 @@
       "word": "dismiss",
       "lang": "en",
       "tier": "core",
+      "definition": "to send away; to remove from a job",
+      "source": "Latin dimittere, “to send away”",
+      "morphemes": [
+        {
+          "part": "dis-",
+          "meaning": "away"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -213,6 +522,19 @@
       "word": "mission",
       "lang": "en",
       "tier": "core",
+      "definition": "an important task someone is sent to do",
+      "source": "Latin missio, “a sending”",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -221,6 +543,22 @@
       "word": "missionary",
       "lang": "en",
       "tier": "core",
+      "definition": "a person sent to spread a religion",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        },
+        {
+          "part": "-ary",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -229,6 +567,19 @@
       "word": "missile",
       "lang": "en",
       "tier": "core",
+      "definition": "a weapon that is thrown or fired",
+      "source": "Latin missilis, “that may be thrown”",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ile",
+          "meaning": "able to be"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -237,6 +588,19 @@
       "word": "missive",
       "lang": "en",
       "tier": "core",
+      "definition": "a letter, especially a long or official one",
+      "source": "Latin missivus",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ive",
+          "meaning": "tending to"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -245,6 +609,19 @@
       "word": "message",
       "lang": "en",
       "tier": "core",
+      "definition": "words sent from one person to another",
+      "source": "Old French message, from Latin missus, “sent”",
+      "morphemes": [
+        {
+          "part": "mess",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-age",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -253,6 +630,18 @@
       "word": "messenger",
       "lang": "en",
       "tier": "core",
+      "definition": "a person who carries a message",
+      "morphemes": [
+        {
+          "part": "mess",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-enger",
+          "meaning": "a person who"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -261,6 +650,19 @@
       "word": "premise",
       "lang": "en",
       "tier": "core",
+      "definition": "a statement an argument is built on",
+      "source": "Latin praemissa, “sent ahead”",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "mise",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -269,6 +671,19 @@
       "word": "surmise",
       "lang": "en",
       "tier": "core",
+      "definition": "to guess from what you know",
+      "source": "Old French surmettre, “to put upon, accuse”",
+      "morphemes": [
+        {
+          "part": "sur-",
+          "meaning": "upon"
+        },
+        {
+          "part": "mise",
+          "meaning": "send, put",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -277,6 +692,19 @@
       "word": "demise",
       "lang": "en",
       "tier": "core",
+      "definition": "death; the end of something",
+      "source": "Old French demettre, “to send away”",
+      "morphemes": [
+        {
+          "part": "de-",
+          "meaning": "away"
+        },
+        {
+          "part": "mise",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -285,6 +713,23 @@
       "word": "emissary",
       "lang": "en",
       "tier": "core",
+      "definition": "a person sent on a special mission",
+      "source": "Latin emissarius",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ary",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -293,6 +738,19 @@
       "word": "remiss",
       "lang": "en",
       "tier": "core",
+      "definition": "careless about a duty",
+      "source": "Latin remissus, “slackened”",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -301,6 +759,19 @@
       "word": "manumit",
       "lang": "en",
       "tier": "core",
+      "definition": "to free from slavery",
+      "source": "Latin manumittere, “to let go from the hand”",
+      "morphemes": [
+        {
+          "part": "manu",
+          "meaning": "hand"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -310,6 +781,15 @@
       "lang": "en",
       "tier": "bonus",
       "gloss": "a meal",
+      "definition": "a meal, or the place soldiers eat it",
+      "source": "Old French mes, “a dish sent to the table”",
+      "morphemes": [
+        {
+          "part": "mess",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin missus, “a course sent to the table” (from mittere) → English",
       "variants": [],
       "reviewed": false
@@ -318,6 +798,15 @@
       "word": "Mass",
       "lang": "en",
       "tier": "bonus",
+      "definition": "the main church service of Catholics",
+      "source": "Late Latin missa, from the closing words “ite, missa est”",
+      "morphemes": [
+        {
+          "part": "Mass",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → English",
       "variants": [],
       "reviewed": false
@@ -326,6 +815,19 @@
       "word": "meter",
       "lang": "es",
       "tier": "core",
+      "definition": "to put in",
+      "source": "Latin mittere",
+      "morphemes": [
+        {
+          "part": "met",
+          "meaning": "send, put",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -334,6 +836,23 @@
       "word": "prometer",
       "lang": "es",
       "tier": "core",
+      "definition": "to promise",
+      "source": "Latin promittere",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -342,6 +861,19 @@
       "word": "promesa",
       "lang": "es",
       "tier": "core",
+      "definition": "a promise",
+      "source": "Latin promissa",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "mesa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -350,6 +882,23 @@
       "word": "cometer",
       "lang": "es",
       "tier": "core",
+      "definition": "to commit (a crime or mistake)",
+      "source": "Latin committere",
+      "morphemes": [
+        {
+          "part": "co-",
+          "meaning": "together"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -358,6 +907,23 @@
       "word": "someter",
       "lang": "es",
       "tier": "core",
+      "definition": "to subdue; to submit",
+      "source": "Latin submittere",
+      "morphemes": [
+        {
+          "part": "so-",
+          "meaning": "under"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -366,6 +932,22 @@
       "word": "sumisión",
       "lang": "es",
       "tier": "core",
+      "definition": "giving in; something handed in",
+      "morphemes": [
+        {
+          "part": "su-",
+          "meaning": "under"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -374,6 +956,23 @@
       "word": "permitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to allow",
+      "source": "Latin permittere",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -382,6 +981,23 @@
       "word": "permiso",
       "lang": "es",
       "tier": "core",
+      "definition": "permission; a permit",
+      "source": "Latin permissum",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "mis",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -390,6 +1006,23 @@
       "word": "admitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to admit",
+      "source": "Latin admittere",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -398,6 +1031,22 @@
       "word": "admisión",
       "lang": "es",
       "tier": "core",
+      "definition": "letting in; acceptance",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -406,6 +1055,23 @@
       "word": "emitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to give off; to broadcast",
+      "source": "Latin emittere",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -414,6 +1080,22 @@
       "word": "emisión",
       "lang": "es",
       "tier": "core",
+      "definition": "something given off",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -422,6 +1104,23 @@
       "word": "omitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to leave out",
+      "source": "Latin omittere",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -430,6 +1129,22 @@
       "word": "omisión",
       "lang": "es",
       "tier": "core",
+      "definition": "something left out",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "mis",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -438,6 +1153,23 @@
       "word": "transmitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to send across; to pass on",
+      "source": "Latin transmittere",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -446,6 +1178,22 @@
       "word": "transmisión",
       "lang": "es",
       "tier": "core",
+      "definition": "sending or passing something on",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -454,6 +1202,23 @@
       "word": "remitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to send; to refer",
+      "source": "Latin remittere",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -462,6 +1227,19 @@
       "word": "remesa",
       "lang": "es",
       "tier": "core",
+      "definition": "money or goods sent",
+      "source": "Latin remissa",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "mesa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -470,6 +1248,19 @@
       "word": "misión",
       "lang": "es",
       "tier": "core",
+      "definition": "an important task someone is sent to do",
+      "source": "Latin missio",
+      "morphemes": [
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -478,6 +1269,19 @@
       "word": "misil",
       "lang": "es",
       "tier": "core",
+      "definition": "a weapon that is thrown or fired",
+      "source": "Latin missilis",
+      "morphemes": [
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to be"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -486,6 +1290,15 @@
       "word": "misa",
       "lang": "es",
       "tier": "core",
+      "definition": "the main church service of Catholics",
+      "source": "Late Latin missa",
+      "morphemes": [
+        {
+          "part": "misa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -494,6 +1307,19 @@
       "word": "mensaje",
       "lang": "es",
       "tier": "core",
+      "definition": "words sent from one person to another",
+      "source": "Old French message",
+      "morphemes": [
+        {
+          "part": "mens",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-aje",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -502,6 +1328,22 @@
       "word": "mensajero",
       "lang": "es",
       "tier": "core",
+      "definition": "a person who carries a message",
+      "morphemes": [
+        {
+          "part": "mens",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-aj",
+          "meaning": "the result of"
+        },
+        {
+          "part": "-ero",
+          "meaning": "a person who"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -510,6 +1352,27 @@
       "word": "compromiso",
       "lang": "es",
       "tier": "core",
+      "definition": "a commitment; an engagement",
+      "source": "Latin compromissum",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -518,6 +1381,22 @@
       "word": "comisión",
       "lang": "es",
       "tier": "core",
+      "definition": "a task given to someone; a fee; a group with a duty",
+      "morphemes": [
+        {
+          "part": "co-",
+          "meaning": "together"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -526,6 +1405,19 @@
       "word": "premisa",
       "lang": "es",
       "tier": "core",
+      "definition": "a statement an argument is built on",
+      "source": "Latin praemissa",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "misa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -534,6 +1426,22 @@
       "word": "intermitente",
       "lang": "es",
       "tier": "core",
+      "definition": "stopping and starting",
+      "morphemes": [
+        {
+          "part": "inter-",
+          "meaning": "between"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -542,6 +1450,22 @@
       "word": "emisario",
       "lang": "es",
       "tier": "core",
+      "definition": "a person sent on a special mission",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ario",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -550,6 +1474,23 @@
       "word": "dimitir",
       "lang": "es",
       "tier": "core",
+      "definition": "to resign",
+      "source": "Latin dimittere, “to send away”",
+      "morphemes": [
+        {
+          "part": "di-",
+          "meaning": "away"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -558,6 +1499,22 @@
       "word": "dimisión",
       "lang": "es",
       "tier": "core",
+      "definition": "a resignation",
+      "morphemes": [
+        {
+          "part": "di-",
+          "meaning": "away"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Spanish",
       "variants": [],
       "reviewed": false
@@ -566,6 +1523,19 @@
       "word": "meter",
       "lang": "pt",
       "tier": "core",
+      "definition": "to put in",
+      "source": "Latin mittere",
+      "morphemes": [
+        {
+          "part": "met",
+          "meaning": "send, put",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -574,6 +1544,23 @@
       "word": "prometer",
       "lang": "pt",
       "tier": "core",
+      "definition": "to promise",
+      "source": "Latin promittere",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -582,6 +1569,19 @@
       "word": "promessa",
       "lang": "pt",
       "tier": "core",
+      "definition": "a promise",
+      "source": "Latin promissa",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "messa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -590,6 +1590,23 @@
       "word": "cometer",
       "lang": "pt",
       "tier": "core",
+      "definition": "to commit (a crime or mistake)",
+      "source": "Latin committere",
+      "morphemes": [
+        {
+          "part": "co-",
+          "meaning": "together"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -598,6 +1615,23 @@
       "word": "submeter",
       "lang": "pt",
       "tier": "core",
+      "definition": "to subdue; to submit",
+      "source": "Latin submittere",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -606,6 +1640,22 @@
       "word": "submissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "giving in; something handed in",
+      "morphemes": [
+        {
+          "part": "sub-",
+          "meaning": "under"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -614,6 +1664,23 @@
       "word": "permitir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to allow",
+      "source": "Latin permittere",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -622,6 +1689,22 @@
       "word": "permissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "being allowed to do something",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -630,6 +1713,23 @@
       "word": "admitir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to admit",
+      "source": "Latin admittere",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -638,6 +1738,22 @@
       "word": "admissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "letting in; acceptance",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -646,6 +1762,23 @@
       "word": "emitir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to give off; to broadcast",
+      "source": "Latin emittere",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -654,6 +1787,22 @@
       "word": "emissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "something given off",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -662,6 +1811,23 @@
       "word": "omitir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to leave out",
+      "source": "Latin omittere",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -670,6 +1836,22 @@
       "word": "omissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "something left out",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -678,6 +1860,23 @@
       "word": "transmitir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to send across; to pass on",
+      "source": "Latin transmittere",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -686,6 +1885,22 @@
       "word": "transmissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "sending or passing something on",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -694,6 +1909,23 @@
       "word": "remeter",
       "lang": "pt",
       "tier": "core",
+      "definition": "to send; to refer",
+      "source": "Latin remittere",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "met",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-er",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -702,6 +1934,19 @@
       "word": "remessa",
       "lang": "pt",
       "tier": "core",
+      "definition": "money or goods sent",
+      "source": "Latin remissa",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "messa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -710,6 +1955,19 @@
       "word": "missão",
       "lang": "pt",
       "tier": "core",
+      "definition": "an important task someone is sent to do",
+      "source": "Latin missio",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -718,6 +1976,19 @@
       "word": "míssil",
       "lang": "pt",
       "tier": "core",
+      "definition": "a weapon that is thrown or fired",
+      "source": "Latin missilis",
+      "morphemes": [
+        {
+          "part": "míss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-il",
+          "meaning": "able to be"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -726,6 +1997,15 @@
       "word": "missa",
       "lang": "pt",
       "tier": "core",
+      "definition": "the main church service of Catholics",
+      "source": "Late Latin missa",
+      "morphemes": [
+        {
+          "part": "missa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -734,6 +2014,19 @@
       "word": "mensagem",
       "lang": "pt",
       "tier": "core",
+      "definition": "words sent from one person to another",
+      "source": "Old French message",
+      "morphemes": [
+        {
+          "part": "mens",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-agem",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -742,6 +2035,22 @@
       "word": "mensageiro",
       "lang": "pt",
       "tier": "core",
+      "definition": "a person who carries a message",
+      "morphemes": [
+        {
+          "part": "mens",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ag",
+          "meaning": "the result of"
+        },
+        {
+          "part": "-eiro",
+          "meaning": "a person who"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -750,6 +2059,27 @@
       "word": "compromisso",
       "lang": "pt",
       "tier": "core",
+      "definition": "a commitment; an engagement",
+      "source": "Latin compromissum",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -758,6 +2088,22 @@
       "word": "comissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "a task given to someone; a fee; a group with a duty",
+      "morphemes": [
+        {
+          "part": "co-",
+          "meaning": "together"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -766,6 +2112,19 @@
       "word": "premissa",
       "lang": "pt",
       "tier": "core",
+      "definition": "a statement an argument is built on",
+      "source": "Latin praemissa",
+      "morphemes": [
+        {
+          "part": "pre-",
+          "meaning": "before"
+        },
+        {
+          "part": "missa",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -774,6 +2133,22 @@
       "word": "intermitente",
       "lang": "pt",
       "tier": "core",
+      "definition": "stopping and starting",
+      "morphemes": [
+        {
+          "part": "inter-",
+          "meaning": "between"
+        },
+        {
+          "part": "mit",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ente",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -782,6 +2157,22 @@
       "word": "emissário",
       "lang": "pt",
       "tier": "core",
+      "definition": "a person sent on a special mission",
+      "morphemes": [
+        {
+          "part": "e-",
+          "meaning": "out"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ário",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -790,6 +2181,23 @@
       "word": "demitir",
       "lang": "pt",
       "tier": "core",
+      "definition": "to dismiss; to resign",
+      "source": "Latin dimittere, “to send away”",
+      "morphemes": [
+        {
+          "part": "de-",
+          "meaning": "away"
+        },
+        {
+          "part": "mit",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ir",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -798,6 +2206,22 @@
       "word": "demissão",
       "lang": "pt",
       "tier": "core",
+      "definition": "a dismissal; a resignation",
+      "morphemes": [
+        {
+          "part": "de-",
+          "meaning": "away"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ão",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → Portuguese",
       "variants": [],
       "reviewed": false
@@ -806,6 +2230,19 @@
       "word": "mettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to put",
+      "source": "Latin mittere",
+      "morphemes": [
+        {
+          "part": "mett",
+          "meaning": "send, put",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -814,6 +2251,23 @@
       "word": "promettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to promise",
+      "source": "Latin promittere",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "mett",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -822,6 +2276,19 @@
       "word": "promesse",
       "lang": "fr",
       "tier": "core",
+      "definition": "a promise",
+      "source": "Latin promissa",
+      "morphemes": [
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "messe",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -830,6 +2297,23 @@
       "word": "commettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to commit (a crime or mistake)",
+      "source": "Latin committere",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "mett",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -838,6 +2322,23 @@
       "word": "soumettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to subdue; to submit",
+      "source": "Latin submittere",
+      "morphemes": [
+        {
+          "part": "sou-",
+          "meaning": "under"
+        },
+        {
+          "part": "mett",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -846,6 +2347,22 @@
       "word": "soumission",
       "lang": "fr",
       "tier": "core",
+      "definition": "giving in; something handed in",
+      "morphemes": [
+        {
+          "part": "sou-",
+          "meaning": "under"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -854,6 +2371,23 @@
       "word": "permettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to allow",
+      "source": "Latin permittere",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "mett",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -862,6 +2396,22 @@
       "word": "permission",
       "lang": "fr",
       "tier": "core",
+      "definition": "being allowed to do something",
+      "morphemes": [
+        {
+          "part": "per-",
+          "meaning": "through"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -870,6 +2420,23 @@
       "word": "admettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to admit",
+      "source": "Latin admittere",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "mett",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -878,6 +2445,22 @@
       "word": "admission",
       "lang": "fr",
       "tier": "core",
+      "definition": "letting in; acceptance",
+      "morphemes": [
+        {
+          "part": "ad-",
+          "meaning": "to"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -886,6 +2469,23 @@
       "word": "émettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to give off; to broadcast",
+      "source": "Latin emittere",
+      "morphemes": [
+        {
+          "part": "é-",
+          "meaning": "out"
+        },
+        {
+          "part": "mett",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -894,6 +2494,22 @@
       "word": "émission",
       "lang": "fr",
       "tier": "core",
+      "definition": "an emission; a broadcast programme",
+      "morphemes": [
+        {
+          "part": "é-",
+          "meaning": "out"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -902,6 +2518,23 @@
       "word": "omettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to leave out",
+      "source": "Latin omittere",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "mett",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -910,6 +2543,22 @@
       "word": "omission",
       "lang": "fr",
       "tier": "core",
+      "definition": "something left out",
+      "morphemes": [
+        {
+          "part": "o-",
+          "meaning": "away"
+        },
+        {
+          "part": "miss",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -918,6 +2567,23 @@
       "word": "transmettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to send across; to pass on",
+      "source": "Latin transmittere",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "mett",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -926,6 +2592,22 @@
       "word": "transmission",
       "lang": "fr",
       "tier": "core",
+      "definition": "sending or passing something on",
+      "morphemes": [
+        {
+          "part": "trans-",
+          "meaning": "across"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -934,6 +2616,23 @@
       "word": "remettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to put back; to hand over; to postpone",
+      "source": "Latin remittere",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "mett",
+          "meaning": "send, put",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -942,6 +2641,18 @@
       "word": "remise",
       "lang": "fr",
       "tier": "core",
+      "definition": "a handing over; a discount; a shed",
+      "morphemes": [
+        {
+          "part": "re-",
+          "meaning": "back"
+        },
+        {
+          "part": "mise",
+          "meaning": "send, put",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -950,6 +2661,19 @@
       "word": "mission",
       "lang": "fr",
       "tier": "core",
+      "definition": "an important task someone is sent to do",
+      "source": "Latin missio",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -958,6 +2682,19 @@
       "word": "missile",
       "lang": "fr",
       "tier": "core",
+      "definition": "a weapon that is thrown or fired",
+      "source": "Latin missilis",
+      "morphemes": [
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ile",
+          "meaning": "able to be"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -966,6 +2703,15 @@
       "word": "messe",
       "lang": "fr",
       "tier": "core",
+      "definition": "the main church service of Catholics",
+      "source": "Late Latin missa",
+      "morphemes": [
+        {
+          "part": "messe",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -974,6 +2720,19 @@
       "word": "message",
       "lang": "fr",
       "tier": "core",
+      "definition": "words sent from one person to another",
+      "source": "Latin missus, “sent”",
+      "morphemes": [
+        {
+          "part": "mess",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-age",
+          "meaning": "the result of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -982,6 +2741,22 @@
       "word": "messager",
       "lang": "fr",
       "tier": "core",
+      "definition": "a person who carries a message",
+      "morphemes": [
+        {
+          "part": "mess",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ag",
+          "meaning": "the result of"
+        },
+        {
+          "part": "-er",
+          "meaning": "a person who"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -990,6 +2765,23 @@
       "word": "compromis",
       "lang": "fr",
       "tier": "core",
+      "definition": "a compromise",
+      "source": "Latin compromissum",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "pro-",
+          "meaning": "forward"
+        },
+        {
+          "part": "mis",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -998,6 +2790,22 @@
       "word": "commission",
       "lang": "fr",
       "tier": "core",
+      "definition": "a task given to someone; a fee; a group with a duty",
+      "morphemes": [
+        {
+          "part": "com-",
+          "meaning": "together"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1006,6 +2814,19 @@
       "word": "prémisse",
       "lang": "fr",
       "tier": "core",
+      "definition": "a statement an argument is built on",
+      "source": "Latin praemissa",
+      "morphemes": [
+        {
+          "part": "pré-",
+          "meaning": "before"
+        },
+        {
+          "part": "misse",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1014,6 +2835,22 @@
       "word": "intermittent",
       "lang": "fr",
       "tier": "core",
+      "definition": "stopping and starting",
+      "morphemes": [
+        {
+          "part": "inter-",
+          "meaning": "between"
+        },
+        {
+          "part": "mitt",
+          "meaning": "send, let go",
+          "root": true
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1022,6 +2859,22 @@
       "word": "émissaire",
       "lang": "fr",
       "tier": "core",
+      "definition": "a person sent on a special mission",
+      "morphemes": [
+        {
+          "part": "é-",
+          "meaning": "out"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-aire",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1030,6 +2883,23 @@
       "word": "démettre",
       "lang": "fr",
       "tier": "core",
+      "definition": "to dislocate; to remove from a post",
+      "source": "Old French, “to send away”",
+      "morphemes": [
+        {
+          "part": "dé-",
+          "meaning": "away"
+        },
+        {
+          "part": "mett",
+          "meaning": "send, put",
+          "root": true
+        },
+        {
+          "part": "-re",
+          "meaning": "verb ending"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1038,6 +2908,22 @@
       "word": "démission",
       "lang": "fr",
       "tier": "core",
+      "definition": "a resignation",
+      "morphemes": [
+        {
+          "part": "dé-",
+          "meaning": "away"
+        },
+        {
+          "part": "miss",
+          "meaning": "send",
+          "root": true
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1046,6 +2932,15 @@
       "word": "mets",
       "lang": "fr",
       "tier": "core",
+      "definition": "a dish of food",
+      "source": "Latin missus, “a course sent to the table”",
+      "morphemes": [
+        {
+          "part": "mets",
+          "meaning": "send",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false
@@ -1054,6 +2949,14 @@
       "word": "mise",
       "lang": "fr",
       "tier": "core",
+      "definition": "a putting; a stake or bet",
+      "morphemes": [
+        {
+          "part": "mise",
+          "meaning": "send, put",
+          "root": true
+        }
+      ],
       "path": "Latin mittere → French",
       "variants": [],
       "reviewed": false

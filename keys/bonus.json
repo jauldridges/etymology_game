@@ -46,6 +46,15 @@
       "word": "bonus",
       "lang": "en",
       "tier": "core",
+      "definition": "something extra and welcome, especially extra pay",
+      "source": "Latin bonus, “good”",
+      "morphemes": [
+        {
+          "part": "bonus",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -54,6 +63,19 @@
       "word": "bonanza",
       "lang": "en",
       "tier": "core",
+      "definition": "a sudden source of great wealth or luck",
+      "source": "Spanish bonanza, “calm sea, prosperity”",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-anza",
+          "meaning": "a state of"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -62,6 +84,19 @@
       "word": "bounty",
       "lang": "en",
       "tier": "core",
+      "definition": "generous giving; a reward",
+      "source": "Old French bonté, from Latin bonitas, “goodness”",
+      "morphemes": [
+        {
+          "part": "boun",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ty",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -70,6 +105,18 @@
       "word": "bountiful",
       "lang": "en",
       "tier": "core",
+      "definition": "plentiful; generous",
+      "morphemes": [
+        {
+          "part": "bounti",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ful",
+          "meaning": "full of"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -78,6 +125,23 @@
       "word": "debonair",
       "lang": "en",
       "tier": "core",
+      "definition": "charming, confident and stylish",
+      "source": "Old French de bon aire, “of good stock”",
+      "morphemes": [
+        {
+          "part": "de",
+          "meaning": "of"
+        },
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "air",
+          "meaning": "stock, nature"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -86,6 +150,23 @@
       "word": "bonhomie",
       "lang": "en",
       "tier": "core",
+      "definition": "cheerful friendliness",
+      "source": "French bonhomme, “good fellow”",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "hom",
+          "meaning": "man"
+        },
+        {
+          "part": "-ie",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -94,6 +175,20 @@
       "word": "bonbon",
       "lang": "en",
       "tier": "core",
+      "definition": "a small sweet",
+      "source": "French bon, said twice",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -102,6 +197,19 @@
       "word": "bona fide",
       "lang": "en",
       "tier": "core",
+      "definition": "genuine; in good faith",
+      "source": "Latin bona fide, “in good faith”",
+      "morphemes": [
+        {
+          "part": "bona",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "fide",
+          "meaning": "faith"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -110,6 +218,19 @@
       "word": "bon voyage",
       "lang": "en",
       "tier": "core",
+      "definition": "said to wish someone a good journey",
+      "source": "French",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "voyage",
+          "meaning": "journey"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -118,6 +239,19 @@
       "word": "bon appétit",
       "lang": "en",
       "tier": "core",
+      "definition": "said to wish someone a good meal",
+      "source": "French",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "appétit",
+          "meaning": "appetite"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -126,6 +260,19 @@
       "word": "bon mot",
       "lang": "en",
       "tier": "core",
+      "definition": "a witty remark",
+      "source": "French, “good word”",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "mot",
+          "meaning": "word"
+        }
+      ],
       "path": "Latin bonus → English",
       "variants": [],
       "reviewed": false
@@ -134,6 +281,19 @@
       "word": "benefit",
       "lang": "en",
       "tier": "bene",
+      "definition": "an advantage or good effect",
+      "source": "Latin benefactum, “a good deed”",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fit",
+          "meaning": "done"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -142,6 +302,22 @@
       "word": "beneficial",
       "lang": "en",
       "tier": "bene",
+      "definition": "having a good effect",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-ial",
+          "meaning": "relating to"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -150,6 +326,22 @@
       "word": "beneficiary",
       "lang": "en",
       "tier": "bene",
+      "definition": "a person who receives money or an advantage",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-iary",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -158,6 +350,23 @@
       "word": "benefactor",
       "lang": "en",
       "tier": "bene",
+      "definition": "a person who gives money or help",
+      "source": "Latin benefactor",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fact",
+          "meaning": "do"
+        },
+        {
+          "part": "-or",
+          "meaning": "a person who"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -166,6 +375,19 @@
       "word": "benefice",
       "lang": "en",
       "tier": "bene",
+      "definition": "a church post with an income",
+      "source": "Latin beneficium, “a favour”",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fice",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -174,6 +396,22 @@
       "word": "beneficent",
       "lang": "en",
       "tier": "bene",
+      "definition": "doing good; generous",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -182,6 +420,23 @@
       "word": "benevolent",
       "lang": "en",
       "tier": "bene",
+      "definition": "kind and well-meaning",
+      "source": "Latin benevolens, “wishing well”",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "vol",
+          "meaning": "wish"
+        },
+        {
+          "part": "-ent",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -190,6 +445,22 @@
       "word": "benevolence",
       "lang": "en",
       "tier": "bene",
+      "definition": "kindness and goodwill",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "vol",
+          "meaning": "wish"
+        },
+        {
+          "part": "-ence",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -198,6 +469,23 @@
       "word": "benediction",
       "lang": "en",
       "tier": "bene",
+      "definition": "a blessing",
+      "source": "Latin benedictio",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "dict",
+          "meaning": "say"
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -206,6 +494,19 @@
       "word": "benedict",
       "lang": "en",
       "tier": "bene",
+      "definition": "a newly married man, especially one long a bachelor",
+      "source": "Latin benedictus, “blessed”",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "dict",
+          "meaning": "spoken"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -214,6 +515,19 @@
       "word": "benign",
       "lang": "en",
       "tier": "bene",
+      "definition": "gentle and kind; not harmful",
+      "source": "Latin benignus, “well-born, kind”",
+      "morphemes": [
+        {
+          "part": "beni",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "gn",
+          "meaning": "born"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -222,6 +536,19 @@
       "word": "nota bene",
       "lang": "en",
       "tier": "bene",
+      "definition": "“note well”: pay attention to this",
+      "source": "Latin",
+      "morphemes": [
+        {
+          "part": "nota",
+          "meaning": "note"
+        },
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → English",
       "variants": [],
       "reviewed": false
@@ -230,6 +557,19 @@
       "word": "bueno",
       "lang": "es",
       "tier": "core",
+      "definition": "good",
+      "source": "Latin bonus",
+      "morphemes": [
+        {
+          "part": "buen",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "masculine ending"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -238,6 +578,14 @@
       "word": "buen",
       "lang": "es",
       "tier": "core",
+      "definition": "good (the short form used before a noun)",
+      "morphemes": [
+        {
+          "part": "buen",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -246,6 +594,19 @@
       "word": "bondad",
       "lang": "es",
       "tier": "core",
+      "definition": "goodness, kindness",
+      "source": "Latin bonitas",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-dad",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -254,6 +615,22 @@
       "word": "bondadoso",
       "lang": "es",
       "tier": "core",
+      "definition": "kind, good-natured",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-dad",
+          "meaning": "the quality of"
+        },
+        {
+          "part": "-oso",
+          "meaning": "full of"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -262,6 +639,18 @@
       "word": "bonito",
       "lang": "es",
       "tier": "core",
+      "definition": "pretty, nice",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ito",
+          "meaning": "little"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -270,6 +659,18 @@
       "word": "bonanza",
       "lang": "es",
       "tier": "core",
+      "definition": "calm weather at sea; prosperity",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-anza",
+          "meaning": "a state of"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -278,6 +679,19 @@
       "word": "bono",
       "lang": "es",
       "tier": "core",
+      "definition": "a voucher; a bond",
+      "source": "Latin bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-o",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -286,6 +700,18 @@
       "word": "bonificar",
       "lang": "es",
       "tier": "core",
+      "definition": "to give a discount or bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ificar",
+          "meaning": "to make"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -294,6 +720,22 @@
       "word": "bonificación",
       "lang": "es",
       "tier": "core",
+      "definition": "a discount or bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ific",
+          "meaning": "make"
+        },
+        {
+          "part": "-ación",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -302,6 +744,20 @@
       "word": "bombón",
       "lang": "es",
       "tier": "core",
+      "definition": "a chocolate or sweet",
+      "source": "French bonbon",
+      "morphemes": [
+        {
+          "part": "bom",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "bón",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → Spanish",
       "variants": [],
       "reviewed": false
@@ -310,6 +766,15 @@
       "word": "bien",
       "lang": "es",
       "tier": "bene",
+      "definition": "well; a good thing",
+      "source": "Latin bene, “well”",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -318,6 +783,18 @@
       "word": "bienestar",
       "lang": "es",
       "tier": "bene",
+      "definition": "well-being",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "estar",
+          "meaning": "to be"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -326,6 +803,18 @@
       "word": "bienvenido",
       "lang": "es",
       "tier": "bene",
+      "definition": "welcome",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "venido",
+          "meaning": "come"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -334,6 +823,18 @@
       "word": "bienhechor",
       "lang": "es",
       "tier": "bene",
+      "definition": "a person who gives help or money",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "hechor",
+          "meaning": "doer"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -342,6 +843,23 @@
       "word": "beneficio",
       "lang": "es",
       "tier": "bene",
+      "definition": "a benefit; a profit",
+      "source": "Latin beneficium",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -350,6 +868,22 @@
       "word": "beneficiar",
       "lang": "es",
       "tier": "bene",
+      "definition": "to benefit",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-iar",
+          "meaning": "makes a verb"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -358,6 +892,22 @@
       "word": "beneficiario",
       "lang": "es",
       "tier": "bene",
+      "definition": "a person who receives money or an advantage",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-iario",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -366,6 +916,19 @@
       "word": "benéfico",
       "lang": "es",
       "tier": "bene",
+      "definition": "charitable; doing good",
+      "source": "Latin beneficus",
+      "morphemes": [
+        {
+          "part": "bené",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fico",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -374,6 +937,22 @@
       "word": "benevolencia",
       "lang": "es",
       "tier": "bene",
+      "definition": "kindness and goodwill",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "vol",
+          "meaning": "wish"
+        },
+        {
+          "part": "-encia",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -382,6 +961,19 @@
       "word": "bendecir",
       "lang": "es",
       "tier": "bene",
+      "definition": "to bless",
+      "source": "Latin benedicere, “to speak well of”",
+      "morphemes": [
+        {
+          "part": "ben",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "decir",
+          "meaning": "to say"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -390,6 +982,23 @@
       "word": "bendición",
       "lang": "es",
       "tier": "bene",
+      "definition": "a blessing",
+      "source": "Latin benedictio",
+      "morphemes": [
+        {
+          "part": "ben",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "dic",
+          "meaning": "say"
+        },
+        {
+          "part": "-ión",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -398,6 +1007,23 @@
       "word": "benigno",
       "lang": "es",
       "tier": "bene",
+      "definition": "gentle and kind; not harmful",
+      "source": "Latin benignus",
+      "morphemes": [
+        {
+          "part": "beni",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "gn",
+          "meaning": "born"
+        },
+        {
+          "part": "-o",
+          "meaning": "masculine ending"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Spanish",
       "variants": [],
       "reviewed": false
@@ -406,6 +1032,15 @@
       "word": "bom",
       "lang": "pt",
       "tier": "core",
+      "definition": "good",
+      "source": "Latin bonus",
+      "morphemes": [
+        {
+          "part": "bom",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -414,6 +1049,19 @@
       "word": "boa",
       "lang": "pt",
       "tier": "core",
+      "definition": "good (the feminine form)",
+      "source": "Latin bona",
+      "morphemes": [
+        {
+          "part": "bo",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-a",
+          "meaning": "feminine ending"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -422,6 +1070,19 @@
       "word": "bondade",
       "lang": "pt",
       "tier": "core",
+      "definition": "goodness, kindness",
+      "source": "Latin bonitas",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-dade",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -430,6 +1091,18 @@
       "word": "bonito",
       "lang": "pt",
       "tier": "core",
+      "definition": "pretty, nice",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ito",
+          "meaning": "little"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -438,6 +1111,18 @@
       "word": "bonança",
       "lang": "pt",
       "tier": "core",
+      "definition": "calm weather at sea; prosperity",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ança",
+          "meaning": "a state of"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -446,6 +1131,15 @@
       "word": "bónus",
       "lang": "pt",
       "tier": "core",
+      "definition": "a bonus",
+      "source": "Latin bonus",
+      "morphemes": [
+        {
+          "part": "bónus",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [
         "bônus"
@@ -456,6 +1150,18 @@
       "word": "bonificar",
       "lang": "pt",
       "tier": "core",
+      "definition": "to give a discount or bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ificar",
+          "meaning": "to make"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -464,6 +1170,22 @@
       "word": "bonificação",
       "lang": "pt",
       "tier": "core",
+      "definition": "a discount or bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ific",
+          "meaning": "make"
+        },
+        {
+          "part": "-ação",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -472,6 +1194,20 @@
       "word": "bombom",
       "lang": "pt",
       "tier": "core",
+      "definition": "a chocolate or sweet",
+      "source": "French bonbon",
+      "morphemes": [
+        {
+          "part": "bom",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "bom",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -480,6 +1216,23 @@
       "word": "bonomia",
       "lang": "pt",
       "tier": "core",
+      "definition": "cheerful friendliness",
+      "source": "French bonhomie",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "om",
+          "meaning": "man"
+        },
+        {
+          "part": "-ia",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → Portuguese",
       "variants": [],
       "reviewed": false
@@ -488,6 +1241,15 @@
       "word": "bem",
       "lang": "pt",
       "tier": "bene",
+      "definition": "well; a good thing",
+      "source": "Latin bene, “well”",
+      "morphemes": [
+        {
+          "part": "bem",
+          "meaning": "well",
+          "root": true
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -496,6 +1258,18 @@
       "word": "bem-estar",
       "lang": "pt",
       "tier": "bene",
+      "definition": "well-being",
+      "morphemes": [
+        {
+          "part": "bem",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "estar",
+          "meaning": "to be"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -504,6 +1278,18 @@
       "word": "bem-vindo",
       "lang": "pt",
       "tier": "bene",
+      "definition": "welcome",
+      "morphemes": [
+        {
+          "part": "bem",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "vindo",
+          "meaning": "come"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -512,6 +1298,18 @@
       "word": "benfeitor",
       "lang": "pt",
       "tier": "bene",
+      "definition": "a person who gives help or money",
+      "morphemes": [
+        {
+          "part": "ben",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "feitor",
+          "meaning": "doer"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -520,6 +1318,23 @@
       "word": "benefício",
       "lang": "pt",
       "tier": "bene",
+      "definition": "a benefit; a profit",
+      "source": "Latin beneficium",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fíc",
+          "meaning": "do"
+        },
+        {
+          "part": "-io",
+          "meaning": "makes a noun"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -528,6 +1343,22 @@
       "word": "beneficiar",
       "lang": "pt",
       "tier": "bene",
+      "definition": "to benefit",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-iar",
+          "meaning": "makes a verb"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -536,6 +1367,22 @@
       "word": "beneficiário",
       "lang": "pt",
       "tier": "bene",
+      "definition": "a person who receives money or an advantage",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-iário",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -544,6 +1391,19 @@
       "word": "benéfico",
       "lang": "pt",
       "tier": "bene",
+      "definition": "charitable; doing good",
+      "source": "Latin beneficus",
+      "morphemes": [
+        {
+          "part": "bené",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fico",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -552,6 +1412,22 @@
       "word": "benevolência",
       "lang": "pt",
       "tier": "bene",
+      "definition": "kindness and goodwill",
+      "morphemes": [
+        {
+          "part": "bene",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "vol",
+          "meaning": "wish"
+        },
+        {
+          "part": "-ência",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -560,6 +1436,19 @@
       "word": "bendizer",
       "lang": "pt",
       "tier": "bene",
+      "definition": "to bless; to speak well of",
+      "source": "Latin benedicere",
+      "morphemes": [
+        {
+          "part": "ben",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "dizer",
+          "meaning": "to say"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -568,6 +1457,19 @@
       "word": "bênção",
       "lang": "pt",
       "tier": "bene",
+      "definition": "a blessing",
+      "source": "Latin benedictio, worn down over time",
+      "morphemes": [
+        {
+          "part": "bên",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "ção",
+          "meaning": "what is left of dictio, “a saying”"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -576,6 +1478,23 @@
       "word": "benigno",
       "lang": "pt",
       "tier": "bene",
+      "definition": "gentle and kind; not harmful",
+      "source": "Latin benignus",
+      "morphemes": [
+        {
+          "part": "beni",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "gn",
+          "meaning": "born"
+        },
+        {
+          "part": "-o",
+          "meaning": "masculine ending"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → Portuguese",
       "variants": [],
       "reviewed": false
@@ -584,6 +1503,15 @@
       "word": "bon",
       "lang": "fr",
       "tier": "core",
+      "definition": "good",
+      "source": "Latin bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -592,6 +1520,19 @@
       "word": "bonne",
       "lang": "fr",
       "tier": "core",
+      "definition": "good (the feminine form)",
+      "source": "Latin bona",
+      "morphemes": [
+        {
+          "part": "bonn",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-e",
+          "meaning": "feminine ending"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -600,6 +1541,19 @@
       "word": "bonté",
       "lang": "fr",
       "tier": "core",
+      "definition": "goodness, kindness",
+      "source": "Latin bonitas",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-té",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -608,6 +1562,18 @@
       "word": "bonheur",
       "lang": "fr",
       "tier": "core",
+      "definition": "happiness",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "heur",
+          "meaning": "luck, fortune"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -616,6 +1582,19 @@
       "word": "bonbon",
       "lang": "fr",
       "tier": "core",
+      "definition": "a sweet",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -624,6 +1603,18 @@
       "word": "bonbonnière",
       "lang": "fr",
       "tier": "core",
+      "definition": "a small box or dish for sweets",
+      "morphemes": [
+        {
+          "part": "bonbon",
+          "meaning": "sweet",
+          "root": true
+        },
+        {
+          "part": "-ière",
+          "meaning": "a holder for"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -632,6 +1623,22 @@
       "word": "bonhomie",
       "lang": "fr",
       "tier": "core",
+      "definition": "cheerful friendliness",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "hom",
+          "meaning": "man"
+        },
+        {
+          "part": "-ie",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -640,6 +1647,18 @@
       "word": "bonifier",
       "lang": "fr",
       "tier": "core",
+      "definition": "to improve; to give a bonus",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ifier",
+          "meaning": "to make"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -648,6 +1667,22 @@
       "word": "bonification",
       "lang": "fr",
       "tier": "core",
+      "definition": "an improvement; a bonus or discount",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "-ific",
+          "meaning": "make"
+        },
+        {
+          "part": "-ation",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -656,6 +1691,15 @@
       "word": "bonus",
       "lang": "fr",
       "tier": "core",
+      "definition": "a bonus",
+      "source": "Latin bonus",
+      "morphemes": [
+        {
+          "part": "bonus",
+          "meaning": "good",
+          "root": true
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -664,6 +1708,18 @@
       "word": "bonjour",
       "lang": "fr",
       "tier": "core",
+      "definition": "hello; good day",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "jour",
+          "meaning": "day"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -672,6 +1728,18 @@
       "word": "bonsoir",
       "lang": "fr",
       "tier": "core",
+      "definition": "good evening",
+      "morphemes": [
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "soir",
+          "meaning": "evening"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -680,6 +1748,23 @@
       "word": "débonnaire",
       "lang": "fr",
       "tier": "core",
+      "definition": "easy-going, good-natured",
+      "source": "Old French de bon aire, “of good stock”",
+      "morphemes": [
+        {
+          "part": "dé",
+          "meaning": "of"
+        },
+        {
+          "part": "bonn",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "aire",
+          "meaning": "stock, nature"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -688,6 +1773,23 @@
       "word": "embonpoint",
       "lang": "fr",
       "tier": "core",
+      "definition": "plumpness",
+      "source": "French en bon point, “in good condition”",
+      "morphemes": [
+        {
+          "part": "em-",
+          "meaning": "in"
+        },
+        {
+          "part": "bon",
+          "meaning": "good",
+          "root": true
+        },
+        {
+          "part": "point",
+          "meaning": "condition"
+        }
+      ],
       "path": "Latin bonus → French",
       "variants": [],
       "reviewed": false
@@ -696,6 +1798,15 @@
       "word": "bien",
       "lang": "fr",
       "tier": "bene",
+      "definition": "well; a good thing",
+      "source": "Latin bene, “well”",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -704,6 +1815,18 @@
       "word": "bien-être",
       "lang": "fr",
       "tier": "bene",
+      "definition": "well-being",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "être",
+          "meaning": "to be"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -712,6 +1835,18 @@
       "word": "bienvenue",
       "lang": "fr",
       "tier": "bene",
+      "definition": "welcome",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "venue",
+          "meaning": "come"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -720,6 +1855,22 @@
       "word": "bienfaiteur",
       "lang": "fr",
       "tier": "bene",
+      "definition": "a person who gives help or money",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fait",
+          "meaning": "do"
+        },
+        {
+          "part": "-eur",
+          "meaning": "a person who"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -728,6 +1879,18 @@
       "word": "bienfait",
       "lang": "fr",
       "tier": "bene",
+      "definition": "a kindness; a good effect",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fait",
+          "meaning": "done"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -736,6 +1899,23 @@
       "word": "bienveillance",
       "lang": "fr",
       "tier": "bene",
+      "definition": "kindness, goodwill",
+      "source": "Old French bien vueillant, “wishing well”",
+      "morphemes": [
+        {
+          "part": "bien",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "veill",
+          "meaning": "wish"
+        },
+        {
+          "part": "-ance",
+          "meaning": "the quality of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -744,6 +1924,19 @@
       "word": "bénéfice",
       "lang": "fr",
       "tier": "bene",
+      "definition": "a profit; a benefit",
+      "source": "Latin beneficium",
+      "morphemes": [
+        {
+          "part": "béné",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fice",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -752,6 +1945,22 @@
       "word": "bénéficier",
       "lang": "fr",
       "tier": "bene",
+      "definition": "to benefit from",
+      "morphemes": [
+        {
+          "part": "béné",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-ier",
+          "meaning": "makes a verb"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -760,6 +1969,22 @@
       "word": "bénéficiaire",
       "lang": "fr",
       "tier": "bene",
+      "definition": "a person who receives money or an advantage",
+      "morphemes": [
+        {
+          "part": "béné",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fic",
+          "meaning": "do"
+        },
+        {
+          "part": "-iaire",
+          "meaning": "one who"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -768,6 +1993,19 @@
       "word": "bénéfique",
       "lang": "fr",
       "tier": "bene",
+      "definition": "beneficial",
+      "source": "Latin beneficus",
+      "morphemes": [
+        {
+          "part": "béné",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "fique",
+          "meaning": "doing"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -776,6 +2014,19 @@
       "word": "bénir",
       "lang": "fr",
       "tier": "bene",
+      "definition": "to bless",
+      "source": "Latin benedicere, worn down over time",
+      "morphemes": [
+        {
+          "part": "bén",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "ir",
+          "meaning": "what is left of dicere, “to say”"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -784,6 +2035,23 @@
       "word": "bénédiction",
       "lang": "fr",
       "tier": "bene",
+      "definition": "a blessing",
+      "source": "Latin benedictio",
+      "morphemes": [
+        {
+          "part": "béné",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "dict",
+          "meaning": "say"
+        },
+        {
+          "part": "-ion",
+          "meaning": "the act of"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false
@@ -792,6 +2060,19 @@
       "word": "bénin",
       "lang": "fr",
       "tier": "bene",
+      "definition": "harmless; mild",
+      "source": "Latin benignus",
+      "morphemes": [
+        {
+          "part": "béni",
+          "meaning": "well",
+          "root": true
+        },
+        {
+          "part": "n",
+          "meaning": "what is left of -gnus, “born”"
+        }
+      ],
       "path": "Latin bene, “well” (the adverb of bonus) → French",
       "variants": [],
       "reviewed": false

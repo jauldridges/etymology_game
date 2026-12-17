@@ -1,0 +1,159 @@
+# dare, "give". Drafted for review: every definition and breakdown.
+# don- words come from dōnum, "gift"; dot- words from dōs, "dowry"; both are built on dare.
+# lang | word | definition | source | parts
+
+en | data | facts and figures | Latin data, “things given” | *dat=given + -a=plural ending
+en | datum | a single piece of information | Latin datum, “a thing given” | *dat=given + -um=singular ending
+en | date (calendar date) | a particular day | Latin data, “given”, the first word of the line dating a Roman letter | *date=given
+en | dative | a grammar form showing who something is given to | Latin dativus | *dat=given + -ive=tending to
+en | donate | to give to a good cause | Latin donare, “to give as a gift” | *don=gift + -ate=makes a verb
+en | donation | something given to a good cause | | *don=gift + -ation=the act of
+en | donor | a person who gives | | *don=gift + -or=a person who
+en | pardon | to forgive | Late Latin perdonare, “to give completely” | par-=completely + *don=give
+en | condone | to accept or overlook bad behaviour | Latin condonare, “to give up, forgive” | con-=completely + *done=give
+en | dowry | property a bride brings to her marriage | Latin dos, “a marriage gift” | *dow=gift + -ry=makes a noun
+en | endow | to give money or a quality to | Old French endouer | en-=in + *dow=gift
+en | add | to put together with something else | Latin addere, “to put to” | ad-=to + *d=give, put
+en | addition | adding; something added | | ad-=to + *dit=give, put + -ion=the act of
+en | additive | a substance added in small amounts | | ad-=to + *dit=give, put + -ive=tending to
+en | edit | to prepare writing or film for publication | Latin edere, “to give out” | e-=out + *dit=give
+en | edition | one version of a published work | | e-=out + *dit=give + -ion=the act of
+en | editor | a person who edits | | e-=out + *dit=give + -or=a person who
+en | tradition | a custom handed down | Latin traditio, “a handing over” | tra-=across + *dit=give + -ion=the act of
+en | traitor | a person who betrays | Latin traditor, “one who hands over” | tra-=across + *it=what is left of dit, “give” + -or=a person who
+en | treason | betraying your country | Latin traditio, by way of Old French traison | trea-=across + *son=what is left of ditio, “a giving”
+en | betray | to be disloyal to | Old French traïr, from Latin tradere, “to hand over” | be-=thoroughly + tr-=across + *ay=what is left of dere, “give”
+en | extradite | to hand a suspect over to another country | | ex-=out + tra-=across + *dite=give
+en | extradition | handing a suspect over to another country | | ex-=out + tra-=across + *dit=give + -ion=the act of
+en | render | to give; to cause to be | Latin reddere, “to give back” | ren-=back + *der=give
+en | rendition | a performance or version | | ren-=back + *dit=give + -ion=the act of
+en | surrender | to give up | Old French surrendre | sur-=over + ren-=back + *der=give
+en | rent | money paid to use something | Old French rente, from Latin reddita, “given back” | ren-=back + *t=what is left of dita, “given”
+en | vend | to sell | Latin vendere, from venum dare, “to give for sale” | ven=sale + *d=give
+en | vendor | a seller | | ven=sale + *d=give + -or=a person who
+en | perdition | eternal ruin | Latin perdere, “to lose, destroy” | per-=completely, away + *dit=give + -ion=the act of
+en | mandate | an official order; authority to act | Latin mandare, “to put in someone’s hand” | man=hand + *d=give + -ate=makes a noun
+en | mandatory | required by rule | | man=hand + *d=give + -atory=relating to
+en | command | to order | Latin commandare | com-=completely + man=hand + *d=give
+en | commander | a person in charge | | com-=completely + man=hand + *d=give + -er=a person who
+en | demand | to ask for firmly | Latin demandare, “to entrust” | de-=completely + man=hand + *d=give
+en | commend | to praise; to entrust | Latin commendare | com-=completely + men=hand + *d=give
+en | recommend | to suggest as good | | re-=again + com-=completely + men=hand + *d=give
+
+es | dar | to give | Latin dare | *d=give + -ar=verb ending
+es | dato | a fact, a piece of information | Latin datum | *dat=given + -o=makes a noun
+es | datar | to date | | *dat=given + -ar=verb ending
+es | dado | a die (for games); given | probably Latin datum, “what is given” by the throw | *dad=given + -o=makes a noun
+es | dativo | @dative | | *dat=given + -ivo=tending to
+es | dádiva | a gift | Late Latin dativa | *dád=given + -iva=tending to
+es | donar | to donate | Latin donare | *don=gift + -ar=verb ending
+es | donación | @donation | | *don=gift + -ación=the act of
+es | donante | a donor | | *don=gift + -ante=one who
+es | perdonar | to forgive | Late Latin perdonare | per-=completely + *don=give + -ar=verb ending
+es | perdón | forgiveness | | per-=completely + *dón=give
+es | condonar | to cancel (a debt or penalty) | Latin condonare | con-=completely + *don=give + -ar=verb ending
+es | dote | a dowry; a talent | Latin dos, “a marriage gift” | *dote=gift
+es | dotar | to provide with; to endow | | *dot=gift + -ar=verb ending
+es | adición | @addition | | a-=to + *dic=give, put + -ión=the act of
+es | editar | to publish; to edit | | e-=out + *dit=give + -ar=verb ending
+es | edición | @edition | | e-=out + *dic=give + -ión=the act of
+es | editor | a publisher; an editor | | e-=out + *dit=give + -or=a person who
+es | tradición | @tradition | | tra-=across + *dic=give + -ión=the act of
+es | traidor | @traitor | Latin traditor | tra-=across + *id=what is left of dit, “give” + -or=a person who
+es | traición | betrayal; treason | Latin traditio | tra-=across + *ic=what is left of dit, “give” + -ión=the act of
+es | extradición | @extradition | | ex-=out + tra-=across + *dic=give + -ión=the act of
+es | rendir | to give up; to yield | Latin reddere, “to give back” | ren-=back + *d=give + -ir=verb ending
+es | renta | income; rent | Latin reddita, “given back” | ren-=back + *ta=what is left of dita, “given”
+es | rendición | surrender | | ren-=back + *dic=give + -ión=the act of
+es | vender | to sell | Latin vendere, from venum dare, “to give for sale” | ven=sale + *d=give + -er=verb ending
+es | venta | a sale | Latin vendita | ven=sale + *ta=what is left of dita, “given”
+es | vendedor | a seller | | ven=sale + *d=give + -edor=a person who
+es | perder | to lose | Latin perdere, “to lose, destroy” | per-=completely, away + *d=give + -er=verb ending
+es | pérdida | a loss | | pér-=completely, away + *did=give + -a=makes a noun
+es | perdición | @perdition | | per-=completely, away + *dic=give + -ión=the act of
+es | esconder | to hide | Latin abscondere, “to put away” | es-=away + con-=together + *d=give, put + -er=verb ending
+es | mandar | to order; to send | Latin mandare, “to put in someone’s hand” | man=hand + *d=give + -ar=verb ending
+es | mandato | an order; a term of office | | man=hand + *d=give + -ato=makes a noun
+es | comandar | to command | | co-=completely + man=hand + *d=give + -ar=verb ending
+es | demandar | to sue; to demand | Latin demandare | de-=completely + man=hand + *d=give + -ar=verb ending
+es | recomendar | to recommend | | re-=again + co-=completely + men=hand + *d=give + -ar=verb ending
+es | encomendar | to entrust | | en-=in + co-=completely + men=hand + *d=give + -ar=verb ending
+
+pt | dar | to give | Latin dare | *d=give + -ar=verb ending
+pt | dado | a fact; a die (for games); given | Latin datum | *dad=given + -o=makes a noun
+pt | data | a date | Latin data, “given” | *data=given
+pt | dativo | @dative | | *dat=given + -ivo=tending to
+pt | dádiva | a gift | Late Latin dativa | *dád=given + -iva=tending to
+pt | doar | to donate | Latin donare | *do=gift + -ar=verb ending
+pt | doação | @donation | | *do=gift + -ação=the act of
+pt | doador | a donor | | *do=gift + -ador=a person who
+pt | perdoar | to forgive | Late Latin perdonare | per-=completely + *do=give + -ar=verb ending
+pt | perdão | forgiveness | | per-=completely + *dão=give
+pt | dote | a dowry; a talent | Latin dos, “a marriage gift” | *dote=gift
+pt | dotar | to provide with; to endow | | *dot=gift + -ar=verb ending
+pt | adição | @addition | | a-=to + *di=give, put + -ção=the act of
+pt | editar | to publish; to edit | | e-=out + *dit=give + -ar=verb ending
+pt | edição | @edition | | e-=out + *di=give + -ção=the act of
+pt | editor | a publisher; an editor | | e-=out + *dit=give + -or=a person who
+pt | tradição | @tradition | | tra-=across + *di=give + -ção=the act of
+pt | traidor | @traitor | Latin traditor | tra-=across + *id=what is left of dit, “give” + -or=a person who
+pt | trair | to betray | Latin tradere, “to hand over” | tra-=across + *ir=what is left of dere, “give”
+pt | traição | betrayal; treason | Latin traditio | tra-=across + *i=what is left of dit, “give” + -ção=the act of
+pt | extradição | @extradition | | ex-=out + tra-=across + *di=give + -ção=the act of
+pt | render | to yield; to bring in (money) | Latin reddere, “to give back” | ren-=back + *d=give + -er=verb ending
+pt | renda | income; rent | Latin reddita, “given back” | ren-=back + *da=given
+pt | rendição | surrender | | ren-=back + *di=give + -ção=the act of
+pt | vender | to sell | Latin vendere, from venum dare, “to give for sale” | ven=sale + *d=give + -er=verb ending
+pt | venda | a sale | Latin vendita | ven=sale + *da=given
+pt | vendedor | a seller | | ven=sale + *d=give + -edor=a person who
+pt | perder | to lose | Latin perdere, “to lose, destroy” | per-=completely, away + *d=give + -er=verb ending
+pt | perda | a loss | | per-=completely, away + *da=given
+pt | perdição | @perdition | | per-=completely, away + *di=give + -ção=the act of
+pt | esconder | to hide | Latin abscondere, “to put away” | es-=away + con-=together + *d=give, put + -er=verb ending
+pt | mandar | to order; to send | Latin mandare, “to put in someone’s hand” | man=hand + *d=give + -ar=verb ending
+pt | mandato | an order; a term of office | | man=hand + *d=give + -ato=makes a noun
+pt | comandar | to command | | co-=completely + man=hand + *d=give + -ar=verb ending
+pt | demanda | a demand; a lawsuit | Latin demandare | de-=completely + man=hand + *da=give
+pt | recomendar | to recommend | | re-=again + co-=completely + men=hand + *d=give + -ar=verb ending
+pt | encomendar | to order (goods); to entrust | | en-=in + co-=completely + men=hand + *d=give + -ar=verb ending
+
+fr | donner | to give | Latin donare, “to give as a gift” | *donn=gift, give + -er=verb ending
+fr | don | a gift; a talent | Latin donum | *don=gift
+fr | donation | @donation | | *don=gift + -ation=the act of
+fr | donateur | a donor (of money or property) | | *don=gift + -ateur=a person who
+fr | donneur | a giver; a donor (of blood or organs) | | *donn=give + -eur=a person who
+fr | donnée | a piece of data; a given fact | | *donn=give + -ée=something that has been
+fr | date | a date | Latin data, “given” | *date=given
+fr | datif | @dative | | *dat=given + -if=tending to
+fr | dé (die) | a die (for games) | probably Latin datum, “what is given” by the throw | *dé=given
+fr | pardonner | to forgive | Late Latin perdonare | par-=completely + *donn=give + -er=verb ending
+fr | pardon | forgiveness | | par-=completely + *don=give
+fr | dot | a dowry | Latin dos, “a marriage gift” | *dot=gift
+fr | doter | to provide with; to endow | | *dot=gift + -er=verb ending
+fr | dotation | an endowment; an allocation | | *dot=gift + -ation=the act of
+fr | addition | adding; a restaurant bill | | ad-=to + *dit=give, put + -ion=the act of
+fr | éditer | to publish; to edit | | é-=out + *dit=give + -er=verb ending
+fr | édition | publishing; an edition | | é-=out + *dit=give + -ion=the act of
+fr | éditeur | a publisher | | é-=out + *dit=give + -eur=a person who
+fr | tradition | @tradition | | tra-=across + *dit=give + -ion=the act of
+fr | traître | @traitor | Latin traditor | tra-=across + *ître=what is left of ditor, “giver”
+fr | trahir | to betray | Latin tradere, “to hand over” | tra-=across + *hir=what is left of dere, “give”
+fr | trahison | betrayal; treason | Latin traditio | tra-=across + *hison=what is left of ditio, “a giving”
+fr | extrader | to extradite | | ex-=out + tra-=across + *d=give + -er=verb ending
+fr | extradition | @extradition | | ex-=out + tra-=across + *dit=give + -ion=the act of
+fr | rendre | to give back; to make | Latin reddere, “to give back” | ren-=back + *d=give + -re=verb ending
+fr | rente | a regular income from property or investment | Latin reddita, “given back” | ren-=back + *te=what is left of dita, “given”
+fr | rendu | given back; a rendering | | ren-=back + *d=give + -u=has been
+fr | reddition | surrender | Latin redditio | red-=back + *dit=give + -ion=the act of
+fr | vendre | to sell | Latin vendere, from venum dare, “to give for sale” | ven=sale + *d=give + -re=verb ending
+fr | vente | a sale | Latin vendita | ven=sale + *te=what is left of dita, “given”
+fr | vendeur | a seller | | ven=sale + *d=give + -eur=a person who
+fr | perdre | to lose | Latin perdere, “to lose, destroy” | per-=completely, away + *d=give + -re=verb ending
+fr | perte | a loss | Latin perdita | per-=completely, away + *te=what is left of dita, “given”
+fr | perdition | @perdition | | per-=completely, away + *dit=give + -ion=the act of
+fr | mandat | a mandate; a term of office; a money order | Latin mandatum | man=hand + *d=give + -at=makes a noun
+fr | commander | to order; to command | | com-=completely + man=hand + *d=give + -er=verb ending
+fr | commande | an order (for goods); a control | | com-=completely + man=hand + *de=give
+fr | demander | to ask | Latin demandare, “to entrust” | de-=completely + man=hand + *d=give + -er=verb ending
+fr | demande | a request; demand | | de-=completely + man=hand + *de=give
+fr | recommander | to recommend | | re-=again + com-=completely + man=hand + *d=give + -er=verb ending
